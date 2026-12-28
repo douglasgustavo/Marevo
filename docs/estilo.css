@@ -1,0 +1,48 @@
+:root{color-scheme:light dark;--fundo:#F4F7F8;--cartao:#FFFFFF;--texto:#12212A;--texto2:#4A5A63;--linha:#D7E0E3;--mar:#006E72;--sobre-mar:#FFFFFF;--link:#00656A;--coral:#EE4C74;--sol:#FFB37A;--agua:#1FA9C9}
+@media (prefers-color-scheme:dark){:root{--fundo:#0F1A21;--cartao:#16252E;--texto:#F1F6F6;--texto2:#B9C6CB;--linha:#2A3C47;--link:#5FE0CF}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--fundo);color:var(--texto);font:1.0625rem/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI Variable Text","Segoe UI",system-ui,sans-serif}
+a{color:var(--link);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--mar);outline-offset:2px;border-radius:6px}
+img{max-width:100%;height:auto;display:block}
+.faixa{width:min(1080px,100% - 40px);margin:0 auto}
+header{display:flex;align-items:center;gap:24px;flex-wrap:wrap;padding:18px 0}
+header .marca{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.25rem;color:var(--texto);text-decoration:none;margin-right:auto}
+header .marca img{width:34px;height:34px}
+header nav{display:flex;gap:6px;flex-wrap:wrap}
+header nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;color:var(--texto2);border-radius:10px}
+header nav a:hover{background:var(--cartao);color:var(--texto)}
+.topo{text-align:center;padding:56px 0 0}
+.topo>img{width:112px;height:112px;margin:0 auto 20px}
+h1{font-size:clamp(2.4rem,7vw,4.6rem);line-height:1.05;letter-spacing:-.025em;font-weight:750;text-wrap:balance}
+h2{font-size:clamp(1.6rem,3.6vw,2.3rem);line-height:1.15;letter-spacing:-.015em;text-wrap:balance}
+.chamada{color:var(--texto2);font-size:clamp(1.1rem,2vw,1.3rem);max-width:36em;margin:18px auto 0;text-wrap:balance}
+.baixar{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 30px;margin-top:30px;background:var(--mar);color:var(--sobre-mar);border-radius:14px;font-weight:600;text-decoration:none}
+.baixar:hover{filter:brightness(1.12)}
+.baixar:active{transform:scale(.97)}
+.nota{color:var(--texto2);font-size:.9rem;margin-top:12px}
+.janela{border:1px solid var(--linha);border-radius:14px;overflow:hidden;background:var(--cartao);box-shadow:0 18px 50px rgb(4 30 45/.16)}
+.janela img{width:100%}
+.heroi{margin-top:48px}
+/* a linha d'água: a mesma onda do ícone separa a abertura do resto */
+.onda{display:block;width:100%;height:70px;margin-top:-34px;position:relative}
+.parte{display:grid;grid-template-columns:5fr 7fr;gap:40px;align-items:center;padding:64px 0}
+.parte:nth-of-type(even)>div:first-child{order:2}
+.parte:nth-of-type(even){grid-template-columns:7fr 5fr}
+.parte p{color:var(--texto2);margin-top:14px}
+.parte ul{margin-top:14px;padding-left:1.1em;color:var(--texto2)}
+.parte li{margin-top:6px}
+.parte li::marker{color:var(--coral)}
+.instalar{background:var(--cartao);border:1px solid var(--linha);border-radius:22px;padding:40px 28px;text-align:center;margin:40px 0}
+.instalar p{color:var(--texto2);max-width:40em;margin:12px auto 0}
+footer{border-top:1px solid var(--linha);padding:28px 0 40px;color:var(--texto2);font-size:.95rem}
+.texto{max-width:760px;padding:32px 0 64px}
+.texto h2{margin-top:32px;font-size:1.35rem}
+.texto p{margin-top:14px}
+table{border-collapse:collapse;width:100%;margin-top:18px;font-size:.95rem}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--linha)}
+.rola{overflow-x:auto}
+@media (max-width:860px){.parte,.parte:nth-of-type(even){grid-template-columns:1fr;gap:24px;padding:40px 0}.parte:nth-of-type(even)>div:first-child{order:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.baixar:active{transform:none}}
+@media (max-width:520px){header{gap:4px}header .marca{width:100%}header nav{gap:0;margin-left:-8px}header nav a{padding:0 8px;font-size:.95rem}h1 br{display:none}}

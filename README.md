@@ -29,6 +29,8 @@ Para quem gosta de saber o que acontece por dentro, há um monitor do computador
 
 *As imagens são do próprio Marevo, com um perfil de exemplo. Os números do monitor são do computador onde foram feitas.*
 
+**Site:** [douglasgustavo.github.io/Marevo](https://douglasgustavo.github.io/Marevo/)
+
 ## Instalar
 
 Precisa de Windows 10 (2004 ou mais novo) ou Windows 11, 64 bits.

@@ -43,7 +43,7 @@ public partial class App : Application
         window.Show();
         window.Restore(url);
         Recorder.Start();
-        if (Data.Settings.CheckUpdates) _ = Core.NewVersion.CheckAsync();
+        if (Data.Settings.CheckUpdates && !Core.Package.Store) _ = Core.NewVersion.CheckAsync();
         SingleInstance.Listen(u => Dispatcher.Invoke(() =>
         {
             var w = Windows.OfType<BrowserWindow>().FirstOrDefault(x => !x.IsPrivate);
