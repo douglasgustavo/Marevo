@@ -2,6 +2,13 @@
 
 A versão tem duas partes (`1.01`, `1.02`, …) e sobe 0.01 a cada lançamento com `tools\release.ps1`. Escreva a entrada nova aqui **antes** de lançar.
 
+## 1.23 — 28/12/2026
+
+- Corrigido o download que ficava parado em 100%: programas sem assinatura digital ficam retidos pelo motor até você escolher. Agora o aviso aparece (botão direito no arquivo › Manter ou Excluir) e o Marevo mostra "Aguardando sua confirmação".
+- Arrastar para o botão + abre uma nova aba: texto é pesquisado na ferramenta escolhida; links, imagens e arquivos abrem direto.
+- Ferramenta de busca personalizada em Ajustes › Busca, com %s no lugar do que se procura.
+- Instalador: opções para o menu Iniciar e para fixar na barra de tarefas (o Windows pede sua confirmação).
+
 ## 1.22 — 28/12/2026
 
 - Corrigida a atualização automática: o Marevo não reconhecia a própria instalação e nunca baixava a versão nova. Quem está na 1.19, 1.20 ou 1.21 precisa rodar este instalador uma vez; daí em diante a atualização é automática.
