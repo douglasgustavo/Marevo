@@ -74,7 +74,7 @@ public static class Ui
     public static CornerRadius GetRadius(DependencyObject o) => (CornerRadius)o.GetValue(RadiusProperty);
     public static void SetRadius(DependencyObject o, CornerRadius r) => o.SetValue(RadiusProperty, r);
 
-    public static string Count(int n, string one, string many) => $"{n:N0} {(n == 1 ? one : many)}";
+    public static string Count(int n, string one, string many) => $"{n.ToString("N0", Marevo.Core.Loc.Culture)} {Marevo.Core.Loc.T(n == 1 ? one : many)}";
 
     public static Path Icon(string data, double size = 16, string brush = "Label")
     {
@@ -99,6 +99,8 @@ public static class Ui
     public static Button Push(string text, Action click)
     {
         var b = new Button { Content = text, Style = (Style)Application.Current.FindResource("Push") };
+        // O nome que o leitor de tela fala acompanha o texto do botão e passa pela tradução.
+        if (text.Length > 0) b.SetBinding(AutomationProperties.NameProperty, new System.Windows.Data.Binding(nameof(Button.Content)) { Source = b });
         b.Click += (_, _) => click();
         return b;
     }
@@ -146,7 +148,7 @@ public static class Ui
 
     public static MenuItem Item(string header, Action click, string gesture = null, bool check = false, bool enabled = true, string icon = null)
     {
-        var m = new MenuItem { Header = header.Replace("_", "__"), InputGestureText = gesture ?? "", IsChecked = check, IsEnabled = enabled };
+        var m = new MenuItem { Header = Marevo.Core.Loc.T(header).Replace("_", "__"), InputGestureText = gesture ?? "", IsChecked = check, IsEnabled = enabled };
         if (icon != null)
         {
             var p = Icon(icon, 15);

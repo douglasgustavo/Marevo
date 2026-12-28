@@ -87,9 +87,9 @@ static class Energy
             return Outside(list);
         }
         var fans = r.Fans.Count(f => f.Rpm > 0);
-        list.Add(Battery.Notebook ? new("rest", 9, false, "valor típico de um notebook") : new("board", 22 + 1.8 * Math.Max(1, fans), false, fans > 0 ? $"valor típico, com {fans} ventoinhas girando" : "valor típico de um computador de mesa"));
+        list.Add(Battery.Notebook ? new("rest", 9, false, "valor típico de um notebook") : new("board", 22 + 1.8 * Math.Max(1, fans), false, fans > 0 ? Marevo.Core.Loc.F("valor típico, com {0} ventoinhas girando", fans) : "valor típico de um computador de mesa"));
         var sticks = modules > 0 ? modules : Math.Max(1, (int)Math.Ceiling(r.MemoryTotal / (16.0 * (1L << 30))));
-        list.Add(new("memory", sticks * moduleWatts, false, UI.Ui.Count(sticks, "pente", "pentes") + $", cerca de {moduleWatts:0.#} W cada"));
+        list.Add(new("memory", sticks * moduleWatts, false, UI.Ui.Count(sticks, "pente", "pentes") + Marevo.Core.Loc.F(", cerca de {0} W cada", moduleWatts.ToString("0.#", Marevo.Core.Loc.Culture))));
         var disks = Sensors.Disks().Sum(d => d.Asleep ? .5 : (d.Ssd ? 1.2 : 5) + (d.Ssd ? 4 : 2.5) * r.Disks.GetValueOrDefault(d.Number).Busy / 100);
         if (disks > 0) list.Add(new("disks", disks, false, "pelo tipo e pelo uso de cada disco"));
         if (!Battery.Notebook)
@@ -97,8 +97,8 @@ static class Energy
             var parts = list.Sum(d => d.Watts);
             var good = Efficiency(parts);
             var seal = Seals.FirstOrDefault(s => s.Key == Data.Settings.SupplySeal).Name;
-            var size = Data.Settings.SupplyWatts > 0 ? $"{Data.Settings.SupplyWatts:0} W" : "supondo 500 W";
-            list.Add(new("loss", parts / good - parts, false, (Data.Settings.SupplySeal switch { "" => "aproximado, selo não informado", "none" => "aproximado, fonte sem selo", _ => "fonte 80 Plus " + seal }) + $", {size}: aproveita {good * 100:0}% nesta carga"));
+            var size = Data.Settings.SupplyWatts > 0 ? $"{Data.Settings.SupplyWatts:0} W" : Marevo.Core.Loc.T("supondo 500 W");
+            list.Add(new("loss", parts / good - parts, false, (Data.Settings.SupplySeal switch { "" => Marevo.Core.Loc.T("aproximado, selo não informado"), "none" => Marevo.Core.Loc.T("aproximado, fonte sem selo"), _ => Marevo.Core.Loc.F("fonte 80 Plus {0}", seal) }) + Marevo.Core.Loc.F(", {0}: aproveita {1}% nesta carga", size, (good * 100).ToString("0"))));
         }
         return Outside(list);
         // Ligados direto na tomada: não passam pela fonte nem pela bateria.

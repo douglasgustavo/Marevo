@@ -27,6 +27,12 @@ public static class Loc
 
     public static string Current { get; private set; } = "pt";
 
+    /// <summary>Formato de números e datas do idioma escolhido.</summary>
+    public static CultureInfo Culture => CultureInfo.GetCultureInfo(Current switch { "pt" => "pt-BR", "zh" => "zh-CN", "en" => "en-US", "es" => "es-ES", "fr" => "fr-FR", "de" => "de-DE", _ => "it-IT" });
+
+    /// <summary>Frase montada: traduz o modelo e só então coloca os pedaços.</summary>
+    public static string F(string template, params object[] pieces) => string.Format(T(template), pieces);
+
     static readonly Dictionary<string, string> exact = new();
     static readonly List<(Regex Match, string Into)> patterns = new();
     static readonly Dictionary<string, string> seen = new();
@@ -52,7 +58,8 @@ public static class Loc
             // Começos e finais de frase ("Pesquisar no ", " nesta página") completam-se com o resto.
             if (from.Length >= 8 && from.EndsWith(" ", StringComparison.Ordinal)) (from, into) = (from + "{0}", into.TrimEnd() + " {0}");
             else if (from.Length >= 8 && from.StartsWith(" ", StringComparison.Ordinal)) (from, into) = ("{0}" + from, "{0} " + into.TrimStart());
-            if (!from.Contains("{0}")) { exact[from] = into; continue; }
+            exact[from] = into; // o próprio modelo também é achado por F
+            if (!from.Contains("{0}")) continue;
             var pieces = Regex.Split(from, @"\{(\d)\}");
             if (pieces.Where((_, i) => i % 2 == 0).Sum(p => p.Trim().Length) < 2) continue;
             var regex = "^" + string.Concat(pieces.Select((p, i) => i % 2 == 0 ? Regex.Escape(p) : $"(?<a{p}>.*?)")) + "$";
@@ -64,6 +71,7 @@ public static class Loc
         Hook(MenuItem.HeaderProperty, typeof(MenuItem)); // o nome que o leitor de tela fala
         Hook(Window.TitleProperty, typeof(Window));
         Hook(AutomationProperties.NameProperty, typeof(UIElement));
+        Hook(FrameworkElement.ToolTipProperty, typeof(FrameworkElement));
     }
 
     static string Unescape(string s) => s.Replace("\\n", "\n").Replace("\\r", "\r");

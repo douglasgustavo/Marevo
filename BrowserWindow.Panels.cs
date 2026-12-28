@@ -183,7 +183,7 @@ public partial class BrowserWindow
         {
             if (sidebarMode == "history")
             {
-                var d = p.When.Date == DateTime.Today ? "Hoje" : p.When.Date == DateTime.Today.AddDays(-1) ? "Ontem" : p.When.ToString("d 'de' MMMM");
+                var d = p.When.Date == DateTime.Today ? "Hoje" : p.When.Date == DateTime.Today.AddDays(-1) ? "Ontem" : p.When.ToString(Marevo.Core.Loc.Current == "pt" ? "d 'de' MMMM" : "M", Marevo.Core.Loc.Culture);
                 if (d != day)
                 {
                     var h = Ui.Text(day = d, 11, "Label2", FontWeights.SemiBold);

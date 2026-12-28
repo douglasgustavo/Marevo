@@ -101,7 +101,7 @@ sealed class ThisPc : ScrollViewer
         {
             ("Energia", m.Plan, "powersleep"), ("Tela", m.Screen, "display"), ("Placa de vídeo", m.GpuScheduling ? "Agendamento pela placa ativado" : "Agendamento pela placa desativado", "display-advancedgraphics"),
             ("Modo de Jogo", m.GameMode ? "Ativado" : "Desativado", "gaming-gamemode"), ("Efeitos visuais", m.Transparency ? "Transparência ativada" : "Transparência desativada", "easeofaccess-visualeffects"),
-            ("Cores", m.Dark ? "Tema escuro" : "Tema claro", "colors"), ("Armazenamento", m.Disk, "storagesense"), ("Inicialização", "Programas que abrem com o Windows", "startupapps"), ("Atualizações", "Versão " + m.Build, "windowsupdate"),
+            ("Cores", m.Dark ? "Tema escuro" : "Tema claro", "colors"), ("Armazenamento", m.Disk, "storagesense"), ("Inicialização", "Programas que abrem com o Windows", "startupapps"), ("Atualizações", Marevo.Core.Loc.F("Versão {0}", m.Build), "windowsupdate"),
         })
         {
             var row = new Grid { MinHeight = 40 };
@@ -110,7 +110,7 @@ sealed class ThisPc : ScrollViewer
             row.ColumnDefinitions.Add(new ColumnDefinition { Width = GridLength.Auto });
             var text = Text(value, 13, Hue.Text); Grid.SetColumn(text, 1);
             var open = Ui.Push("Abrir", () => Machine.OpenSettings(page)); Grid.SetColumn(open, 2);
-            AutomationProperties.SetName(open, "Abrir ajustes de " + name);
+            AutomationProperties.SetName(open, Marevo.Core.Loc.T("Abrir ajustes de ") + Marevo.Core.Loc.T(name));
             open.VerticalAlignment = VerticalAlignment.Center;
             row.Children.Add(Text(name, 13, Soft)); row.Children.Add(text); row.Children.Add(open);
             settings.Children.Add(new Border { Child = row, BorderBrush = Track, BorderThickness = new Thickness(0, 1, 0, 0) });

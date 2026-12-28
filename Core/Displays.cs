@@ -70,7 +70,7 @@ static class Displays
     {
         var on = Now.Where(d => !d.Internal && Choice(d).Kind != "off").ToList();
         if (on.Count == 0) return null;
-        return new("screens", on.Sum(Watts), false, string.Join(", ", on.Select(d => $"{Kinds.First(k => k.Key == Choice(d).Kind).Name} de {Size(d):0.#} polegadas" + (Choice(d).Watts > 0 ? ", com os watts que você informou" : ""))) + (!Lit ? ", apagado" : on.All(d => Choice(d).Watts > 0) ? "" : ", com brilho comum"));
+        return new("screens", on.Sum(Watts), false, string.Join(", ", on.Select(d => Marevo.Core.Loc.F("{0} de {1} polegadas", Marevo.Core.Loc.T(Kinds.First(k => k.Key == Choice(d).Kind).Name), Size(d).ToString("0.#", Marevo.Core.Loc.Culture)) + (Choice(d).Watts > 0 ? Marevo.Core.Loc.T(", com os watts que você informou") : ""))) + Marevo.Core.Loc.T(!Lit ? ", apagado" : on.All(d => Choice(d).Watts > 0) ? "" : ", com brilho comum"));
     }
 
     [UnmanagedFunctionPointer(CallingConvention.StdCall)] delegate int Callback(IntPtr context, int type, IntPtr setting);

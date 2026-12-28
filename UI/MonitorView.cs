@@ -309,7 +309,7 @@ sealed class Board : ScrollViewer
         double all = Math.Max(1, r.MemoryTotal);
         memoryColumn.Set(new[] { (double)r.Memory / Math.Max(1, r.MemoryTotal) }, new[] { (double)r.OwnMemory / Math.Max(1, r.MemoryTotal) });
         memoryNote.Text = $"de {total} {of}";
-        memoryNote.ToolTip = "Marevo " + SizeText(r.OwnMemory) + " (o traço claro na coluna)";
+        memoryNote.ToolTip = "Marevo " + SizeText(r.OwnMemory) + Marevo.Core.Loc.T(" (o traço claro na coluna)");
         byCpu.Value = r.Cpu / 100; byMemory.Value = (double)r.Memory / all;
         Draw();
         List();
@@ -437,7 +437,7 @@ sealed class Row : StackPanel
         dial.ToolTip = "Parte do total desta lista";
         name.Text = u.Name;
         value.Text = memory ? SizeText(u.Memory) : N(u.Cpu, 1) + "%";
-        AutomationProperties.SetName(button, $"{u.Name}, {value.Text}");
+        AutomationProperties.SetName(button, $"{Marevo.Core.Loc.T(u.Name)}, {value.Text}");
         button.Tag = open ? "on" : null;
         details.Visibility = open ? Visibility.Visible : Visibility.Collapsed;
         if (!open) return;

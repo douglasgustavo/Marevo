@@ -69,8 +69,7 @@ static class Hue
     }
     static SolidColorBrush B(string hex) { var b = new SolidColorBrush((Color)ColorConverter.ConvertFromString(hex)); b.Freeze(); return b; }
 
-    static readonly CultureInfo pt = CultureInfo.GetCultureInfo("pt-BR");
-    public static string N(double v, int digits = 0) => double.IsNaN(v) ? "—" : v.ToString("N" + digits, pt);
+    public static string N(double v, int digits = 0) => double.IsNaN(v) ? "—" : v.ToString("N" + digits, Marevo.Core.Loc.Culture);
     /// <summary>Valor e unidade de uma quantidade em bytes.</summary>
     public static (string Value, string Unit) Size(double bytes)
     {

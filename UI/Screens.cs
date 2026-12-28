@@ -132,7 +132,7 @@ sealed class Heat : Screen
             if (!pieces.TryGetValue(s.Id, out var p))
             {
                 pieces[s.Id] = p = new Piece { Ring = new Ring(148), Word = Say("", Hue.Text, 13), Range = Say("", Soft, 12) };
-                var name = One(s.Name.ToUpper(), Hue.Text, 12); name.FontWeight = FontWeights.SemiBold; name.MaxWidth = 160;
+                var name = One(Marevo.Core.Loc.T(s.Name).ToUpper(), Hue.Text, 12); name.FontWeight = FontWeights.SemiBold; name.MaxWidth = 160;
                 foreach (var t in new[] { name, p.Word, p.Range }) { t.TextAlignment = TextAlignment.Center; t.HorizontalAlignment = HorizontalAlignment.Center; }
                 p.Button = new StackPanel { Width = 172, Margin = new Thickness(0, 6, 0, 6), Children = { p.Ring, name, p.Word, p.Range } };
                 // O medidor não é clicável; o gráfico de baixo tem o próprio seletor.
@@ -160,13 +160,13 @@ sealed class Heat : Screen
             {
                 b = blades[f.Id] = new Blade { Propeller = Paint(f.Id), Rpm = Say("", Hue.Text, 17) };
                 b.Rpm.FontWeight = FontWeights.SemiBold;
-                var name = Field(Data.Settings.FanNames.GetValueOrDefault(f.Id, f.Name), 132, "Nome da ventoinha", _ => { });
+                var name = Field(Data.Settings.FanNames.GetValueOrDefault(f.Id, Marevo.Core.Loc.T(f.Name)), 132, "Nome da ventoinha", _ => { });
                 name.Background = Brushes.Transparent; name.BorderThickness = new Thickness(0); name.Padding = new Thickness(0); name.FontSize = 12; name.Foreground = Soft; name.MaxLength = 24;
                 name.ToolTip = "Clique para dar um nome";
                 name.LostKeyboardFocus += (_, _) =>
                 {
                     var text = name.Text.Trim();
-                    if (text.Length == 0 || text == f.Name) { Data.Settings.FanNames.Remove(f.Id); name.Text = f.Name; } else Data.Settings.FanNames[f.Id] = text;
+                    if (text.Length == 0 || text == f.Name || text == Marevo.Core.Loc.T(f.Name)) { Data.Settings.FanNames.Remove(f.Id); name.Text = Marevo.Core.Loc.T(f.Name); } else Data.Settings.FanNames[f.Id] = text;
                     Data.Save(false);
                 };
                 b.Root = new StackPanel { Orientation = Orientation.Horizontal, Margin = new Thickness(10, 6, 10, 6), Children = { Colored(f.Id, b), new StackPanel { Margin = new Thickness(12, 0, 0, 0), VerticalAlignment = VerticalAlignment.Center, Children = { b.Rpm, name } } } };
@@ -232,7 +232,7 @@ sealed class Heat : Screen
         var s = Monitor.Now.Heats.FirstOrDefault(x => x.Id == chosen);
         var data = Monitor.History.GetValueOrDefault("heat:" + chosen)?.ToArray();
         var ago = trace.Seconds ?? 0;
-        traceBox.Value = s == null || data == null || ago >= data.Length ? "" : $"{s.Name}  {N(data[^(ago + 1)], 1)} °C" + (ago > 0 ? $" há {ago} s" : "");
+        traceBox.Value = s == null || data == null || ago >= data.Length ? "" : $"{Marevo.Core.Loc.T(s.Name)}  {N(data[^(ago + 1)], 1)} °C" + (ago > 0 ? Marevo.Core.Loc.F(" há {0} s", ago) : "");
     }
 
     void Disks()
@@ -468,8 +468,8 @@ sealed class Net : Screen
             foreach (var t in talkers.Take(40))
             {
                 Button b = null;
-                if (WindowsInfo.CanBlock(t.Path) && !rules.Contains(t.Path)) { b = Push("Bloquear…", () => _ = Busy(b, () => ChangeAsync(t.Name, t.Path, true))); AutomationProperties.SetName(b, "Bloquear a internet de " + t.Name); }
-                var row = Row(t.Name, Ui.Count(t.Connections, "conexão", "conexões") + ": " + string.Join(", ", t.Addresses.Take(3)) + (t.Addresses.Count > 3 ? $" e mais {t.Addresses.Count - 3}" : ""), b);
+                if (WindowsInfo.CanBlock(t.Path) && !rules.Contains(t.Path)) { b = Push("Bloquear…", () => _ = Busy(b, () => ChangeAsync(t.Name, t.Path, true))); AutomationProperties.SetName(b, Marevo.Core.Loc.T("Bloquear a internet de ") + t.Name); }
+                var row = Row(t.Name, Ui.Count(t.Connections, "conexão", "conexões") + ": " + string.Join(", ", t.Addresses.Take(3)) + (t.Addresses.Count > 3 ? Marevo.Core.Loc.F(" e mais {0}", t.Addresses.Count - 3) : ""), b);
                 row.ToolTip = string.Join("\n", t.Addresses.Take(30));
                 rows.Children.Add(row);
             }
@@ -537,13 +537,13 @@ sealed class Care : Screen
                 var list = await WindowsInfo.ProblemsAsync(30);
                 // O mesmo programa que fechou várias vezes vira uma linha só.
                 var groups = list.GroupBy(p => p.Title).OrderByDescending(g => g.Max(p => p.When)).ToList();
-                Fill(problems, groups.Take(40).Select(g => Row(g.Key, Day(g.Max(p => p.When)) + (g.First().Detail.Length > 0 ? ". " + g.First().Detail : ""), g.Count() > 1 ? Say(g.Count() + " vezes", Soft, 12) : null)), "Nenhum problema registrado.");
+                Fill(problems, groups.Take(40).Select(g => Row(g.Key, Day(g.Max(p => p.When)) + (g.First().Detail.Length > 0 ? ". " + Detail(g.First().Detail) : ""), g.Count() > 1 ? Say(Marevo.Core.Loc.F("{0} vezes", g.Count()), Soft, 12) : null)), "Nenhum problema registrado.");
                 problemBox.Value = list.Count == 0 ? "" : Ui.Count(list.Count, "registro", "registros");
             }),
             Part(sessions, async () =>
             {
                 var list = await WindowsInfo.SessionsAsync(30);
-                Fill(sessions, list.Take(60).Select(s => Row(s.Start.ToString("dd/MM, HH:mm") + (s.End is { } e ? " até " + e.ToString(e.Date == s.Start.Date ? "HH:mm" : "dd/MM, HH:mm") : s.Now ? " até agora" : ""), s.Clean || s.Now ? null : "Terminou sem encerrar o Windows",
+                Fill(sessions, list.Take(60).Select(s => Row(s.Start.ToString("dd/MM, HH:mm") + (s.End is { } e ? Marevo.Core.Loc.T(" até ") + e.ToString(e.Date == s.Start.Date ? "HH:mm" : "dd/MM, HH:mm") : s.Now ? Marevo.Core.Loc.T(" até agora") : ""), s.Clean || s.Now ? null : "Terminou sem encerrar o Windows",
                     Say(s.End is { } end ? Hours((end - s.Start).TotalSeconds) : s.Now ? Hours((DateTime.Now - s.Start).TotalSeconds) : "", Soft, 12))), "O Windows não guardou registros.");
             }),
             Part(drivers, async () =>
@@ -563,7 +563,9 @@ sealed class Care : Screen
         Motion.Enter(to.Children.Cast<UIElement>().Take(12), 10, 35);
     }
 
-    static string Day(DateTime t) => t.Date == DateTime.Today ? $"Hoje, {t:HH:mm}" : t.Date == DateTime.Today.AddDays(-1) ? $"Ontem, {t:HH:mm}" : t.ToString("dd/MM, HH:mm");
+    static string Detail(string text) => text.StartsWith("Registro WHEA ") ? Marevo.Core.Loc.F("Registro WHEA {0}", text[14..]) : text.StartsWith("Módulo ") ? Marevo.Core.Loc.T("Módulo ") + text[7..] : Marevo.Core.Loc.T(text);
+
+    static string Day(DateTime t) => t.Date == DateTime.Today ? Marevo.Core.Loc.F("Hoje, {0}", t.ToString("HH:mm")) : t.Date == DateTime.Today.AddDays(-1) ? Marevo.Core.Loc.F("Ontem, {0}", t.ToString("HH:mm")) : t.ToString("dd/MM, HH:mm");
 
     void Programs(string text)
     {

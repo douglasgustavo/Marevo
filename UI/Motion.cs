@@ -80,7 +80,7 @@ static class Motion
     public static T Smooth<T>(T a) where T : Timeline { Timeline.SetDesiredFrameRate(a, 30); return a; }
 
     public static FormattedText Write(Visual v, string text, double size, Brush color, bool bold = false) =>
-        new(text, CultureInfo.CurrentCulture, FlowDirection.LeftToRight, new Typeface(new FontFamily("Segoe UI Variable Display, Segoe UI"), FontStyles.Normal, bold ? FontWeights.SemiBold : FontWeights.Normal, FontStretches.Normal), size, color, VisualTreeHelper.GetDpi(v).PixelsPerDip);
+        new(Marevo.Core.Loc.T(text), CultureInfo.CurrentCulture, FlowDirection.LeftToRight, new Typeface(new FontFamily("Segoe UI Variable Display, Segoe UI"), FontStyles.Normal, bold ? FontWeights.SemiBold : FontWeights.Normal, FontStretches.Normal), size, color, VisualTreeHelper.GetDpi(v).PixelsPerDip);
 }
 
 /// <summary>
@@ -435,7 +435,7 @@ sealed class Period : FrameworkElement
         if (hover is not { } x) return;
         var at = Math.Clamp((int)(x / w * data.Length), 0, data.Length - 1);
         var when = (from + (to - from) * ((at + .5) / data.Length)).ToString(days > 1.5 ? "dd/MM HH:mm" : "HH:mm");
-        var tip = Motion.Write(this, double.IsNaN(data[at]) ? when + "  sem gravação" : $"{when}  {text(data[at])}", 12, Hue.Text);
+        var tip = Motion.Write(this, double.IsNaN(data[at]) ? when + Marevo.Core.Loc.T("  sem gravação") : $"{when}  {text(data[at])}", 12, Hue.Text);
         d.DrawLine(new Pen(Calm, 1), new(X(at), 0), new(X(at), h));
         if (!double.IsNaN(data[at])) d.DrawEllipse(color, new Pen(Card, 2), new(X(at), Y(data[at])), 5, 5);
         var left = Math.Clamp(X(at) - tip.Width / 2 - 8, 0, Math.Max(0, w - tip.Width - 16));
@@ -448,7 +448,6 @@ sealed class Period : FrameworkElement
 sealed class Activity : FrameworkElement
 {
     static readonly DependencyProperty DrawnProperty = DependencyProperty.Register("Drawn", typeof(double), typeof(Activity), new FrameworkPropertyMetadata(1.0, FrameworkPropertyMetadataOptions.AffectsRender));
-    static readonly CultureInfo pt = CultureInfo.GetCultureInfo("pt-BR");
     double[,] minutes = new double[7, 24];
     int seen = -1;
     public Activity() { Height = 7 * 22 + 18; ToolTip = new ToolTip(); ToolTipService.SetInitialShowDelay(this, 0); }
@@ -469,7 +468,7 @@ sealed class Activity : FrameworkElement
         if (row is < 0 or > 6 || col is < 0 or > 23 || p.X < 44 || id == seen) return;
         seen = id;
         var tip = (ToolTip)ToolTip;
-        tip.Content = $"{DateTime.Today.AddDays(row - 6).ToString("dddd", pt)}, {col}h: {N(Math.Min(60, minutes[row, col]))} min de uso";
+        tip.Content = Marevo.Core.Loc.F("{0}, {1}h: {2} min de uso", DateTime.Today.AddDays(row - 6).ToString("dddd", Marevo.Core.Loc.Culture), col, N(Math.Min(60, minutes[row, col])));
     }
 
     protected override void OnRender(DrawingContext d)
@@ -478,7 +477,7 @@ sealed class Activity : FrameworkElement
         d.DrawRectangle(Brushes.Transparent, null, new Rect(0, 0, ActualWidth, ActualHeight));
         for (var r = 0; r < 7; r++)
         {
-            d.DrawText(Motion.Write(this, r == 6 ? "hoje" : DateTime.Today.AddDays(r - 6).ToString("ddd", pt).TrimEnd('.'), 11, Soft), new Point(0, r * 22 + 3));
+            d.DrawText(Motion.Write(this, r == 6 ? "hoje" : DateTime.Today.AddDays(r - 6).ToString("ddd", Marevo.Core.Loc.Culture).TrimEnd('.'), 11, Soft), new Point(0, r * 22 + 3));
             for (var c = 0; c < 24; c++)
             {
                 var show = Math.Clamp(drawn * 2 - (r + c) / 31.0, 0, 1);

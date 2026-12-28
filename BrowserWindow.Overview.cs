@@ -324,9 +324,9 @@ public partial class BrowserWindow
             card.BorderThickness = new Thickness(0);
             card.Padding = new Thickness(4);
             Ui.SetRadius(card, new CornerRadius(24));
-            AutomationProperties.SetName(card, "Abrir " + shown);
+            AutomationProperties.SetName(card, Marevo.Core.Loc.T("Abrir ") + Marevo.Core.Loc.T(shown));
 
-            var close = Ui.Tool(Ui.Close, "Fechar " + shown, () => CloseTab(tab), 11);
+            var close = Ui.Tool(Ui.Close, Marevo.Core.Loc.T("Fechar ") + Marevo.Core.Loc.T(shown), () => CloseTab(tab), 11);
             close.Width = close.Height = 28;
             var circle = Ui.Box(close, "Menu", 14);
             circle.HorizontalAlignment = HorizontalAlignment.Right;

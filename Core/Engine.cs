@@ -33,7 +33,7 @@ public static class Engine
 
     public static readonly Dictionary<string, (string Search, string Suggest)> SearchEngines = new()
     {
-        ["Google"] = ("https://www.google.com/search?q=", "https://suggestqueries.google.com/complete/search?client=firefox&hl=pt-BR&q="),
+        ["Google"] = ("https://www.google.com/search?q=", "https://suggestqueries.google.com/complete/search?client=firefox&q="),
         ["DuckDuckGo"] = ("https://duckduckgo.com/?q=", "https://duckduckgo.com/ac/?type=list&q="),
         ["Bing"] = ("https://www.bing.com/search?q=", "https://api.bing.com/osjson.aspx?query="),
         ["Ecosia"] = ("https://www.ecosia.org/search?q=", "https://ac.ecosia.org/autocomplete?type=list&q="),

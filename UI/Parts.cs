@@ -32,7 +32,7 @@ sealed class PartCard : Grid
         foreach (var m in measures)
         {
             var value = new TextBlock { FontSize = 19, FontWeight = FontWeights.SemiBold, Foreground = Hue.Text };
-            var button = Flat(new StackPanel { Margin = new Thickness(4, 1, 6, 1), Children = { value, new TextBlock { Text = m.Name, FontSize = 12, Foreground = Soft } } }, title + ", " + m.Name, () => { chosen = m; Draw(); });
+            var button = Flat(new StackPanel { Margin = new Thickness(4, 1, 6, 1), Children = { value, new TextBlock { Text = m.Name, FontSize = 12, Foreground = Soft } } }, Marevo.Core.Loc.T(title) + ", " + Marevo.Core.Loc.T(m.Name), () => { chosen = m; Draw(); });
             button.ToolTip = Marevo.Core.Loc.T("Mostrar {0} no gráfico").Replace("{0}", Marevo.Core.Loc.T(m.Name).ToLower());
             button.Visibility = Visibility.Collapsed;
             items.Add((m, button, value));
@@ -139,7 +139,7 @@ sealed class Parts : Screen
             var ram = await WindowsInfo.MemoryAsync();
             if (ram.Count == 0) return;
             if (ram.Max(m => m.Speed) is > 0 and var v) speed = v;
-            memory.Note = string.Join(", ", ram.GroupBy(m => (m.Size, m.Kind, m.Maker)).Select(g => $"{g.Count()}× {SizeText(g.Key.Size)} {g.Key.Kind} {g.Key.Maker}".Trim())) + ". A frequência é a que está configurada; ela não muda com o uso.";
+            memory.Note = string.Join(", ", ram.GroupBy(m => (m.Size, m.Kind, m.Maker)).Select(g => $"{g.Count()}× {SizeText(g.Key.Size)} {g.Key.Kind} {g.Key.Maker}".Trim())) + Marevo.Core.Loc.T(". A frequência é a que está configurada; ela não muda com o uso.");
         }
         catch (Exception ex) { Data.Log(ex); }
     }
@@ -186,11 +186,11 @@ sealed class Parts : Screen
         {
             if (!disks.TryGetValue(d.Number, out var card)) continue;
             card.Update(r);
-            var facts = new List<string> { $"Saúde: {d.Grade}", $"{(d.Ssd ? "SSD" : "disco rígido")} de {SizeText(d.Size)}" };
-            if (!double.IsNaN(d.Life)) facts.Add($"{N(d.Life)}% de vida restante");
-            if (!double.IsNaN(d.Hours)) facts.Add($"{N(d.Hours)} horas ligado");
-            if (!double.IsNaN(d.Written)) facts.Add($"{N(d.Written / 1e12, 1)} TB já gravados");
-            if (!double.IsNaN(d.Bad)) facts.Add(d.Bad == 0 ? "nenhum setor com defeito" : $"{N(d.Bad)} setores trocados por defeito");
+            var facts = new List<string> { Marevo.Core.Loc.F("Saúde: {0}", Marevo.Core.Loc.T(d.Grade)), Marevo.Core.Loc.F(d.Ssd ? "SSD de {0}" : "disco rígido de {0}", SizeText(d.Size)) };
+            if (!double.IsNaN(d.Life)) facts.Add(Marevo.Core.Loc.F("{0}% de vida restante", N(d.Life)));
+            if (!double.IsNaN(d.Hours)) facts.Add(Marevo.Core.Loc.F("{0} horas ligado", N(d.Hours)));
+            if (!double.IsNaN(d.Written)) facts.Add(Marevo.Core.Loc.F("{0} TB já gravados", N(d.Written / 1e12, 1)));
+            if (!double.IsNaN(d.Bad)) facts.Add(d.Bad == 0 ? Marevo.Core.Loc.T("nenhum setor com defeito") : Marevo.Core.Loc.F("{0} setores trocados por defeito", N(d.Bad)));
             card.Note = string.Join(", ", facts) + ".";
         }
     }
@@ -200,7 +200,7 @@ sealed class Parts : Screen
         files.Children.Clear();
         var list = r.Computer.Where(u => u.Read + u.Write > 1 << 20 && u.Name != "Sistema").OrderByDescending(u => u.Read + u.Write).Take(6).ToList();
         foreach (var u in list)
-            files.Children.Add(Row(u.Name, null, Say($"{SizeText(u.Read)} lidos   {SizeText(u.Write)} gravados", Soft, 12)));
+            files.Children.Add(Row(u.Name, null, Say(Marevo.Core.Loc.F("{0} lidos   {1} gravados", SizeText(u.Read), SizeText(u.Write)), Soft, 12)));
         files.Children.Add(new TextBlock { Text = "Desde que cada programa foi aberto.", FontSize = 12, Foreground = Soft, Margin = new Thickness(0, 6, 0, 0) });
     }
 }
@@ -237,7 +237,7 @@ sealed class EnergyScreen : Screen
             var kinds = new WrapPanel { VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(0, 0, 10, 0) };
             foreach (var (key, name) in Displays.Kinds.Select(k => (k.Key, k.Name)))
             {
-                var b = Flat(Say(name, null, 12), $"{d.Name}: {name}", () =>
+                var b = Flat(Say(name, null, 12), $"{d.Name}: {Marevo.Core.Loc.T(name)}", () =>
                 {
                     Save(c => c.Kind = key);
                     foreach (Button o in kinds.Children) o.Tag = (string)o.CommandParameter == key ? "on" : null;
@@ -262,7 +262,7 @@ sealed class EnergyScreen : Screen
 
     static bool Recording => Data.Settings.RecordMonitor;
     static string Num(double v) => v == 0 ? "" : v.ToString("0.##");
-    static double Parse(string t) => double.TryParse(t.Replace("R$", "").Trim(), System.Globalization.NumberStyles.AllowDecimalPoint, System.Globalization.CultureInfo.GetCultureInfo("pt-BR"), out var v) && v is >= 0 and < 100000 ? v : 0;
+    static double Parse(string t) => double.TryParse(t.Replace("R$", "").Replace('.', ',').Trim(), System.Globalization.NumberStyles.AllowDecimalPoint, System.Globalization.CultureInfo.GetCultureInfo("pt-BR"), out var v) && v is >= 0 and < 100000 ? v : 0;
     static string Money(double kwh) => Data.Settings.KwhPrice > 0 ? "R$ " + N(kwh * Data.Settings.KwhPrice, 2) : "—";
 
     public EnergyScreen()

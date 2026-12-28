@@ -73,7 +73,7 @@ public sealed class DownloadsView : Grid, IHeaded
     static FrameworkElement Line(UIElement name, string size, string when, double progress, params Button[] actions)
     {
         var grid = new Grid { MinHeight = 36 };
-        foreach (var width in new[] { new GridLength(1, GridUnitType.Star), new GridLength(150), new GridLength(110), new GridLength(190) })
+        foreach (var width in new[] { new GridLength(1, GridUnitType.Star), new GridLength(150), new GridLength(110), new GridLength(240) })
             grid.ColumnDefinitions.Add(new ColumnDefinition { Width = width });
         void Cell(UIElement e, int column) { SetColumn(e, column); grid.Children.Add(e); }
         TextBlock Text(string t) => new() { Text = t, FontSize = 12, Foreground = Soft, VerticalAlignment = VerticalAlignment.Center, TextAlignment = TextAlignment.Right };
@@ -108,7 +108,7 @@ public sealed class DownloadsView : Grid, IHeaded
 
     static Button Action(string text, string about, Action run)
     {
-        var b = Flat(new TextBlock { Text = text, FontSize = 12, Foreground = Hue.Text, Margin = new Thickness(6, 0, 6, 0) }, $"{text}: {about}", run);
+        var b = Flat(new TextBlock { Text = text, FontSize = 12, Foreground = Hue.Text, Margin = new Thickness(6, 0, 6, 0) }, $"{Marevo.Core.Loc.T(text)}: {about}", run);
         return b;
     }
 

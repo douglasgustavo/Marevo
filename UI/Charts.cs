@@ -300,7 +300,7 @@ sealed class Charts : ScrollViewer
         fpsBox.Value = double.IsNaN(r.Fps) ? "sem página à vista" : N(r.Fps) + " fps";
         netBox.Value = $"↓ {SizeText(r.Down)}/s   ↑ {SizeText(r.Up)}/s";
         diskBox.Value = $"lê {SizeText(r.DiskRead)}/s   grava {SizeText(r.DiskWrite)}/s";
-        tableBox.Value = table.Computer ? $"{N(r.ProcessCount)} no computador" : Ui.Count(r.Browser.Sum(b => b.Processes), "processo", "processos");
+        tableBox.Value = table.Computer ? Marevo.Core.Loc.F("{0} no computador", N(r.ProcessCount)) : Ui.Count(r.Browser.Sum(b => b.Processes), "processo", "processos");
         foreach (var d in new[] { cpu, gpu, fps, net, disk }) d.Update();
         table.Update();
     }

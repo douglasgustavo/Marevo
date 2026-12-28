@@ -129,3 +129,5 @@ Cópia da chave protegida por senha: `pwsh tools\key_backup.ps1` (e `-Restore` p
 ## Idiomas
 
 O código continua escrito em português. `Core/Loc.cs` traduz no momento em que o texto vai para a tela, usando `Assets/idiomas.tsv` (colunas separadas por tab: pt, en, es, fr, de, it, zh; `{0}` marca a parte que muda). **Frase nova de tela precisa de uma linha nesse arquivo**, senão aparece em português. Texto que não passa pelo WPF (páginas, barra de endereço, filtros de arquivo, `ToUpper()`) precisa chamar `Loc.T`. O instalador usa o mesmo dicionário; `MAREVO_LANG` força o idioma dele em testes.
+
+Frase montada com pedaços variáveis usa `Loc.F("modelo {0}", valor)`, e o modelo vai para o dicionário (evite modelos genéricos como `{0} de {1}`, que casam com outras frases). Números e datas saem com `Loc.Culture`.

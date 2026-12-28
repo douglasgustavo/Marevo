@@ -781,7 +781,7 @@ valor típico de um computador de mesa	typical value for a desktop computer	valo
 pelo tipo e pelo uso de cada disco	from each disk’s type and usage	según el tipo y el uso de cada disco	d’après le type et l’usage de chaque disque	nach Typ und Nutzung jedes Laufwerks	in base a tipo e uso di ogni disco	按各磁盘类型和使用情况
 aproximado, selo não informado	approximate, rating not provided	aproximado, sello no indicado	approximatif, label non renseigné	ungefähr, Siegel nicht angegeben	approssimato, certificazione non indicata	近似值，未填写认证
 aproximado, fonte sem selo	approximate, PSU without rating	aproximado, fuente sin sello	approximatif, alimentation sans label	ungefähr, Netzteil ohne Siegel	approssimato, alimentatore senza certificazione	近似值，电源无认证
-, {0}: aproveita {1}% nesta carga	, {0}: delivers {1}% at this load	, {0}: aprovecha {1}% con esta carga	, {0} : rendement de {1} % à cette charge	, {0}: {1} % Wirkungsgrad bei dieser Last	, {0}: efficienza {1}% a questo carico	，{0}：当前负载效率 {1}%
+, {0}: aproveita {1}% nesta carga	, {0}: {1}% efficient at this load	, {0}: aprovecha {1}% con esta carga	, {0} : rendement de {1} % à cette charge	, {0}: {1} % Wirkungsgrad bei dieser Last	, {0}: efficienza {1}% a questo carico	，{0}：当前负载效率 {1}%
 valor que você informou	value you entered	valor que indicaste	valeur saisie	von dir angegebener Wert	valore inserito	你填写的值
 Personalizado	Custom	Personalizado	Personnalisé	Eigene	Personalizzato	自定义
 Janela, menus e este monitor	Window, menus and this monitor	Ventana, menús y este monitor	Fenêtre, menus et ce moniteur	Fenster, Menüs und diese Anzeige	Finestra, menu e questo monitoraggio	窗口、菜单和本监视器
@@ -966,3 +966,36 @@ Navegador  ⇄	Browser  ⇄	Navegador  ⇄	Navigateur  ⇄	Browser  ⇄	Browser 
 navegador {0}%	browser {0}%	navegador {0}%	navigateur {0} %	Browser {0} %	browser {0}%	浏览器 {0}%
 de {0} GB	of {0} GB	de {0} GB	sur {0} Go	von {0} GB	di {0} GB	共 {0} GB
 {0}, últimos 2 minutos	{0}, last 2 minutes	{0}, últimos 2 minutos	{0}, 2 dernières minutes	{0}, letzte 2 Minuten	{0}, ultimi 2 minuti	{0}，最近 2 分钟
+{0} de {1} polegadas	{1}-inch {0}	{0} de {1} pulgadas	{0} de {1} pouces	{0}, {1} Zoll	{0} da {1} pollici	{1} 英寸 {0}
+{0}% de vida restante	{0}% life left	{0}% de vida restante	{0} % de vie restante	{0} % Restlebensdauer	{0}% di vita residua	剩余寿命 {0}%
+{0} horas ligado	{0} hours powered on	{0} horas encendido	{0} heures sous tension	{0} Betriebsstunden	{0} ore di accensione	通电 {0} 小时
+{0} setores trocados por defeito	{0} reallocated sectors	{0} sectores reasignados	{0} secteurs réalloués	{0} neu zugewiesene Sektoren	{0} settori riallocati	{0} 个重映射扇区
+{0} lidos   {1} gravados	{0} read   {1} written	{0} leídos   {1} escritos	{0} lus   {1} écrits	{0} gelesen   {1} geschrieben	{0} letti   {1} scritti	读取 {0}   写入 {1}
+{0}, {1}h: {2} min de uso	{0}, {1}:00: {2} min of use	{0}, {1} h: {2} min de uso	{0}, {1} h : {2} min d’utilisation	{0}, {1} Uhr: {2} Min. Nutzung	{0}, ore {1}: {2} min di utilizzo	{0} {1}时：使用 {2} 分钟
+hoje	today	hoy	auj.	heute	oggi	今天
+{0} vezes	{0} times	{0} veces	{0} fois	{0}-mal	{0} volte	{0} 次
+registro	record	registro	relevé	Eintrag	registrazione	条记录
+registros	records	registros	relevés	Einträge	registrazioni	条记录
+pente	memory stick	módulo	barrette	Riegel	banco	条内存
+pentes	memory sticks	módulos	barrettes	Riegel	banchi	条内存
+dia	day	día	jour	Tag	giorno	天
+dias	days	días	jours	Tage	giorni	天
+supondo 500 W	assuming 500 W	suponiendo 500 W	en supposant 500 W	bei angenommenen 500 W	presumendo 500 W	按 500 W 计
+fonte 80 Plus {0}	80 Plus {0} power supply	fuente 80 Plus {0}	alimentation 80 Plus {0}	80-Plus-{0}-Netzteil	alimentatore 80 Plus {0}	80 Plus {0} 电源
+, apagado	, off	, apagada	, éteint	, aus	, spento	，已关闭
+Registro WHEA {0}	WHEA record {0}	Registro WHEA {0}	Événement WHEA {0}	WHEA-Eintrag {0}	Evento WHEA {0}	WHEA 记录 {0}
+Versão {0}	Version {0}	Versión {0}	Version {0}	Version {0}	Versione {0}	版本 {0}
+Hoje, {0}	Today, {0}	Hoy, {0}	Aujourd’hui, {0}	Heute, {0}	Oggi, {0}	今天 {0}
+Ontem, {0}	Yesterday, {0}	Ayer, {0}	Hier, {0}	Gestern, {0}	Ieri, {0}	昨天 {0}
+Abrir: {0}	Open: {0}	Abrir: {0}	Ouvrir : {0}	Öffnen: {0}	Apri: {0}	打开：{0}
+SSD de {0}	{0} SSD	SSD de {0}	SSD de {0}	{0}-SSD	SSD da {0}	{0} 固态硬盘
+disco rígido de {0}	{0} hard disk	disco duro de {0}	disque dur de {0}	{0}-Festplatte	disco rigido da {0}	{0} 机械硬盘
+7 dias	7 days	7 días	7 jours	7 Tage	7 giorni	7 天
+30 dias	30 days	30 días	30 jours	30 Tage	30 giorni	30 天
+AJUSTES DO WINDOWS	WINDOWS SETTINGS	AJUSTES DE WINDOWS	RÉGLAGES WINDOWS	WINDOWS-EINSTELLUNGEN	IMPOSTAZIONI DI WINDOWS	WINDOWS 设置
+arquivo	file	archivo	fichier	Datei	file	个文件
+arquivos	files	archivos	fichiers	Dateien	file	个文件
+processo	process	proceso	processus	Prozess	processo	个进程
+processos	processes	procesos	processus	Prozesse	processi	个进程
+{0} no computador	{0} on this computer	{0} en el equipo	{0} sur l’ordinateur	{0} auf dem Computer	{0} nel computer	电脑上 {0} 个
+Ventoinha {0}	Fan {0}	Ventilador {0}	Ventilateur {0}	Lüfter {0}	Ventola {0}	风扇 {0}
