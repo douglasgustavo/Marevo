@@ -179,8 +179,8 @@ class Wizard : Window
         // Só dá para fixar um programa que está no menu Iniciar.
         pin.Click += (_, _) => { pinTaskbar = pin.IsChecked == true; if (pinTaskbar) { start.IsChecked = startLink = true; } start.IsEnabled = !pinTaskbar; };
         start.IsEnabled = !pinTaskbar;
-        var shortcuts = new StackPanel { Children = { desktop, start, pin } };
-        foreach (CheckBox box in shortcuts.Children) box.Margin = new Thickness(0, 0, 0, 6);
+        var shortcuts = new StackPanel { HorizontalAlignment = HorizontalAlignment.Center, Children = { desktop, start, pin } };
+        foreach (CheckBox box in shortcuts.Children) { box.Margin = new Thickness(0, 0, 0, 6); box.HorizontalAlignment = HorizontalAlignment.Left; }
         var path = new TextBlock { Foreground = Label, TextTrimming = TextTrimming.CharacterEllipsis, VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(0, 0, 10, 0) };
         var go = Push("", true, () => InstallAsync());
         var cards = new Dictionary<Kind, RadioButton>();
