@@ -175,7 +175,7 @@ O programa é `dist\Marevo.exe`. Requer o .NET 10 Desktop Runtime e o WebView2 R
 pwsh tools\make_installer.ps1
 ```
 
-Gera `instalador\Instalar Marevo.exe`, com o .NET incluído (Windows 10 2004 ou mais novo, 64 bits). A pessoa escolhe:
+Gera `instalador\Marevo.exe`, com o .NET incluído (Windows 10 2004 ou mais novo, 64 bits). A pessoa escolhe:
 
 | Tipo | Onde fica | Monitor |
 | --- | --- | --- |
