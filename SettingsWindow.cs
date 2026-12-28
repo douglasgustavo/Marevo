@@ -17,7 +17,7 @@ namespace Marevo;
 public class SettingsView : UserControl, IHeaded
 {
     readonly BrowserWindow owner;
-    BrowserTab tab => owner.Tabs.FirstOrDefault(t => t.Core != null); // o motor, para dados de sites e extensões
+    BrowserTab tab => owner.Tabs.FirstOrDefault(t => t.Core != null && !t.Shielded); // a aba privada tem um motor sem extensões // o motor, para dados de sites e extensões
     int current = -1;
     readonly ScrollViewer scroll = new() { VerticalScrollBarVisibility = ScrollBarVisibility.Auto };
     StackPanel body = new();

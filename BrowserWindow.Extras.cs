@@ -90,6 +90,8 @@ public partial class BrowserWindow
             items.Add(Ui.Item(x.Name, () => OpenExtensionPage(x.Id, x.Name, info.Popup ?? info.Options),
                 enabled: x.IsEnabled && (info.Popup ?? info.Options) != null));
         }
+        // O motor não roda extensões no modo privado: elas não alcançam essas páginas.
+        if (IsPrivate || current.Shielded) items.Add(Ui.Item("Extensões desligadas no modo privado", () => { }, enabled: false));
         items.Add(new Separator());
         items.Add(Ui.Item("Gerenciar Extensões…", () => OpenSettings(9), icon: Ui.Puzzle));
         Ui.Menu(Anchor(extensionButton), items.ToArray());
@@ -150,7 +152,7 @@ public partial class BrowserWindow
         var id = ChromeStore.ParseId(link);
         var profile = current?.Core?.Profile;
         if (id == null) { Alert.Show(this, "Link não reconhecido", "Cole o link da página da extensão na Chrome Web Store ou o ID dela."); return; }
-        if (IsPrivate || profile == null) { Alert.Show(this, "Indisponível na navegação privada", "Abra uma janela comum para instalar extensões."); return; }
+        if (IsPrivate || current.Shielded || profile == null) { Alert.Show(this, "Indisponível na navegação privada", "Abra uma janela comum para instalar extensões."); return; }
         if (installing) return;
         installing = true;
         try
