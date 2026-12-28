@@ -62,10 +62,11 @@ class Program
                 if (!Setup.Close(to)) return 2;
                 // Numa atualização, o atalho na área de trabalho fica como a pessoa deixou.
                 var desktop = !args.Contains("--no-desktop") && (!args.Contains("--update") || Setup.HasDesktop(kind == Kind.All));
+                var start = !args.Contains("--no-start") && (!args.Contains("--update") || Setup.HasStart(kind == Kind.All));
                 try
                 {
-                    if (kind == Kind.All && !Setup.Admin) Setup.Elevated(self, $"--silent --all --folder \"{to}\"" + (desktop ? "" : " --no-desktop"));
-                    else Setup.Install(kind, to, desktop, _ => { });
+                    if (kind == Kind.All && !Setup.Admin) Setup.Elevated(self, $"--silent --all --folder \"{to}\"" + (desktop ? "" : " --no-desktop") + (start ? "" : " --no-start"));
+                    else Setup.Install(kind, to, desktop, _ => { }, start);
                 }
                 // Reabre a versão que houver, mesmo se a permissão for negada. Quem reabre é o processo sem administrador.
                 finally { if (args.Contains("--relaunch")) Process.Start(new ProcessStartInfo(IOPath.Combine(to, "Marevo.exe")) { UseShellExecute = true }); }
@@ -163,7 +164,7 @@ class Wizard : Window
 
     Kind kind = Setup.Installed(true) != null || Setup.Installed(false) == null ? Kind.All : Kind.User;
     readonly Dictionary<Kind, string> folders = new();
-    bool desktopLink = true;
+    bool desktopLink = true, startLink = true, pinTaskbar;
 
     void AskInstall()
     {
@@ -172,13 +173,21 @@ class Wizard : Window
         var updating = Setup.Installed(true) != null || Setup.Installed(false) != null;
         var desktop = Check("Criar atalho na Área de Trabalho", desktopLink);
         desktop.Click += (_, _) => desktopLink = desktop.IsChecked == true;
+        var start = Check("Adicionar ao menu Iniciar", startLink);
+        var pin = Check("Fixar na barra de tarefas (o Windows pede sua confirmação)", pinTaskbar);
+        start.Click += (_, _) => startLink = start.IsChecked == true;
+        // Só dá para fixar um programa que está no menu Iniciar.
+        pin.Click += (_, _) => { pinTaskbar = pin.IsChecked == true; if (pinTaskbar) { start.IsChecked = startLink = true; } start.IsEnabled = !pinTaskbar; };
+        start.IsEnabled = !pinTaskbar;
+        var shortcuts = new StackPanel { Children = { desktop, start, pin } };
+        foreach (CheckBox box in shortcuts.Children) box.Margin = new Thickness(0, 0, 0, 6);
         var path = new TextBlock { Foreground = Label, TextTrimming = TextTrimming.CharacterEllipsis, VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(0, 0, 10, 0) };
         var go = Push("", true, () => InstallAsync());
         var cards = new Dictionary<Kind, RadioButton>();
         void Show()
         {
             path.Text = folders[kind]; path.ToolTip = folders[kind];
-            desktop.Visibility = kind == Kind.Portable ? Visibility.Collapsed : Visibility.Visible;
+            shortcuts.Visibility = kind == Kind.Portable ? Visibility.Collapsed : Visibility.Visible;
             go.Content = kind == Kind.Portable ? "Criar Portátil" : Current(kind) != null ? "Atualizar" : "Instalar";
         }
         RadioButton Option(Kind k, string title, string text)
@@ -198,7 +207,7 @@ class Wizard : Window
             Option(Kind.All, "Para todos, com leitura completa", "O monitor mostra também a temperatura do processador, da placa-mãe e as ventoinhas. Pede administrador."),
             Option(Kind.User, "Só para mim", "Não pede administrador. O monitor mostra o que o Windows informa."),
             Option(Kind.Portable, "Portátil", "Um único arquivo na pasta que você escolher. Não aparece no menu Iniciar nem como navegador padrão."),
-            new DockPanel { Margin = new Thickness(2, 6, 0, 12), Children = { choose, path } }, desktop, Buttons(Push("Cancelar", false, Close), go));
+            new DockPanel { Margin = new Thickness(2, 6, 0, 12), Children = { choose, path } }, shortcuts, Buttons(Push("Cancelar", false, Close), go));
         Show();
     }
 
@@ -224,14 +233,15 @@ class Wizard : Window
         foreach (var f in new[] { folder, other }) if (f != null && !await CloseBrowser(f, InstallAsync, AskInstall)) return;
         await Work("Instalando…", p =>
         {
-            if (all && !Setup.Admin) Setup.Elevated(Setup.Self, $"--silent --all --folder \"{folder}\"" + (desktopLink ? "" : " --no-desktop"));
-            else Setup.Install(kind, folder, desktopLink, p);
+            if (all && !Setup.Admin) Setup.Elevated(Setup.Self, $"--silent --all --folder \"{folder}\"" + (desktopLink ? "" : " --no-desktop") + (startLink ? "" : " --no-start"));
+            else Setup.Install(kind, folder, desktopLink, p, startLink);
             if (other != null) Program.Remove(other); // troca de tipo: sai a instalação anterior, ficam os dados
         }, () =>
         {
             var exe = IOPath.Combine(folder, "Marevo.exe");
             if (Setup.HasEngine())
-                Page("O Marevo está pronto", "Você também o encontra no menu Iniciar.", Buttons(Push("Concluir", false, Close), Push("Abrir o Marevo", true, () => { Start(exe); Close(); })));
+                Page("O Marevo está pronto", pinTaskbar ? "Ao abrir, o Windows pergunta se o Marevo pode ser fixado na barra de tarefas." : startLink ? "Você também o encontra no menu Iniciar." : "Abra pelo botão abaixo quando quiser começar.",
+                    Buttons(Push("Concluir", false, Close), Push(pinTaskbar ? "Abrir e Fixar" : "Abrir o Marevo", true, () => { Start(exe, pinTaskbar ? "--pin" : ""); Close(); })));
             else
                 Page("Falta um componente", "Para exibir páginas, o Marevo usa o WebView2 da Microsoft, que não está neste computador. Baixe o “Instalador do Evergreen” no site da Microsoft.",
                     Buttons(Push("Concluir", false, Close), Push("Abrir o Site da Microsoft", true, () => { Start("https://developer.microsoft.com/microsoft-edge/webview2/"); Close(); })));
@@ -295,7 +305,7 @@ class Wizard : Window
     }
 
     /// <summary>O navegador nunca é aberto como administrador, mesmo que o instalador esteja assim.</summary>
-    static void Start(string what) { try { if (Setup.Admin) Process.Start("explorer.exe", "\"" + what + "\""); else Process.Start(new ProcessStartInfo(what) { UseShellExecute = true }); } catch { } }
+    static void Start(string what, string arguments = "") { try { if (Setup.Admin) Process.Start("explorer.exe", "\"" + what + "\""); else Process.Start(new ProcessStartInfo(what, arguments) { UseShellExecute = true }); } catch { } }
 
     static Grid Buttons(params Button[] buttons)
     {

@@ -86,7 +86,9 @@ static class Setup
 
     public static bool HasDesktop(bool all) => File.Exists(DesktopLink(all)) || File.Exists(Path.Combine(Path.GetDirectoryName(DesktopLink(all)), "XBrowser.lnk"));
 
-    public static void Install(Kind kind, string folder, bool desktop, Action<double> progress)
+    public static bool HasStart(bool all) => File.Exists(StartLink(all)) || File.Exists(Path.Combine(Path.GetDirectoryName(StartLink(all)), "XBrowser.lnk"));
+
+    public static void Install(Kind kind, string folder, bool desktop, Action<double> progress, bool start = true)
     {
         var all = kind == Kind.All;
         folder = Choose(folder, kind);
@@ -95,7 +97,8 @@ static class Setup
         // Atalhos do nome antigo que apontam para esta instalação dão lugar aos novos.
         foreach (var l in new[] { StartLink(all), DesktopLink(all) }.Select(l => Path.Combine(Path.GetDirectoryName(l), "XBrowser.lnk")))
             if (File.Exists(l) && Target(l).StartsWith(folder + "\\", StringComparison.OrdinalIgnoreCase)) { File.Delete(l); desktop |= l == Path.Combine(Path.GetDirectoryName(DesktopLink(all)), "XBrowser.lnk"); }
-        Link(StartLink(all), folder);
+        if (start) Link(StartLink(all), folder);
+        else if (File.Exists(StartLink(all)) && Target(StartLink(all)).StartsWith(folder + "\\", StringComparison.OrdinalIgnoreCase)) File.Delete(StartLink(all));
         if (desktop) Link(DesktopLink(all), folder);
         progress(1);
         if (all) InstallSensors();

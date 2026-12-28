@@ -418,16 +418,47 @@ public partial class BrowserWindow
 
     // ---------- Downloads ----------
 
+    static readonly HashSet<string> Programs = new(".exe .msi .msp .mst .msix .msixbundle .appx .appxbundle .appref-ms .application .bat .cmd .com .scr .cpl .pif .ps1 .psm1 .vbs .vbe .js .jse .wsf .wsh .hta .jar .reg .dll .lnk .inf .iso .img .vhd .apk .sh .py .gadget".Split(' '));
+    static readonly Dictionary<CoreWebView2DownloadOperation, CoreWebView2> askers = new();
+
+    /// <summary>O programa já chegou inteiro e o motor espera a resposta ao aviso de segurança.</summary>
+    internal static bool Held(CoreWebView2DownloadOperation d) =>
+        d.State == CoreWebView2DownloadState.InProgress && askers.ContainsKey(d) && d.TotalBytesToReceive is > 0 && (ulong)d.BytesReceived >= (ulong)d.TotalBytesToReceive.Value;
+
+    /// <summary>Volta à aba que baixou e abre o aviso do motor, onde estão Manter e Excluir.</summary>
+    internal static async void ReviewDownload(CoreWebView2DownloadOperation d)
+    {
+        if (!askers.TryGetValue(d, out var core)) return;
+        var windows = Application.Current.Windows.OfType<BrowserWindow>().ToList();
+        var (window, tab) = windows.SelectMany(w => w.AllTabs.Where(t => t.Core == core).Select(t => (w, t))).FirstOrDefault();
+        if (tab == null) return;
+        window.Select(tab);
+        window.Activate();
+        await Task.Delay(250);
+        tab.Core?.OpenDefaultDownloadDialog();
+    }
+
     public void OnDownload(object sender, CoreWebView2DownloadStartingEventArgs e)
     {
-        e.Handled = true; // usa o painel próprio em vez do painel do motor
-        downloads.Insert(0, e.DownloadOperation);
+        // Programa sem assinatura o motor segura até a pessoa escolher Manter ou Excluir, e só o painel dele pergunta.
+        var program = Programs.Contains(System.IO.Path.GetExtension(e.ResultFilePath).ToLowerInvariant());
+        e.Handled = !program; // nos outros, o painel próprio no lugar do painel do motor
+        var operation = e.DownloadOperation; // o motor devolve um objeto novo a cada consulta
+        if (program && sender is CoreWebView2 core) askers[operation] = core;
+        downloads.Insert(0, operation);
         downloadButton.Visibility = Visibility.Visible;
-        e.DownloadOperation.StateChanged += (_, _) =>
+        var asked = false;
+        operation.BytesReceivedChanged += (_, _) =>
         {
-            if (e.DownloadOperation.State == CoreWebView2DownloadState.Completed) Toast("Download concluído.");
+            if (asked || !Held(operation)) return;
+            asked = true;
+            Toast("Programa aguardando: no aviso, clique com o botão direito no arquivo e escolha Manter.");
         };
-        Dispatcher.BeginInvoke(() => ShowDownloads(), DispatcherPriority.Background);
+        operation.StateChanged += (_, _) =>
+        {
+            if (operation.State == CoreWebView2DownloadState.Completed) Toast("Download concluído.");
+        };
+        if (!program) Dispatcher.BeginInvoke(() => ShowDownloads(), DispatcherPriority.Background);
     }
 
     void ShowDownloads()
@@ -450,9 +481,11 @@ public partial class BrowserWindow
                 {
                     CoreWebView2DownloadState.Completed => d.BytesReceived < 1048576 ? $"{Math.Max(1, d.BytesReceived / 1024)} KB" : $"{d.BytesReceived / 1048576.0:0.0} MB",
                     CoreWebView2DownloadState.Interrupted => "Interrompido",
+                    _ when Held(d) => "Aguardando sua confirmação",
                     _ => total is > 0 ? $"Baixando… {100.0 * d.BytesReceived / total.Value:0}%" : "Baixando…",
                 };
                 info.Children.Add(Ui.Text(state, 11, "Label2"));
+                if (Held(d)) info.Children.Add(Ui.Push("Manter ou excluir…", () => ReviewDownload(d)));
                 var row = new DockPanel { Margin = new Thickness(0, 8, 0, 0) };
                 if (d.State == CoreWebView2DownloadState.InProgress)
                 {

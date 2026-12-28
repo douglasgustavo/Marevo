@@ -302,16 +302,15 @@ public partial class BrowserWindow
             .Where(p => p.Url.Contains(text, StringComparison.OrdinalIgnoreCase) || p.Title.Contains(text, StringComparison.OrdinalIgnoreCase))
             .DistinctBy(p => p.Url).Take(5)
             .Select(p => (Ui.Globe, p.Title, p.Url, p.Url)));
-        rows.Add((Ui.Search, text, "Pesquisar no " + Data.Settings.SearchEngine, text));
+        rows.Add((Ui.Search, text, "Pesquisar no " + Engine.SearchName, text));
         Show(rows);
 
-        if (!Data.Settings.SearchSuggestions || IsPrivate || text.Contains("://")) return;
+        if (!Data.Settings.SearchSuggestions || IsPrivate || current?.Shielded == true || Engine.SuggestAddress == null || text.Contains("://")) return;
         await Task.Delay(160);
         if (request != suggestionRequest) return;
         try
         {
-            var engine = Engine.SearchEngines[Data.Settings.SearchEngine];
-            using var doc = JsonDocument.Parse(await http.GetStringAsync(engine.Suggest + Uri.EscapeDataString(text)));
+            using var doc = JsonDocument.Parse(await http.GetStringAsync(Engine.SuggestAddress + Uri.EscapeDataString(text)));
             if (request != suggestionRequest) return;
             rows.AddRange(doc.RootElement[1].EnumerateArray().Select(v => v.GetString()).Where(v => v != text).Take(5)
                 .Select(v => (Ui.Search, v, "", v)));

@@ -121,6 +121,7 @@ public partial class BrowserWindow
     Button NewTabButton()
     {
         var b = Ui.Tool(Ui.Plus, "Nova aba (Ctrl+T)", () => NewTab());
+        AcceptDrop(b);
         // Como no Safari, o botão direito lista as abas fechadas recentemente.
         b.ContextMenuOpening += (_, e) =>
         {

@@ -170,6 +170,7 @@ public partial class BrowserWindow
 
         // Barra inferior flutuante, como no iOS.
         var plus = Ui.Tool(Ui.Plus, "Nova aba", () => NewTab(), 20);
+        AcceptDrop(plus);
         Float(Glass(plus, 22), HorizontalAlignment.Left, VerticalAlignment.Bottom);
 
         tabCount = Ui.Text(Ui.Count(tabs.Count, "Aba", "Abas"), 13, "Label", FontWeights.SemiBold);

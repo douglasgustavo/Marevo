@@ -31,6 +31,8 @@ public class Settings
     public bool HelloAutofill { get; set; } = true;
     // Busca
     public string SearchEngine { get; set; } = "Google";
+    /// <summary>Endereço da busca personalizada, com %s no lugar do que se procura.</summary>
+    public string CustomSearch { get; set; } = "";
     public bool SearchSuggestions { get; set; } = true;
     // Segurança e privacidade
     public bool FraudWarning { get; set; } = true;

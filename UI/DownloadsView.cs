@@ -147,7 +147,9 @@ public sealed class DownloadsView : Grid, IHeaded
             var path = d.ResultFilePath;
             var total = (long)(d.TotalBytesToReceive ?? 0);
             var progress = total > 0 ? d.BytesReceived / (double)total : 0;
-            if (d.State == CoreWebView2DownloadState.InProgress)
+            if (BrowserWindow.Held(d))
+                now.Children.Add(Line(Name(path), Size(d.BytesReceived), "aguardando você", 0, Action("Manter ou excluir…", System.IO.Path.GetFileName(path), () => BrowserWindow.ReviewDownload(d))));
+            else if (d.State == CoreWebView2DownloadState.InProgress)
                 now.Children.Add(Line(Name(path), total > 0 ? $"{Size(d.BytesReceived)} de {Size(total)}" : Size(d.BytesReceived), total > 0 ? $"{progress * 100:0}%" : "baixando", progress, Action("Cancelar", System.IO.Path.GetFileName(path), d.Cancel)));
             else if (d.State == CoreWebView2DownloadState.Completed)
                 now.Children.Add(Line(Name(path), Size(d.BytesReceived), "concluído", 0, Actions(path)));

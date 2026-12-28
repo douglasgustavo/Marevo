@@ -441,7 +441,9 @@ public class SettingsView : UserControl, IHeaded
     void Search()
     {
         Section();
-        Choice("Ferramenta de busca", S.SearchEngine, v => S.SearchEngine = v, Engine.SearchEngines.Keys.Select(k => (k, k)).ToArray());
+        Choice("Ferramenta de busca", S.SearchEngine, v => S.SearchEngine = v, Engine.SearchEngines.Keys.Append(Engine.Custom).Select(k => (k, k)).ToArray());
+        Field("Busca personalizada", S.CustomSearch, v => S.CustomSearch = v);
+        Note("Para usar outra ferramenta, escolha “Personalizado” e cole o endereço da busca dela, com %s no lugar do que se procura. Exemplo: https://br.search.yahoo.com/search?p=%s");
         Switch("Incluir sugestões da ferramenta de busca", S.SearchSuggestions, v => S.SearchSuggestions = v);
         Note("Com as sugestões ativadas, o texto digitado no campo de endereço é enviado à ferramenta de busca. Janelas privadas nunca enviam.");
     }

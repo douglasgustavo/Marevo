@@ -40,6 +40,29 @@ public static class Engine
         ["Brave"] = ("https://search.brave.com/search?q=", "https://search.brave.com/api/suggest?q="),
     };
 
+    public const string Custom = "Personalizado";
+
+    /// <summary>A ferramenta escolhida. A personalizada não tem sugestões.</summary>
+    static (string Search, string Suggest) Chosen =>
+        Data.Settings.SearchEngine == Custom && CustomTemplate(Data.Settings.CustomSearch) is { } own ? (own, null)
+        : SearchEngines.TryGetValue(Data.Settings.SearchEngine, out var e) ? e : SearchEngines["Google"];
+
+    public static string SuggestAddress => Chosen.Suggest;
+
+    public static string SearchName =>
+        Data.Settings.SearchEngine == Custom && CustomTemplate(Data.Settings.CustomSearch) is { } own ? Host(own.Replace("%s", "x"))
+        : SearchEngines.ContainsKey(Data.Settings.SearchEngine) ? Data.Settings.SearchEngine : "Google";
+
+    /// <summary>Endereço de busca válido (com %s), ou nulo. Sem %s, o texto vai no fim.</summary>
+    public static string CustomTemplate(string url)
+    {
+        url = url?.Trim() ?? "";
+        if (url.Length == 0) return null;
+        if (!url.Contains("://")) url = "https://" + url;
+        if (!url.Contains("%s")) url += "%s";
+        return Uri.TryCreate(url.Replace("%s", "x"), UriKind.Absolute, out var u) && u.Scheme is "http" or "https" ? url : null;
+    }
+
     /// <summary>Transforma o texto digitado em endereço ou pesquisa.</summary>
     public static string Resolve(string input)
     {
@@ -56,8 +79,9 @@ public static class Engine
             if (head.Contains('.') && !head.EndsWith('.') && Uri.TryCreate("https://" + s, UriKind.Absolute, out var w))
                 return w.AbsoluteUri;
         }
-        var engine = SearchEngines.TryGetValue(Data.Settings.SearchEngine, out var e) ? e : SearchEngines["Google"];
-        return engine.Search + Uri.EscapeDataString(s);
+        var search = Chosen.Search;
+        var query = Uri.EscapeDataString(s);
+        return search.Contains("%s") ? search.Replace("%s", query) : search + query;
     }
 
     public static string Host(string url) =>

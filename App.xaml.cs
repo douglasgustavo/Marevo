@@ -42,6 +42,7 @@ public partial class App : Application
         var window = new BrowserWindow(Data.Settings.CurrentProfile, false);
         window.Show();
         window.Restore(url);
+        if (e.Args.Contains("--pin")) _ = window.PinToTaskbarAsync();
         Recorder.Start();
         if (Data.Settings.CheckUpdates && !Core.Package.Store) _ = Core.NewVersion.CheckAsync();
         SingleInstance.Listen(u => Dispatcher.Invoke(() =>
