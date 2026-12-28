@@ -68,7 +68,7 @@ public partial class BrowserWindow
 
     public async Task RefreshExtensionsAsync()
     {
-        var profile = tabs.Select(t => t.Core).FirstOrDefault(c => c != null)?.Profile;
+        var profile = tabs.Where(t => !t.Shielded).Select(t => t.Core).FirstOrDefault(c => c != null)?.Profile;
         if (profile == null || IsPrivate) return;
         try
         {

@@ -94,6 +94,8 @@ public partial class BrowserWindow : Window
         _ => Engine.StartUrl,
     };
 
+    public IEnumerable<BrowserTab> AllTabs => tabs;
+
     public BrowserTab AddTab(string url, BrowserTab after = null)
     {
         var tab = new BrowserTab(this, url);
@@ -132,7 +134,7 @@ public partial class BrowserWindow : Window
     {
         var i = tabs.IndexOf(tab);
         if (i < 0) return;
-        if (!IsPrivate && !tab.IsStart) closed.Push((tab.Url, tab.Shielded));
+        if (!IsPrivate && !tab.IsStart && !tab.Shielded) closed.Push((tab.Url, tab.Shielded));
         tabs.RemoveAt(i);
         tab.Dispose();
         if (tabs.Count == 0)
@@ -160,10 +162,10 @@ public partial class BrowserWindow : Window
     void SaveSession()
     {
         if (IsPrivate || emptied) return; // a última aba foi para outra janela
-        if (group != null) { group.Urls = tabs.Where(t => !t.IsInternal).Select(t => t.Url).ToList(); }
+        if (group != null) { group.Urls = tabs.Where(t => !t.IsInternal && !t.Shielded).Select(t => t.Url).ToList(); }
         else
         {
-            Profile.Session = tabs.Where(t => !t.IsStart || t.Pinned)
+            Profile.Session = tabs.Where(t => !t.Shielded && (!t.IsStart || t.Pinned))
                 .Select(t => new SessionTab { Url = t.Url, Title = t.Title, Pinned = t.Pinned, Shielded = t.Shielded }).ToList();
         }
         Data.Save(false);
@@ -187,7 +189,7 @@ public partial class BrowserWindow : Window
     void NewGroup()
     {
         var g = new TabGroup { Name = $"Grupo {Profile.Groups.Count + 1}" };
-        g.Urls = tabs.Where(t => !t.IsInternal).Select(t => t.Url).ToList();
+        g.Urls = tabs.Where(t => !t.IsInternal && !t.Shielded).Select(t => t.Url).ToList();
         Profile.Groups.Add(g);
         OpenGroup(g);
         ShowSidebar("groups");
@@ -233,7 +235,7 @@ public partial class BrowserWindow : Window
         if (current?.View == null) return;
         var z = delta == 0 ? Data.Settings.DefaultZoom : Math.Clamp(current.View.ZoomFactor + delta, .5, 3);
         current.View.ZoomFactor = z;
-        if (!IsPrivate && current.Host.Length > 0) { Data.Site(current.Host, true).Zoom = delta == 0 ? 0 : z; Data.Save(false); }
+        if (!IsPrivate && !current.Shielded && current.Host.Length > 0) { Data.Site(current.Host, true).Zoom = delta == 0 ? 0 : z; Data.Save(false); }
         Toast($"Zoom {z:P0}");
     }
 

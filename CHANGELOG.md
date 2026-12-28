@@ -2,6 +2,10 @@
 
 A versão tem duas partes (`1.01`, `1.02`, …) e sobe 0.01 a cada lançamento com `tools\release.ps1`. Escreva a entrada nova aqui **antes** de lançar.
 
+## 1.21 — 28/12/2026
+
+- A aba privada (Modo Privacidade nesta aba) usa os logins e cookies que você já tem, mas não grava nada: nem histórico, nem senhas, nem cookies novos, e não volta ao reabrir o navegador. Ao ligar ou desligar, a página é recarregada.
+
 ## 1.20 — 28/12/2026
 
 - Primeira versão entregue pela atualização automática.

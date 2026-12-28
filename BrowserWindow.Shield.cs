@@ -16,7 +16,13 @@ public partial class BrowserWindow
 
     public void SetShield(BrowserTab tab, bool on)
     {
-        tab.Shielded = on;
+        if (tab.Shielded != on)
+        {
+            tab.Shielded = on;
+            // A página é recarregada no outro perfil.
+            tab.Recreate();
+            if (tab == current) Select(tab, true);
+        }
         ApplyTabShield();
         RenderTabs();
         UpdateChrome(false);

@@ -447,7 +447,7 @@ public class SettingsView : UserControl, IHeaded
         Switch("Bloquear cookies de terceiros *", S.BlockThirdPartyCookies, v => S.BlockThirdPartyCookies = v);
         Switch("Bloqueio estrito de rastreadores", S.StrictTracking, v => { S.StrictTracking = v; Data.Save(); });
         Switch("Dificultar a identificação do computador (impressão digital)", S.ResistFingerprinting, v => { S.ResistFingerprinting = v; Data.Save(); });
-        Switch("Não guardar histórico das abas em Modo Privacidade", S.NoHistoryShielded, v => S.NoHistoryShielded = v);
+        Note("A aba privada usa os logins que você já tem e não grava histórico, senhas nem cookies novos.");
         Note("Cookies bloqueados e bloqueio estrito podem impedir logins e vídeos incorporados em alguns sites. A impressão digital fica mais difícil de ler, mas não impossível.");
 
         Section("Conexão");

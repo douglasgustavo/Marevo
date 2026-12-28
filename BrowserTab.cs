@@ -19,9 +19,12 @@ public partial class BrowserTab
     public BitmapImage Icon { get; private set; }
     public BitmapImage Thumbnail { get; private set; }
     public bool Pinned, Loading, Sleeping, CanRead;
-    /// <summary>Modo Privacidade só desta aba: fora de prints e gravações.</summary>
+    /// <summary>
+    /// Aba privada: fora de prints e gravações, usa os logins que já existem e não grava nada (histórico, senhas,
+    /// cookies novos, sessão). Para isso ela roda num perfil que só existe na memória, com uma cópia dos cookies.
+    /// </summary>
     public bool Shielded;
-    bool Forgotten => Shielded && Data.Settings.NoHistoryShielded;
+    bool NoRecord => window.IsPrivate || Shielded;
     public int Blocked;
     public double Progress;
     public DateTime LastActive = DateTime.Now;
@@ -59,25 +62,29 @@ public partial class BrowserTab
             window.Views.Children.Add(Native);
             return true;
         }
-        View = new WebView2 { Visibility = Visibility.Hidden };
+        var view = View = new WebView2 { Visibility = Visibility.Hidden };
+        var borrow = Shielded && !window.IsPrivate;
         Paint(Url);
         window.Views.Children.Add(Face);
         try
         {
             var options = Engine.Environment.CreateCoreWebView2ControllerOptions();
-            options.ProfileName = window.ProfileId;
-            options.IsInPrivateModeEnabled = window.IsPrivate;
-            await View.EnsureCoreWebView2Async(Engine.Environment, options);
+            // Nome à parte: a janela privada não pode receber os logins emprestados à aba privada.
+            options.ProfileName = borrow ? window.ProfileId + "-aba" : window.ProfileId;
+            options.IsInPrivateModeEnabled = NoRecord;
+            await view.EnsureCoreWebView2Async(Engine.Environment, options);
+            if (borrow && View == view) await BorrowCookiesAsync();
         }
         catch (Exception ex)
         {
             Data.Log(ex);
-            window.Views.Children.Remove(Face);
+            if (View != view) return false;
+            window.Views.Children.Remove(view);
             View = null;
             ready = null;
             return false;
         }
-        if (View == null) return false; // fechada durante a criação
+        if (View != view) return false; // fechada ou recriada durante a criação
 
         var core = Core;
         core.SetVirtualHostNameToFolderMapping("xbrowser.start", Engine.AssetsFolder, CoreWebView2HostResourceAccessKind.DenyCors);
@@ -117,6 +124,53 @@ public partial class BrowserTab
         return true;
     }
 
+    /// <summary>Copia os cookies do perfil para a aba privada. Só na ida: nada volta.</summary>
+    async Task BorrowCookiesAsync()
+    {
+        var all = Application.Current.Windows.OfType<BrowserWindow>().Where(w => !w.IsPrivate && w.ProfileName == window.ProfileName)
+            .SelectMany(w => w.AllTabs).Where(t => t != this && t.Core != null).ToList();
+        if (all.Any(t => t.Shielded)) return; // a memória privada já está aberta, com o que aconteceu nela
+        var source = all.FirstOrDefault()?.Core;
+        WebView2 helper = null;
+        try
+        {
+            if (source == null)
+            {
+                helper = new WebView2 { Visibility = Visibility.Hidden };
+                window.Views.Children.Add(helper);
+                var options = Engine.Environment.CreateCoreWebView2ControllerOptions();
+                options.ProfileName = window.ProfileId;
+                await helper.EnsureCoreWebView2Async(Engine.Environment, options);
+                source = helper.CoreWebView2;
+            }
+            var cookies = await source.CookieManager.GetCookiesAsync(null);
+            if (Core == null) return;
+            var target = Core.CookieManager;
+            foreach (var c in cookies)
+            {
+                var copy = target.CreateCookie(c.Name, c.Value, c.Domain, c.Path);
+                if (!c.IsSession) copy.Expires = c.Expires;
+                copy.IsHttpOnly = c.IsHttpOnly;
+                copy.IsSecure = c.IsSecure;
+                copy.SameSite = c.SameSite;
+                target.AddOrUpdateCookie(copy);
+            }
+        }
+        catch (Exception ex) { Data.Log(ex); }
+        finally
+        {
+            if (helper != null) { window.Views.Children.Remove(helper); helper.Dispose(); }
+        }
+    }
+
+    /// <summary>Troca o perfil da aba (comum ou privada): o motor só deixa escolher na criação.</summary>
+    public void Recreate()
+    {
+        if (View == null) return;
+        Dispose();
+        (ready, youtubeId, signalId, fingerprintId, Sleeping, Loading, slim, Blocked) = (null, null, null, null, false, false, false, 0);
+    }
+
     string signalId, fingerprintId;
     /// <summary>Liga ou desliga um script que roda antes de cada página.</summary>
     async Task<string> Keep(string id, bool wanted, string script)
@@ -132,7 +186,7 @@ public partial class BrowserTab
         var s = Data.Settings;
         var cs = Core.Settings;
         cs.IsScriptEnabled = s.JavaScript;
-        cs.IsGeneralAutofillEnabled = s.AutofillForms && !window.IsPrivate;
+        cs.IsGeneralAutofillEnabled = s.AutofillForms && !NoRecord;
         cs.IsPasswordAutosaveEnabled = false; // usa o cofre próprio, que permite importar e exportar
         cs.AreDevToolsEnabled = s.DevTools;
         cs.IsReputationCheckingRequired = s.FraudWarning;
@@ -213,8 +267,11 @@ public partial class BrowserTab
             : Engine.Environment.CreateWebResourceResponse(null, 307, "Blocked", "Location: data:,");
         Blocked++;
         var blocked = Engine.Host(url);
-        Data.Db.Trackers[blocked] = Data.Db.Trackers.GetValueOrDefault(blocked) + 1;
-        Data.SaveLater();
+        if (!NoRecord)
+        {
+            Data.Db.Trackers[blocked] = Data.Db.Trackers.GetValueOrDefault(blocked) + 1;
+            Data.SaveLater();
+        }
         window.RefreshShield(this);
     }
 
@@ -277,7 +334,7 @@ public partial class BrowserTab
         if (!IsStart) Marevo.Core.Monitor.Leave(this);
         var site = Data.Site(Host);
         View.ZoomFactor = site.Zoom > 0 ? site.Zoom : Data.Settings.DefaultZoom;
-        if (e.IsSuccess && !IsStart && !IsRefusedPage && !window.IsPrivate && !Forgotten && Url.StartsWith("http"))
+        if (e.IsSuccess && !IsStart && !IsRefusedPage && !NoRecord && Url.StartsWith("http"))
         {
             var history = window.Profile.History;
             if (history.Count == 0 || history[0].Url != Url)
@@ -330,7 +387,7 @@ public partial class BrowserTab
                 var copy = new MemoryStream();
                 await stream.CopyToAsync(copy);
                 Icon = ToImage(copy, 32);
-                if (!window.IsPrivate && !Forgotten && Icon != null) Icons.Save(Host, copy.ToArray());
+                if (!NoRecord && Icon != null) Icons.Save(Host, copy.ToArray());
             }
             window.Refresh(this);
         }
@@ -398,7 +455,7 @@ public partial class BrowserTab
             if (origin == null) return;
             var user = m.GetProperty("user").GetString() ?? "";
             var password = m.GetProperty("password").GetString();
-            if (!string.IsNullOrEmpty(password)) window.OfferPassword(origin, user, password);
+            if (!string.IsNullOrEmpty(password) && !NoRecord) window.OfferPassword(origin, user, password);
         }
         catch (Exception ex) { Data.Log(ex); }
     }
@@ -569,7 +626,7 @@ public partial class BrowserTab
         allow = Alert.Show(window, $"Permitir que “{host}” possa {what}?", "Você pode mudar isso depois em Ajustes › Sites.", "Permitir", "Não Permitir");
         e.State = allow ? CoreWebView2PermissionState.Allow : CoreWebView2PermissionState.Deny;
         e.SavesInProfile = false;
-        if (!window.IsPrivate) { Data.Site(host, true).Permissions[key] = allow; Data.Save(false); }
+        if (!NoRecord) { Data.Site(host, true).Permissions[key] = allow; Data.Save(false); }
     }
 
     public void Navigate(string url)

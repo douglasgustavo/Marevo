@@ -618,7 +618,7 @@ public partial class BrowserWindow
                 Ui.Item("Modo Privacidade Nesta Aba", () =>
                 {
                     SetShield(tab, !tab.Shielded);
-                    if (tab.Shielded) Toast("Com esta aba à vista, a janela não aparece em prints nem gravações.");
+                    if (tab.Shielded) Toast("Aba privada: usa os seus logins, não grava nada e não aparece em prints.");
                 }, check: tab.Shielded, icon: Ui.Shield),
                 Ui.Item(tab.Pinned ? "Desafixar Aba" : "Fixar Aba", () =>
                 {

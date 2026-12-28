@@ -43,7 +43,6 @@ public class Settings
     public bool HideWebRtcAddress { get; set; }
     public bool ResistFingerprinting { get; set; }
     public bool DoNotTrack { get; set; } = true;
-    public bool NoHistoryShielded { get; set; } = true;
     public bool ShowWelcome { get; set; }                     // só na primeira instalação
     public bool BlockAds { get; set; } = true;
     public bool BlockYouTubeAds { get; set; } = true;
