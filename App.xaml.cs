@@ -58,6 +58,7 @@ public partial class App : Application
     {
         Recorder.Flush();
         Data.SaveNow();
+        NewVersion.InstallOnExit();
         base.OnExit(e);
     }
 }

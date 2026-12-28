@@ -187,17 +187,18 @@ public class SettingsView : UserControl, IHeaded
         Row("Informações da versão", Ui.Push("Copiar", () => Clipboard.SetText($"Marevo {version}\nWebView2 {engine}\n{runtime}\n{system}")));
         Note("O motor de páginas é atualizado pelo próprio Windows, junto com o WebView2.");
         Section("Atualização");
-        var state = Ui.Text(NewVersion.Newer is { } newer ? $"A versão {newer} está disponível" : "", 12, "Label2");
+        var state = Ui.Text(NewVersion.Newer is { } newer ? $"A versão {newer} está {(NewVersion.Ready ? "pronta: use o menu ⋯" : "disponível")}" : "", 12, "Label2");
         Row("Procurar versão nova", new StackPanel { Orientation = Orientation.Horizontal, Children = { state, Ui.Push(NewVersion.Newer == null ? "Procurar" : "Baixar", async () =>
         {
             if (NewVersion.Newer != null) { owner.NewTab(NewVersion.Page); return; }
             state.Text = "Procurando…";
-            state.Text = !await NewVersion.CheckAsync() ? "Não foi possível verificar agora" : NewVersion.Newer is { } found ? $"A versão {found} está disponível no menu ⋯" : "Esta é a versão mais recente";
+            state.Text = !await NewVersion.CheckAsync() ? "Não foi possível verificar agora" : NewVersion.Newer is { } found ? $"A versão {found} está {(NewVersion.Ready ? "pronta" : "disponível")} no menu ⋯" : "Esta é a versão mais recente";
         }) } });
         state.Margin = new Thickness(0, 0, 12, 0);
         state.VerticalAlignment = VerticalAlignment.Center;
         Switch("Verificar ao abrir o Marevo", S.CheckUpdates, v => S.CheckUpdates = v);
-        Note("A verificação pergunta ao GitHub qual é a última versão publicada. Nada é baixado nem instalado sozinho.");
+        Switch("Baixar e instalar sozinho", S.AutoUpdate, v => S.AutoUpdate = v);
+        Note("A versão nova vem das publicações no GitHub e só é instalada se estiver assinada pelo projeto. Na instalação para todos, o Windows pede permissão.");
         Section("Créditos");
         Credit("Chromium", "Motor das páginas · The Chromium Authors · BSD");
         Credit("Microsoft Edge WebView2", "Liga o motor ao navegador · © Microsoft · licença própria da Microsoft");

@@ -60,8 +60,15 @@ class Program
                 var to = After("--folder") ?? (kind == Kind.Portable ? null : Setup.Installed(kind == Kind.All)) ?? Setup.Default(kind);
                 if (kind == Kind.Portable) { Setup.MakePortable(to, _ => { }); return 0; }
                 if (!Setup.Close(to)) return 2;
-                if (kind == Kind.All && !Setup.Admin) Setup.Elevated(self, $"--silent --all --folder \"{to}\"" + (args.Contains("--no-desktop") ? " --no-desktop" : ""));
-                else Setup.Install(kind, to, !args.Contains("--no-desktop"), _ => { });
+                // Numa atualização, o atalho na área de trabalho fica como a pessoa deixou.
+                var desktop = !args.Contains("--no-desktop") && (!args.Contains("--update") || Setup.HasDesktop(kind == Kind.All));
+                try
+                {
+                    if (kind == Kind.All && !Setup.Admin) Setup.Elevated(self, $"--silent --all --folder \"{to}\"" + (desktop ? "" : " --no-desktop"));
+                    else Setup.Install(kind, to, desktop, _ => { });
+                }
+                // Reabre a versão que houver, mesmo se a permissão for negada. Quem reabre é o processo sem administrador.
+                finally { if (args.Contains("--relaunch")) Process.Start(new ProcessStartInfo(IOPath.Combine(to, "Marevo.exe")) { UseShellExecute = true }); }
             }
             else
             {

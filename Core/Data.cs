@@ -20,6 +20,7 @@ public class Settings
     public string City { get; set; } = "";
     public bool ShowNews { get; set; } = true;
     public bool CheckUpdates { get; set; } = true;          // pergunta ao GitHub ao abrir
+    public bool AutoUpdate { get; set; } = true;            // baixa e instala a versão nova, se for assinada
     // Abas
     public string TabLayout { get; set; } = "separate";      // separate | compact
     public bool LinksInTabs { get; set; } = true;

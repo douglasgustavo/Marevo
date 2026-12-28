@@ -84,6 +84,8 @@ static class Setup
         return false;
     }
 
+    public static bool HasDesktop(bool all) => File.Exists(DesktopLink(all)) || File.Exists(Path.Combine(Path.GetDirectoryName(DesktopLink(all)), "XBrowser.lnk"));
+
     public static void Install(Kind kind, string folder, bool desktop, Action<double> progress)
     {
         var all = kind == Kind.All;

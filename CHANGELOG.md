@@ -2,6 +2,14 @@
 
 A versão tem duas partes (`1.01`, `1.02`, …) e sobe 0.01 a cada lançamento com `tools\release.ps1`. Escreva a entrada nova aqui **antes** de lançar.
 
+## 1.20 — 28/12/2026
+
+- Primeira versão entregue pela atualização automática.
+
+## 1.19 — 28/12/2026
+
+- Atualização automática: o Marevo instalado baixa a versão nova, confere a assinatura e instala ao reiniciar pelo menu ⋯ (na instalação só para você, também ao fechar). Dá para desligar em Ajustes › Sobre.
+
 ## 1.18 — 28/12/2026
 
 - Créditos revistos na tela Sobre.

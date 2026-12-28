@@ -20,4 +20,5 @@ if (-not (Select-String -Path "$root\CHANGELOG.md" -Pattern "^## $([regex]::Esca
 & dotnet publish $project -c Release -o "$root\dist" -nologo -v q
 if ($LASTEXITCODE) { throw 'dotnet publish falhou.' }
 & "$PSScriptRoot\make_installer.ps1"
+& "$PSScriptRoot\sign.ps1"
 Write-Host "Marevo $version pronto."

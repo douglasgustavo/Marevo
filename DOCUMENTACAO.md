@@ -116,3 +116,7 @@ O dono pediu o efeito e depois pediu para tirar. O WebView2 não tem o inset de 
 Repositório: https://github.com/douglasgustavo/Marevo (público, MIT). O aviso de versão nova (`Core/NewVersion.cs`) lê a última *Release*; a marca da versão precisa ser `vN.NN`.
 
 Continuam de propósito com o nome antigo, para a atualização não perder nada: a pasta `%LOCALAPPDATA%\XBrowser` de quem já usava, as chaves de desinstalação e de navegador no Registro (`XBrowser`, `XBrowserHTML`), o serviço e a pasta dos sensores (`XBrowserSensores`), o grupo de regras do firewall, os endereços internos `xbrowser://` e `xbrowser.start` e a marca do portátil.
+
+### Atualização automática (1.19)
+
+`tools/release.ps1` termina em `tools/sign.ps1`, que gera `instalador/Instalar-Marevo-N.NN.exe` e o `.sig` ao lado. **A Release precisa levar os dois**; sem o `.sig` o navegador só avisa. A chave privada fica em `%USERPROFILE%\.marevo\chave-de-assinatura.bin`, cifrada com a conta do Windows, fora do repositório: se ela se perder, as cópias já instaladas não aceitam mais versões novas (é preciso publicar outra chave em `Core/Signature.cs` e instalar à mão).

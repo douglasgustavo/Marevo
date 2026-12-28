@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/imagens/banner.png" alt="Marevo: navegador simples, rápido e seguro" width="100%"></p>
 
 <p align="center">
-<img alt="Versão 1.18" src="https://img.shields.io/badge/vers%C3%A3o-1.18-0B5F66">
+<img alt="Versão 1.20" src="https://img.shields.io/badge/vers%C3%A3o-1.20-0B5F66">
 <img alt="Licença MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-34E0C8">
 <img alt="Feito em C#" src="https://img.shields.io/badge/feito%20em-C%23%20%2F%20.NET%2010-512BD4">
 <img alt="Sem conta" src="https://img.shields.io/badge/conta-n%C3%A3o%20precisa-EE4C74">
@@ -33,7 +33,7 @@ Para quem gosta de saber o que acontece por dentro, há um monitor do computador
 
 Precisa de Windows 10 (2004 ou mais novo) ou Windows 11, 64 bits.
 
-1. Baixe **Instalar-Marevo-1.18.exe** na [página de versões](https://github.com/douglasgustavo/Marevo/releases/latest).
+1. Baixe **Instalar-Marevo-1.20.exe** na [página de versões](https://github.com/douglasgustavo/Marevo/releases/latest).
 2. Abra o arquivo e escolha o tipo de instalação.
 
 | Tipo | Onde fica | Monitor |
@@ -44,7 +44,7 @@ Precisa de Windows 10 (2004 ou mais novo) ou Windows 11, 64 bits.
 
 O instalador ainda não tem assinatura digital, então o Windows pode avisar que não conhece o autor. Se você baixou daqui e quer continuar, use **Mais informações › Executar assim mesmo**. Não desligue nenhuma proteção do Windows.
 
-O Marevo avisa no menu ⋯ quando houver uma versão nova publicada; dá para desligar em **Ajustes › Sobre**.
+O Marevo se atualiza sozinho: baixa a versão nova, confere a assinatura do projeto e instala quando você escolhe **Reiniciar para Atualizar** no menu ⋯ (na instalação só para você, também ao fechar; na instalação para todos, o Windows pede permissão). Dá para desligar em **Ajustes › Sobre**.
 
 ## Navegar
 

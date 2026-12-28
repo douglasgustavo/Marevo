@@ -411,7 +411,8 @@ public partial class BrowserWindow
         items.Add(Ui.Item("Personalizar Barra de Ferramentas…", CustomizeToolbar, icon: Ui.Sliders));
         items.Add(Ui.Item("Ajustes…", () => OpenSettings(), "Ctrl+,", icon: Ui.Gear));
         items.Add(Ui.Item("Sobre o Marevo", () => OpenSettings(14), icon: Ui.Globe));
-        if (NewVersion.Newer is { } newer) items.Add(Ui.Item($"Atualizar para a Versão {newer}…", () => NewTab(NewVersion.Page), icon: Ui.Globe));
+        if (NewVersion.Ready) items.Add(Ui.Item($"Reiniciar para Atualizar para a {NewVersion.Newer}", RestartToUpdate, icon: Ui.Globe));
+        else if (NewVersion.Newer is { } newer) items.Add(Ui.Item($"Atualizar para a Versão {newer}…", () => NewTab(NewVersion.Page), icon: Ui.Globe));
         Ui.Menu(moreButton, items.ToArray());
     }
 
@@ -484,5 +485,12 @@ public partial class BrowserWindow
         };
         timer.Start();
         popup.Closed += (_, _) => timer.Stop();
+    }
+
+    /// <summary>Abre o instalador e fecha as janelas como de costume, para a sessão ser guardada; ele reabre o navegador.</summary>
+    void RestartToUpdate()
+    {
+        if (!NewVersion.Install(true)) return;
+        foreach (var w in Application.Current.Windows.OfType<BrowserWindow>().ToList()) w.Close();
     }
 }
