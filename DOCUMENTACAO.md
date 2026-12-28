@@ -120,3 +120,4 @@ Continuam de propósito com o nome antigo, para a atualização não perder nada
 ### Atualização automática (1.19)
 
 `tools/release.ps1` termina em `tools/sign.ps1`, que gera `instalador/Instalar-Marevo-N.NN.exe` e o `.sig` ao lado. **A Release precisa levar os dois**; sem o `.sig` o navegador só avisa. A chave privada fica em `%USERPROFILE%\.marevo\chave-de-assinatura.bin`, cifrada com a conta do Windows, fora do repositório: se ela se perder, as cópias já instaladas não aceitam mais versões novas (é preciso publicar outra chave em `Core/Signature.cs` e instalar à mão).
+Cópia da chave protegida por senha: `pwsh tools\key_backup.ps1` (e `-Restore` para trazer de volta).
