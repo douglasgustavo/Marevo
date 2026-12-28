@@ -2,6 +2,12 @@
 
 A versão tem duas partes (`1.01`, `1.02`, …) e sobe 0.01 a cada lançamento com `tools\release.ps1`. Escreva a entrada nova aqui **antes** de lançar.
 
+## 1.22 — 28/12/2026
+
+- Corrigida a atualização automática: o Marevo não reconhecia a própria instalação e nunca baixava a versão nova. Quem está na 1.19, 1.20 ou 1.21 precisa rodar este instalador uma vez; daí em diante a atualização é automática.
+- Em Ajustes › Sobre, o botão vira "Atualizar agora" quando há versão nova: baixa, confere e reinicia.
+- O aviso de versão nova ficou curto e não parece mais cortado.
+
 ## 1.21 — 28/12/2026
 
 - A aba privada (Modo Privacidade nesta aba) usa os logins e cookies que você já tem, mas não grava nada: nem histórico, nem senhas, nem cookies novos, e não volta ao reabrir o navegador. Ao ligar ou desligar, a página é recarregada.

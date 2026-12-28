@@ -31,15 +31,19 @@ public static class NewVersion
         get
         {
             var here = Path.TrimEndingDirectorySeparator(AppContext.BaseDirectory);
+            // O instalador grava em "Marevo"; "XBrowser" é a chave das versões com o nome antigo.
             foreach (var (root, all) in new[] { (Registry.LocalMachine, true), (Registry.CurrentUser, false) })
-            {
-                // a chave guarda o nome antigo, para a atualização achar quem já usava
-                using var k = root.OpenSubKey(@"Software\Microsoft\Windows\CurrentVersion\Uninstall\XBrowser");
-                if (k?.GetValue("InstallLocation") is string f && here.Equals(Path.TrimEndingDirectorySeparator(f), StringComparison.OrdinalIgnoreCase)) return all;
-            }
+                foreach (var name in new[] { "Marevo", "XBrowser" })
+                {
+                    using var k = root.OpenSubKey(@"Software\Microsoft\Windows\CurrentVersion\Uninstall\" + name);
+                    if (k?.GetValue("InstallLocation") is string f && here.Equals(Path.TrimEndingDirectorySeparator(f), StringComparison.OrdinalIgnoreCase)) return all;
+                }
             return null;
         }
     }
+
+    /// <summary>Este navegador consegue se atualizar sozinho (é uma instalação).</summary>
+    public static bool CanInstall => Installation != null;
 
     static HttpClient Client()
     {
@@ -51,9 +55,15 @@ public static class NewVersion
     static Task<bool> running;
 
     /// <summary>Falso quando não deu para saber (sem internet ou nada publicado ainda).</summary>
-    public static Task<bool> CheckAsync() => running is { IsCompleted: false } ? running : running = LookAsync();
+    public static async Task<bool> CheckAsync(bool download = false)
+    {
+        var waited = false;
+        while (running is { IsCompleted: false }) { await running; waited = true; }
+        if (waited && (!download || Ready)) return running.Result;
+        return await (running = LookAsync(download));
+    }
 
-    static async Task<bool> LookAsync()
+    static async Task<bool> LookAsync(bool download)
     {
         try
         {
@@ -62,7 +72,7 @@ public static class NewVersion
             var tag = json.RootElement.GetProperty("tag_name").GetString().TrimStart('v', 'V');
             if (!Version.TryParse(tag, out var found)) return false;
             Newer = found > new Version(Current.Major, Current.Minor) ? tag : null;
-            if (Newer != null && !Ready && Data.Settings.AutoUpdate && Installation != null)
+            if (Newer != null && !Ready && (download || Data.Settings.AutoUpdate) && CanInstall)
             {
                 string name = $"Instalar-Marevo-{tag}.exe", program = null, proof = null;
                 foreach (var a in json.RootElement.GetProperty("assets").EnumerateArray())

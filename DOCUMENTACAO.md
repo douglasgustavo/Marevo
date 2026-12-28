@@ -115,7 +115,7 @@ O dono pediu o efeito e depois pediu para tirar. O WebView2 não tem o inset de 
 
 Repositório: https://github.com/douglasgustavo/Marevo (público, MIT). O aviso de versão nova (`Core/NewVersion.cs`) lê a última *Release*; a marca da versão precisa ser `vN.NN`.
 
-Continuam de propósito com o nome antigo, para a atualização não perder nada: a pasta `%LOCALAPPDATA%\XBrowser` de quem já usava, as chaves de desinstalação e de navegador no Registro (`XBrowser`, `XBrowserHTML`), o serviço e a pasta dos sensores (`XBrowserSensores`), o grupo de regras do firewall, os endereços internos `xbrowser://` e `xbrowser.start` e a marca do portátil.
+Continuam de propósito com o nome antigo, para a atualização não perder nada: a pasta `%LOCALAPPDATA%\XBrowser` de quem já usava, os nomes `XBrowser` (em RegisteredApplications) e `XBrowserHTML` no Registro (a chave de desinstalação já é `Marevo`), o serviço e a pasta dos sensores (`XBrowserSensores`), o grupo de regras do firewall, os endereços internos `xbrowser://` e `xbrowser.start` e a marca do portátil.
 
 ### Atualização automática (1.19)
 

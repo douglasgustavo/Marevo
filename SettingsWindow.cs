@@ -189,18 +189,38 @@ public class SettingsView : UserControl, IHeaded
         if (!Core.Package.Store)
         {
             Section("Atualização");
-            var state = Ui.Text(NewVersion.Newer is { } newer ? $"A versão {newer} está {(NewVersion.Ready ? "pronta: use o menu ⋯" : "disponível")}" : "", 12, "Label2");
-            Row("Procurar versão nova", new StackPanel { Orientation = Orientation.Horizontal, Children = { state, Ui.Push(NewVersion.Newer == null ? "Procurar" : "Baixar", async () =>
+            var state = Ui.Text("", 12, "Label2");
+            Button act = null;
+            // Havendo versão nova, o mesmo botão atualiza de uma vez.
+            void Show()
             {
-                if (NewVersion.Newer != null) { owner.NewTab(NewVersion.Page); return; }
-                state.Text = "Procurando…";
-                state.Text = !await NewVersion.CheckAsync() ? "Não foi possível verificar agora" : NewVersion.Newer is { } found ? $"A versão {found} está {(NewVersion.Ready ? "pronta" : "disponível")} no menu ⋯" : "Esta é a versão mais recente";
-            }) } });
+                if (NewVersion.Newer is not { } newer) return;
+                state.Text = NewVersion.Ready ? $"Versão {newer} pronta" : $"Versão {newer} disponível";
+                act.Content = NewVersion.CanInstall ? "Atualizar agora" : "Baixar";
+            }
+            act = Ui.Push("Procurar", async () =>
+            {
+                if (NewVersion.Newer != null && !NewVersion.CanInstall) { owner.NewTab(NewVersion.Page); return; }
+                var update = NewVersion.Newer != null;
+                act.IsEnabled = false;
+                state.Text = update ? "Baixando…" : "Procurando…";
+                var reached = NewVersion.Ready || await NewVersion.CheckAsync(update);
+                act.IsEnabled = true;
+                if (!reached) state.Text = "Não foi possível verificar agora";
+                else if (NewVersion.Newer == null) state.Text = "Esta é a versão mais recente";
+                else
+                {
+                    Show();
+                    if (update && !owner.RestartToUpdate()) state.Text = "Não foi possível atualizar agora";
+                }
+            });
+            Show();
+            Row("Procurar versão nova", new StackPanel { Orientation = Orientation.Horizontal, Children = { state, act } });
             state.Margin = new Thickness(0, 0, 12, 0);
             state.VerticalAlignment = VerticalAlignment.Center;
             Switch("Verificar ao abrir o Marevo", S.CheckUpdates, v => S.CheckUpdates = v);
             Switch("Baixar e instalar sozinho", S.AutoUpdate, v => S.AutoUpdate = v);
-            Note("A versão nova vem das publicações no GitHub e só é instalada se estiver assinada pelo projeto. Na instalação para todos, o Windows pede permissão.");
+            Note("A versão nova vem das publicações no GitHub e só é instalada se estiver assinada pelo projeto. Ao atualizar, o Marevo reinicia; na instalação para todos, o Windows pede permissão.");
         }
         Section("Créditos");
         Credit("Chromium", "Motor das páginas · The Chromium Authors · BSD");

@@ -30,6 +30,6 @@ Para quem gosta de saber o que acontece por dentro, há um monitor do computador
 
 ## Publicar o instalador
 
-Em **Releases**, crie uma versão `v1.21` e anexe `instalador/Instalar Marevo.exe` (publicado como `Instalar-Marevo-1.21.exe`). O README manda baixar de lá; o instalador não vai junto com o código.
+Em **Releases**, crie uma versão `v1.22` e anexe `instalador/Instalar Marevo.exe` (publicado como `Instalar-Marevo-1.22.exe`). O README manda baixar de lá; o instalador não vai junto com o código.
 
 Site: https://douglasgustavo.github.io/Marevo/ (pasta `docs`, GitHub Pages).
