@@ -1,0 +1,16 @@
+# Compilação (tudo isto é recriado)
+bin/
+obj/
+dist/
+instalador/
+*.old
+
+# Editores
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Dados de uso e registros
+Dados do Marevo/
+*.log

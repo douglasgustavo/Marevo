@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- .NET Framework 4.8: já vem no Windows, então o leitor tem poucos KB. -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>XBrowser.Sensores</AssemblyName>
+    <RootNamespace>Marevo.Sensors</RootNamespace>
+    <ApplicationIcon>..\..\Assets\marevo.ico</ApplicationIcon>
+    <DebugType>none</DebugType>
+    <Product>Marevo</Product>
+    <AssemblyTitle>Leitor de sensores do Marevo</AssemblyTitle>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Management" />
+    <Reference Include="System.ServiceProcess" />
+  </ItemGroup>
+</Project>
