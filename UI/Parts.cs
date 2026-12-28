@@ -33,7 +33,7 @@ sealed class PartCard : Grid
         {
             var value = new TextBlock { FontSize = 19, FontWeight = FontWeights.SemiBold, Foreground = Hue.Text };
             var button = Flat(new StackPanel { Margin = new Thickness(4, 1, 6, 1), Children = { value, new TextBlock { Text = m.Name, FontSize = 12, Foreground = Soft } } }, title + ", " + m.Name, () => { chosen = m; Draw(); });
-            button.ToolTip = "Mostrar " + m.Name.ToLower() + " no gráfico";
+            button.ToolTip = Marevo.Core.Loc.T("Mostrar {0} no gráfico").Replace("{0}", Marevo.Core.Loc.T(m.Name).ToLower());
             button.Visibility = Visibility.Collapsed;
             items.Add((m, button, value));
             numbers.Children.Add(button);

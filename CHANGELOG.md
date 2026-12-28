@@ -8,6 +8,8 @@ A versão tem duas partes (`1.01`, `1.02`, …) e sobe 0.01 a cada lançamento c
 - Arrastar para o botão + abre uma nova aba: texto é pesquisado na ferramenta escolhida; links, imagens e arquivos abrem direto.
 - Ferramenta de busca personalizada em Ajustes › Busca, com %s no lugar do que se procura.
 - Instalador: opções para o menu Iniciar e para fixar na barra de tarefas (o Windows pede sua confirmação).
+- Idiomas: inglês, espanhol, francês, alemão, italiano e chinês simplificado, além do português. Segue o Windows e muda em Ajustes › Geral.
+- O instalador passa a se chamar Marevo.exe, sem número de versão.
 
 ## 1.22 — 28/12/2026
 

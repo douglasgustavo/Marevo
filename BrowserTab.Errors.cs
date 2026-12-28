@@ -87,13 +87,15 @@ public partial class BrowserTab
             var accent = ((SolidColorBrush)System.Windows.Application.Current.Resources["AccentFill"]).Color;
             var data = JsonSerializer.Serialize(new
             {
-                title, text, icon, unsafeSite,
+                title = Loc.T(title), text = Loc.T(text), icon, unsafeSite,
+                lang = Loc.Current,
+                labels = new { back = Loc.T("Voltar"), retry = Loc.T("Tentar Novamente"), more = Loc.T("Detalhes"), proceed = Loc.T("Visitar Este Site Mesmo Assim") },
                 dark = Theme.Dark,
                 accent = $"#{accent.R:X2}{accent.G:X2}{accent.B:X2}",
                 back = Core.CanGoBack,
                 key = errorKey,
-                details = unsafeSite && insecure ? "O modo só HTTPS está ligado em Ajustes, Privacidade. Continue apenas se não for digitar senhas nem dados pessoais." : unsafeSite ? "Só continue se você conhece este site e sabe por que o certificado dele não é válido, como em um roteador ou servidor da sua rede." : Url,
-                code = unsafeSite && insecure ? "Sem HTTPS" : unsafeSite ? "Certificado inválido" : e.HttpStatusCode >= 400 ? "HTTP " + e.HttpStatusCode : status.ToString(),
+                details = Loc.T(unsafeSite && insecure ? "O modo só HTTPS está ligado em Ajustes, Privacidade. Continue apenas se não for digitar senhas nem dados pessoais." : unsafeSite ? "Só continue se você conhece este site e sabe por que o certificado dele não é válido, como em um roteador ou servidor da sua rede." : Url),
+                code = Loc.T(unsafeSite && insecure ? "Sem HTTPS" : unsafeSite ? "Certificado inválido" : e.HttpStatusCode >= 400 ? "HTTP " + e.HttpStatusCode : status.ToString()),
             }).Replace("\"unsafeSite\":", "\"unsafe\":");
             await Core.ExecuteScriptAsync(Engine.ErrorScript + "(" + data + ")");
             return true;

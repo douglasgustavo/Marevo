@@ -520,6 +520,8 @@ public partial class BrowserTab
             ? "https://xbrowser.media/" + Uri.EscapeDataString(Path.GetFileName(s.BackgroundImage)) : null;
         Core.PostWebMessageAsJson(JsonSerializer.Serialize(new
         {
+            words = StartWords(),
+            lang = Marevo.Core.Loc.Current,
             motion = Theme.Motion,
             glass = Theme.Glass,
             performance = s.ShowPerformance && !priv,
@@ -537,6 +539,17 @@ public partial class BrowserTab
         if (!priv) _ = SendNewsAsync();
     }
 
+    /// <summary>As frases que a página inicial escreve sozinha, já no idioma escolhido.</summary>
+    static Dictionary<string, string> StartWords() => new[]
+    {
+        "Página Inicial", "Resumo do computador", "{0} em {1}", "mín. {0}° · máx. {1}°", "Notícias", "Favoritos", "Visitados com Frequência",
+        "Relatório de Privacidade", "Nenhum rastreador bloqueado ainda.", "anúncio ou rastreador bloqueado, de {0} domínio.",
+        "anúncio ou rastreador bloqueado, de {0} domínios.", "anúncios e rastreadores bloqueados, de {0} domínio.",
+        "anúncios e rastreadores bloqueados, de {0} domínios.", "Lista de Leitura", "Navegação Privada",
+        "O Marevo não guarda o histórico nem os cookies desta janela. Arquivos baixados permanecem no seu computador.",
+        "Ver {0} no Monitor de Atividade",
+    }.ToDictionary(k => k, Marevo.Core.Loc.T);
+
     async Task SendNewsAsync()
     {
         if (!News.Wanted) return;
@@ -547,7 +560,7 @@ public partial class BrowserTab
         Core.PostWebMessageAsJson(JsonSerializer.Serialize(new
         {
             news = stories.Result.Select(x => new { x.Title, x.Url, x.Source }),
-            weather = weather.Result,
+            weather = weather.Result is { } w ? w with { Sky = Marevo.Core.Loc.T(w.Sky) } : null,
         }));
     }
 
@@ -564,7 +577,7 @@ public partial class BrowserTab
         if (Core == null || Core.Source != Engine.StartUrl) return;
         var r = Marevo.Core.Monitor.Now;
         var items = new List<object>();
-        void Add(string id, string name, double part, string value) { if (!double.IsNaN(part)) items.Add(new { id, name, part = Math.Round(Math.Clamp(part, 0, 1), 3), value }); }
+        void Add(string id, string name, double part, string value) { if (!double.IsNaN(part)) items.Add(new { id, name = Marevo.Core.Loc.T(name), part = Math.Round(Math.Clamp(part, 0, 1), 3), value }); }
         double Heat(string id) => r.Heats.FirstOrDefault(h => h.Id == id)?.Value ?? double.NaN;
         var (cpu, gpu, watts) = (Heat("cpu"), Heat("gpu0"), r.Power.Sum(d => d.Watts));
         Add("cpu", "Processador", r.Cpu / 100, UI.Hue.N(r.Cpu) + "%");

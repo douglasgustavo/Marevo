@@ -44,7 +44,7 @@ static class Headed
         var row = new DockPanel { Margin = new Thickness(0, 22, 0, 8) };
         DockPanel.SetDock(note, Dock.Right);
         row.Children.Add(note);
-        row.Children.Add(new TextBlock { Text = text.ToUpper(), FontSize = 16, FontWeight = FontWeights.Bold, Foreground = Hue.Text });
+        row.Children.Add(new TextBlock { Text = Marevo.Core.Loc.T(text).ToUpper(), FontSize = 16, FontWeight = FontWeights.Bold, Foreground = Hue.Text });
         return (row, note);
     }
 

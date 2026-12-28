@@ -78,17 +78,21 @@
   const link = (url, cls) => { const a = el('a', cls); if (/^(https?|file):/i.test(url)) a.href = url; return a; };
   const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } };
 
+  // Frases no idioma escolhido; o navegador manda junto com os dados.
+  let words = {};
+  const T = (s, ...v) => (words[s] || s).replace(/\{(\d)\}/g, (_, i) => v[i]);
+
   // Tempo e manchetes chegam depois do resto, quando a internet responde.
   function news(d) {
     document.getElementById('news')?.remove();
     const s = el('section'); s.id = 'news';
     if (d.weather) {
       const w = d.weather, box = el('div', 'weather');
-      box.append(el('b', '', `${w.Now}°`), el('span', '', `${w.Sky} em ${w.City}`), el('small', '', `mín. ${w.Min}° · máx. ${w.Max}° · Open-Meteo`));
+      box.append(el('b', '', `${w.Now}°`), el('span', '', T('{0} em {1}', w.Sky, w.City)), el('small', '', T('mín. {0}° · máx. {1}°', w.Min, w.Max) + ' · Open-Meteo'));
       s.append(box);
     }
     if (d.news.length) {
-      s.append(el('h2', '', 'Notícias'));
+      s.append(el('h2', '', T('Notícias')));
       const grid = el('div', 'stories');
       for (const n of d.news) { const a = link(n.Url, 'story'); a.append(el('small', '', n.Source), el('span', '', n.Title)); grid.append(a); }
       s.append(grid);
@@ -119,7 +123,7 @@
     for (const i of items) {
       let box = pc.querySelector(`[data-id="${i.id}"]`);
       if (!box) { box = el('button'); box.dataset.id = i.id; box.onclick = () => window.chrome.webview.postMessage('monitor:' + i.id); box.style.setProperty('--c', colors[i.id]); box.style.setProperty('--p', 0); box.append(el('b'), el('small'), el('i')); pc.append(box); box.offsetWidth; }
-      box.children[0].textContent = i.value; box.children[1].textContent = i.name; box.title = `Ver ${i.name.toLowerCase()} no Monitor de Atividade`; box.style.setProperty('--p', i.part);
+      box.children[0].textContent = i.value; box.children[1].textContent = i.name; box.title = T('Ver {0} no Monitor de Atividade', i.name.toLowerCase()); box.style.setProperty('--p', i.part);
     }
     requestAnimationFrame(() => pc.classList.add('on'));
     document.documentElement.classList.toggle('bar', !pc.hidden);
@@ -132,6 +136,10 @@
     if (!d.performance) { pc.hidden = true; pc.classList.remove('on'); document.documentElement.classList.remove('bar'); }
     document.documentElement.classList.toggle('dark', d.dark);
     document.body.className = d.background;
+    words = d.words;
+    document.documentElement.lang = d.lang;
+    document.title = T('Página Inicial');
+    pc.setAttribute('aria-label', T('Resumo do computador'));
     // Foto da pessoa continua como fundo inteiro; as demais opções ficam translúcidas.
     const sky = document.getElementById('sky');
     sky.style.backgroundImage = '';
@@ -146,21 +154,21 @@
     main.replaceChildren();
     if (d.private) {
       const box = el('div', 'private glass');
-      box.append(el('h2', '', 'Navegação Privada'),
-        el('p', '', 'O Marevo não guarda o histórico nem os cookies desta janela. Arquivos baixados permanecem no seu computador.'));
+      box.append(el('h2', '', T('Navegação Privada')),
+        el('p', '', T('O Marevo não guarda o histórico nem os cookies desta janela. Arquivos baixados permanecem no seu computador.')));
       main.append(box);
       return;
     }
-    if (d.favorites.length) main.append(tiles('Favoritos', d.favorites));
-    if (d.frequent.length) main.append(tiles('Visitados com Frequência', d.frequent));
+    if (d.favorites.length) main.append(tiles(T('Favoritos'), d.favorites));
+    if (d.frequent.length) main.append(tiles(T('Visitados com Frequência'), d.frequent));
     if (d.report) {
-      const s = el('section'); s.append(el('h2', '', 'Relatório de Privacidade'));
+      const s = el('section'); s.append(el('h2', '', T('Relatório de Privacidade')));
       const r = el('div', 'report');
-      r.append(el('b', '', d.report.total), el('p', '', d.report.total === 0 ? 'Nenhum rastreador bloqueado ainda.' : `${d.report.total === 1 ? 'anúncio ou rastreador bloqueado' : 'anúncios e rastreadores bloqueados'}, de ${d.report.domains} ${d.report.domains === 1 ? 'domínio' : 'domínios'}.`));
+      r.append(el('b', '', d.report.total), el('p', '', d.report.total === 0 ? T('Nenhum rastreador bloqueado ainda.') : T(`${d.report.total === 1 ? 'anúncio ou rastreador bloqueado' : 'anúncios e rastreadores bloqueados'}, de {0} ${d.report.domains === 1 ? 'domínio' : 'domínios'}.`, d.report.domains)));
       s.append(r); main.append(s);
     }
     if (d.reading.length) {
-      const s = el('section'); s.append(el('h2', '', 'Lista de Leitura'));
+      const s = el('section'); s.append(el('h2', '', T('Lista de Leitura')));
       const l = el('div', 'list glass');
       for (const p of d.reading) { const a = link(p.Url); a.append(el('span', '', p.Title), el('small', '', host(p.Url))); l.append(a); }
       s.append(l); main.append(s);

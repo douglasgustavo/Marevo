@@ -1,4 +1,4 @@
-﻿# Gera instalador\Instalar Marevo.exe: navegador com o .NET incluído + desinstalador.
+﻿# Gera instalador\Marevo.exe: navegador com o .NET incluído + desinstalador.
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot
 $work = Join-Path $root 'obj\installer'
@@ -24,5 +24,5 @@ Add-Type -AssemblyName System.IO.Compression.FileSystem
 [IO.Compression.ZipFile]::CreateFromDirectory($app, "$work\payload.zip", [IO.Compression.CompressionLevel]::Optimal, $false)
 Invoke-Dotnet build $setup -c Release "-p:Version=$version" '-p:AssemblyName=Instalar Marevo' "-p:Payload=$work\payload.zip" -o "$work\setup" -nologo -v q
 New-Item -ItemType Directory -Force "$root\instalador" | Out-Null
-Copy-Item "$work\setup\Instalar Marevo.exe" "$root\instalador" -Force
+Copy-Item "$work\setup\Instalar Marevo.exe" "$root\instalador\Marevo.exe" -Force
 Get-ChildItem "$root\instalador" | ForEach-Object { '{0}  {1:N1} MB' -f $_.FullName, ($_.Length / 1MB) }

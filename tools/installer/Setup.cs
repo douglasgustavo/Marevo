@@ -298,7 +298,7 @@ static class Setup
             using (var c = k.CreateSubKey(@"shell\open\command")) c.SetValue("", $"\"{exe}\"");
             using var a = k.CreateSubKey("Capabilities");
             a.SetValue("ApplicationName", "Marevo");
-            a.SetValue("ApplicationDescription", "Navegador leve com bloqueador de anúncios.");
+            a.SetValue("ApplicationDescription", Marevo.Core.Loc.T("Navegador leve com bloqueador de anúncios."));
             a.SetValue("ApplicationIcon", exe + ",0");
             using (var u = a.CreateSubKey("URLAssociations")) foreach (var s in new[] { "http", "https" }) u.SetValue(s, ProgId);
             using (var f = a.CreateSubKey("FileAssociations")) foreach (var s in new[] { ".htm", ".html" }) f.SetValue(s, ProgId);
@@ -315,7 +315,7 @@ static class Setup
         var s = Shortcut(path);
         s.TargetPath = Path.Combine(folder, "Marevo.exe");
         s.WorkingDirectory = folder;
-        s.Description = "Navegar na internet";
+        s.Description = Marevo.Core.Loc.T("Navegar na internet");
         s.Save();
     }
 

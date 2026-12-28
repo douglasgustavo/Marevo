@@ -14,7 +14,7 @@ Navegador leve para Windows, com aparência inspirada no Safari/macOS, sem conta
 | Lançar versão nova | escrever a entrada no `CHANGELOG.md` e rodar `pwsh tools\release.ps1` |
 | Recompilar sem mudar o número | `pwsh tools\release.ps1 -Same` |
 
-Precisa do SDK do .NET 10. O instalador sai em `instalador\Instalar Marevo.exe`; ele é compilado em modo Release com o .NET incluído, por isso os arquivos instalados não são idênticos byte a byte aos de `dist`.
+Precisa do SDK do .NET 10. O instalador sai em `instalador\Marevo.exe`; ele é compilado em modo Release com o .NET incluído, por isso os arquivos instalados não são idênticos byte a byte aos de `dist`.
 
 **Testar sem mexer no navegador instalado:** defina a variável de ambiente `MAREVO_DATA` com uma pasta vazia e abra o executável de teste. A cópia instalada em `C:\Program Files\Marevo` é a do dono: não feche nem controle.
 
@@ -119,9 +119,13 @@ Continuam de propósito com o nome antigo, para a atualização não perder nada
 
 ### Atualização automática (1.19)
 
-`tools/release.ps1` termina em `tools/sign.ps1`, que gera `instalador/Instalar-Marevo-N.NN.exe` e o `.sig` ao lado. **A Release precisa levar os dois**; sem o `.sig` o navegador só avisa. A chave privada fica em `%USERPROFILE%\.marevo\chave-de-assinatura.bin`, cifrada com a conta do Windows, fora do repositório: se ela se perder, as cópias já instaladas não aceitam mais versões novas (é preciso publicar outra chave em `Core/Signature.cs` e instalar à mão).
+`tools/release.ps1` termina em `tools/sign.ps1`, que gera o `.sig` de `instalador/Marevo.exe` e, em `instalador/transicao/`, uma cópia `Instalar-Marevo-N.NN.exe` com o `.sig` (o 1.22 só procura esse nome). **A Release precisa levar os quatro arquivos**; sem o `.sig` o navegador só avisa. A chave privada fica em `%USERPROFILE%\.marevo\chave-de-assinatura.bin`, cifrada com a conta do Windows, fora do repositório: se ela se perder, as cópias já instaladas não aceitam mais versões novas (é preciso publicar outra chave em `Core/Signature.cs` e instalar à mão).
 Cópia da chave protegida por senha: `pwsh tools\key_backup.ps1` (e `-Restore` para trazer de volta).
 
 ### Microsoft Store
 
 `pwsh tools\make_msix.ps1` gera o MSIX (a Store assina). Na versão da Store a verificação de versão fica desligada, não há serviço de sensores nem instalador. A política de privacidade é `PRIVACIDADE.md`.
+
+## Idiomas
+
+O código continua escrito em português. `Core/Loc.cs` traduz no momento em que o texto vai para a tela, usando `Assets/idiomas.tsv` (colunas separadas por tab: pt, en, es, fr, de, it, zh; `{0}` marca a parte que muda). **Frase nova de tela precisa de uma linha nesse arquivo**, senão aparece em português. Texto que não passa pelo WPF (páginas, barra de endereço, filtros de arquivo, `ToUpper()`) precisa chamar `Loc.T`. O instalador usa o mesmo dicionário; `MAREVO_LANG` força o idioma dele em testes.

@@ -74,7 +74,8 @@ public static class NewVersion
             Newer = found > new Version(Current.Major, Current.Minor) ? tag : null;
             if (Newer != null && !Ready && (download || Data.Settings.AutoUpdate) && CanInstall)
             {
-                string name = $"Instalar-Marevo-{tag}.exe", program = null, proof = null;
+                const string name = "Marevo.exe";
+                string program = null, proof = null;
                 foreach (var a in json.RootElement.GetProperty("assets").EnumerateArray())
                 {
                     var asset = a.GetProperty("name").GetString();

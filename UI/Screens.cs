@@ -360,7 +360,7 @@ sealed class Past : Screen
 
     void Export()
     {
-        var save = new Microsoft.Win32.SaveFileDialog { FileName = $"Histórico do computador {DateTime.Now:yyyy-MM-dd}.csv", Filter = "Planilha CSV|*.csv" };
+        var save = new Microsoft.Win32.SaveFileDialog { FileName = Marevo.Core.Loc.T($"Histórico do computador {DateTime.Now:yyyy-MM-dd}.csv"), Filter = Marevo.Core.Loc.T("Planilha CSV|*.csv") };
         if (save.ShowDialog(Window.GetWindow(this)) != true) return;
         try { File.WriteAllText(save.FileName, Recorder.Csv(data), new System.Text.UTF8Encoding(true)); Tell("Planilha salva."); }
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) { Tell("Não foi possível salvar nessa pasta."); }

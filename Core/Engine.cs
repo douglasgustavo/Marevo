@@ -23,7 +23,7 @@ public static class Engine
         var options = new CoreWebView2EnvironmentOptions
         {
             AreBrowserExtensionsEnabled = true,
-            Language = "pt-BR",
+            Language = Loc.Current switch { "pt" => "pt-BR", "zh" => "zh-CN", var other => other },
             AdditionalBrowserArguments = Privacy.EngineArguments(),
         };
         var userData = Path.Combine(Data.Folder, "engine");

@@ -35,7 +35,7 @@ Para quem gosta de saber o que acontece por dentro, há um monitor do computador
 
 Precisa de Windows 10 (2004 ou mais novo) ou Windows 11, 64 bits.
 
-1. Baixe **Instalar-Marevo-1.23.exe** na [página de versões](https://github.com/douglasgustavo/Marevo/releases/latest).
+1. Baixe **Marevo.exe** na [página de versões](https://github.com/douglasgustavo/Marevo/releases/latest).
 2. Abra o arquivo e escolha o tipo de instalação.
 
 | Tipo | Onde fica | Monitor |

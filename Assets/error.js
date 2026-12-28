@@ -2,7 +2,7 @@
 (d => {
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
   const root = document.documentElement;
-  root.lang = 'pt-BR';
+  root.lang = d.lang;
   root.classList.toggle('dark', d.dark);
   document.title = d.title;
   const style = el('style');
@@ -31,12 +31,12 @@
   const row = el('div', 'row');
   const send = action => window.chrome.webview.postMessage({ type: 'xb-error', action, key: d.key });
   const button = (text, action, cls) => { const b = el('button', cls, text); b.onclick = () => send(action); return b; };
-  if (d.back) row.append(button('Voltar', 'back', d.unsafe ? 'main' : ''));
-  if (!d.unsafe) row.append(button('Tentar Novamente', 'retry', 'main'));
+  if (d.back) row.append(button(d.labels.back, 'back', d.unsafe ? 'main' : ''));
+  if (!d.unsafe) row.append(button(d.labels.retry, 'retry', 'main'));
   if (row.childElementCount) main.append(row);
   const more = el('details');
-  more.append(el('summary', '', 'Detalhes'), el('p', '', d.details), el('code', '', d.code));
-  if (d.unsafe) { more.append(el('br'), button('Visitar Este Site Mesmo Assim', 'proceed')); }
+  more.append(el('summary', '', d.labels.more), el('p', '', d.details), el('code', '', d.code));
+  if (d.unsafe) { more.append(el('br'), button(d.labels.proceed, 'proceed')); }
   main.append(more);
   const body = el('body');
   body.append(main);

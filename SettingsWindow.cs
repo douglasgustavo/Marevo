@@ -311,6 +311,9 @@ public class SettingsView : UserControl, IHeaded
     void General()
     {
         Section();
+        Choice("Idioma", S.Language, v => S.Language = v, Loc.Languages.Select(l => (l.Code, l.Name)).Prepend(("auto", "Automático (do Windows)")).ToArray());
+        Note("A troca de idioma vale depois de fechar e abrir o Marevo.");
+        Section();
         Choice("Ao abrir o Marevo", S.OpenWith, v => S.OpenWith = v, ("session", "Reabrir a última sessão"), ("start", "Uma nova janela"));
         Choice("Novas abas abrem com", S.NewTab, v => S.NewTab = v, ("start", "Página Inicial"), ("home", "Sua homepage"), ("blank", "Página em branco"));
         Field("Homepage", S.HomePage, v => S.HomePage = v);
@@ -332,7 +335,7 @@ public class SettingsView : UserControl, IHeaded
         Section("Ajustes, sites, favoritos, lista de leitura e grupos");
         Row("Importar de um backup", Ui.Push("Importar…", () =>
         {
-            var d = new OpenFileDialog { Filter = "Backup do Marevo|*.json" };
+            var d = new OpenFileDialog { Filter = Marevo.Core.Loc.T("Backup do Marevo|*.json") };
             if (d.ShowDialog(owner) != true) return;
             try
             {
@@ -344,7 +347,7 @@ public class SettingsView : UserControl, IHeaded
         }));
         Row("Exportar um backup", Ui.Push("Exportar…", () =>
         {
-            var d = new SaveFileDialog { Filter = "Backup do Marevo|*.json", FileName = "marevo-backup.json" };
+            var d = new SaveFileDialog { Filter = Marevo.Core.Loc.T("Backup do Marevo|*.json"), FileName = "marevo-backup.json" };
             if (d.ShowDialog(owner) == true) Transfer.ExportSettings(owner.ProfileName, d.FileName);
         }));
         Note("Senhas não entram no backup; use o painel Senhas.");
@@ -645,7 +648,7 @@ public class SettingsView : UserControl, IHeaded
             ("aurora", "Aurora"), ("sunset", "Pôr do sol"), ("ocean", "Oceano"), ("forest", "Floresta"), ("plain", "Nenhuma"), ("image", "Sua foto"));
         Row("Escolher foto", Ui.Push("Escolher…", () =>
         {
-            var d = new OpenFileDialog { Filter = "Imagens|*.jpg;*.jpeg;*.png;*.webp;*.bmp" };
+            var d = new OpenFileDialog { Filter = Marevo.Core.Loc.T("Imagens|*.jpg;*.jpeg;*.png;*.webp;*.bmp") };
             if (d.ShowDialog(owner) != true) return;
             // Copia para uma pasta própria: só ela fica acessível à página inicial.
             var folder = Path.Combine(Data.Folder, "background");
@@ -677,7 +680,7 @@ public class SettingsView : UserControl, IHeaded
 
     public static void ImportBookmarks(Window over, List<Page> list)
     {
-        var d = new OpenFileDialog { Filter = "Favoritos em HTML|*.html;*.htm" };
+        var d = new OpenFileDialog { Filter = Marevo.Core.Loc.T("Favoritos em HTML|*.html;*.htm") };
         if (d.ShowDialog(over) != true) return;
         var added = 0;
         foreach (Match m in Regex.Matches(File.ReadAllText(d.FileName), "<a\\s[^>]*href=\"(https?://[^\"]+)\"[^>]*>(.*?)</a>", RegexOptions.IgnoreCase))

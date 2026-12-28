@@ -1,0 +1,968 @@
+Falta um componente	A component is missing	Falta un componente	Un composant est manquant	Eine Komponente fehlt	Manca un componente	缺少组件
+O Microsoft Edge WebView2 Runtime não está instalado. Ele é necessário para exibir páginas.	The Microsoft Edge WebView2 Runtime is not installed. It is required to display pages.	Microsoft Edge WebView2 Runtime no está instalado. Es necesario para mostrar páginas.	Le runtime Microsoft Edge WebView2 n’est pas installé. Il est nécessaire pour afficher les pages.	Die Microsoft Edge WebView2 Runtime ist nicht installiert. Sie wird benötigt, um Seiten anzuzeigen.	Microsoft Edge WebView2 Runtime non è installato. È necessario per mostrare le pagine.	未安装 Microsoft Edge WebView2 运行时。显示网页需要它。
+Monitor de Atividade	Activity Monitor	Monitor de actividad	Moniteur d’activité	Aktivitätsanzeige	Monitoraggio attività	活动监视器
+Ajustes	Settings	Ajustes	Réglages	Einstellungen	Impostazioni	设置
+Downloads	Downloads	Descargas	Téléchargements	Downloads	Download	下载
+Página Inicial	Start Page	Página de inicio	Page d’accueil	Startseite	Pagina iniziale	起始页
+Esta página não tem um artigo para o Leitor.	This page has no article for Reader.	Esta página no tiene un artículo para el Lector.	Cette page n’a pas d’article pour le mode Lecteur.	Diese Seite hat keinen Artikel für den Reader.	Questa pagina non ha un articolo per la Lettura.	此页面没有可供阅读器显示的文章。
+Processador	Processor	Procesador	Processeur	Prozessor	Processore	处理器
+Placa de vídeo	Graphics card	Tarjeta gráfica	Carte graphique	Grafikkarte	Scheda video	显卡
+Memória	Memory	Memoria	Mémoire	Speicher	Memoria	内存
+Temp. do vídeo	GPU temp.	Temp. de vídeo	Temp. GPU	GPU-Temp.	Temp. video	显卡温度
+Temperatura	Temperature	Temperatura	Température	Temperatur	Temperatura	温度
+Consumo	Power draw	Consumo	Consommation	Verbrauch	Consumo	功耗
+Janela pop-up bloqueada.	Pop-up window blocked.	Ventana emergente bloqueada.	Fenêtre pop-up bloquée.	Pop-up blockiert.	Finestra pop-up bloccata.	已拦截弹出窗口。
+usar a câmera	use the camera	usar la cámara	utiliser la caméra	die Kamera verwenden	usare la fotocamera	使用摄像头
+usar o microfone	use the microphone	usar el micrófono	utiliser le micro	das Mikrofon verwenden	usare il microfono	使用麦克风
+saber sua localização	know your location	saber tu ubicación	connaître votre position	deinen Standort erfahren	conoscere la tua posizione	获取你的位置
+enviar notificações	send notifications	enviar notificaciones	envoyer des notifications	Mitteilungen senden	inviare notifiche	发送通知
+ler a área de transferência	read the clipboard	leer el portapapeles	lire le presse-papiers	die Zwischenablage lesen	leggere gli appunti	读取剪贴板
+Permitir que “{0}” possa {1}?	Allow “{0}” to {1}?	¿Permitir que “{0}” pueda {1}?	Autoriser « {0} » à {1} ?	Darf „{0}“ {1}?	Consentire a “{0}” di {1}?	允许“{0}”{1}吗？
+Você pode mudar isso depois em Ajustes › Sites.	You can change this later in Settings › Sites.	Puedes cambiarlo después en Ajustes › Sitios.	Vous pourrez le modifier dans Réglages › Sites.	Du kannst das später unter Einstellungen › Websites ändern.	Puoi cambiarlo in Impostazioni › Siti.	以后可在“设置 › 网站”中更改。
+Permitir	Allow	Permitir	Autoriser	Erlauben	Consenti	允许
+Não Permitir	Don’t Allow	No permitir	Refuser	Nicht erlauben	Non consentire	不允许
+Esta Conexão Não É Privada	This Connection Is Not Private	Esta conexión no es privada	Cette connexion n’est pas privée	Diese Verbindung ist nicht privat	La connessione non è privata	此连接不是私密连接
+O certificado de “{0}” não é confiável. Alguém pode estar se passando pelo site para roubar suas informações.	The certificate for “{0}” is not trusted. Someone may be impersonating the site to steal your information.	El certificado de “{0}” no es de confianza. Alguien podría estar haciéndose pasar por el sitio para robar tu información.	Le certificat de « {0} » n’est pas fiable. Quelqu’un pourrait usurper le site pour voler vos informations.	Dem Zertifikat von „{0}“ wird nicht vertraut. Jemand könnte sich als die Website ausgeben, um deine Daten zu stehlen.	Il certificato di “{0}” non è attendibile. Qualcuno potrebbe fingersi il sito per rubare i tuoi dati.	“{0}”的证书不受信任。可能有人冒充该网站窃取你的信息。
+Este Site Não Oferece Conexão Segura	This Site Does Not Offer a Secure Connection	Este sitio no ofrece conexión segura	Ce site n’offre pas de connexion sécurisée	Diese Website bietet keine sichere Verbindung	Questo sito non offre una connessione sicura	此网站不提供安全连接
+“{0}” só abriu sem HTTPS. O que você enviar pode ser lido no caminho.	“{0}” only opened without HTTPS. What you send can be read along the way.	“{0}” solo abrió sin HTTPS. Lo que envíes puede leerse por el camino.	« {0} » ne s’est ouvert que sans HTTPS. Ce que vous envoyez peut être lu en chemin.	„{0}“ ließ sich nur ohne HTTPS öffnen. Was du sendest, kann unterwegs mitgelesen werden.	“{0}” si è aperto solo senza HTTPS. Ciò che invii può essere letto lungo il percorso.	“{0}”只能在没有 HTTPS 的情况下打开。你发送的内容可能在传输途中被读取。
+O modo só HTTPS está ligado em Ajustes, Privacidade. Continue apenas se não for digitar senhas nem dados pessoais.	HTTPS-only mode is on in Settings, Privacy. Continue only if you won’t type passwords or personal data.	El modo solo HTTPS está activado en Ajustes, Privacidad. Continúa solo si no vas a escribir contraseñas ni datos personales.	Le mode HTTPS uniquement est activé dans Réglages, Confidentialité. Continuez seulement si vous ne saisirez ni mot de passe ni données personnelles.	Der Nur-HTTPS-Modus ist unter Einstellungen, Datenschutz aktiv. Fahre nur fort, wenn du keine Passwörter oder persönlichen Daten eingibst.	La modalità solo HTTPS è attiva in Impostazioni, Privacy. Continua solo se non inserirai password o dati personali.	“设置 › 隐私”中已开启仅 HTTPS 模式。仅当你不会输入密码或个人数据时再继续。
+Só continue se você conhece este site e sabe por que o certificado dele não é válido, como em um roteador ou servidor da sua rede.	Continue only if you know this site and why its certificate is invalid, such as a router or server on your network.	Continúa solo si conoces este sitio y sabes por qué su certificado no es válido, como en un router o servidor de tu red.	Continuez seulement si vous connaissez ce site et la raison pour laquelle son certificat n’est pas valide, comme un routeur ou un serveur de votre réseau.	Fahre nur fort, wenn du diese Website kennst und weißt, warum ihr Zertifikat ungültig ist, etwa bei einem Router oder Server in deinem Netzwerk.	Continua solo se conosci questo sito e sai perché il certificato non è valido, come per un router o un server della tua rete.	仅当你了解此网站以及其证书无效的原因（例如你网络中的路由器或服务器）时再继续。
+Certificado inválido	Invalid certificate	Certificado no válido	Certificat non valide	Ungültiges Zertifikat	Certificato non valido	证书无效
+Você Não Está Conectado à Internet	You Are Not Connected to the Internet	No estás conectado a internet	Vous n’êtes pas connecté à Internet	Du bist nicht mit dem Internet verbunden	Non sei connesso a Internet	未连接到互联网
+O Marevo não pode abrir a página porque o computador está sem conexão.	Marevo can’t open the page because this computer is offline.	Marevo no puede abrir la página porque el equipo no tiene conexión.	Marevo ne peut pas ouvrir la page car l’ordinateur est hors ligne.	Marevo kann die Seite nicht öffnen, weil der Computer offline ist.	Marevo non può aprire la pagina perché il computer è offline.	计算机处于离线状态，Marevo 无法打开此页面。
+Página Não Encontrada	Page Not Found	Página no encontrada	Page introuvable	Seite nicht gefunden	Pagina non trovata	找不到页面
+“{0}” não tem uma página neste endereço.	“{0}” has no page at this address.	“{0}” no tiene ninguna página en esta dirección.	« {0} » n’a aucune page à cette adresse.	„{0}“ hat unter dieser Adresse keine Seite.	“{0}” non ha una pagina a questo indirizzo.	“{0}”在此地址上没有页面。
+O Site Está com Problemas	The Site Is Having Problems	El sitio tiene problemas	Le site rencontre des problèmes	Die Website hat Probleme	Il sito ha dei problemi	网站出现问题
+O servidor de “{0}” não conseguiu responder. Tente novamente em alguns minutos.	The server of “{0}” could not respond. Try again in a few minutes.	El servidor de “{0}” no pudo responder. Inténtalo de nuevo en unos minutos.	Le serveur de « {0} » n’a pas pu répondre. Réessayez dans quelques minutes.	Der Server von „{0}“ konnte nicht antworten. Versuche es in einigen Minuten erneut.	Il server di “{0}” non è riuscito a rispondere. Riprova tra qualche minuto.	“{0}”的服务器无法响应。请几分钟后重试。
+“{0}” não permitiu abrir esta página.	“{0}” did not allow this page to be opened.	“{0}” no permitió abrir esta página.	« {0} » n’a pas autorisé l’ouverture de cette page.	„{0}“ hat das Öffnen dieser Seite nicht erlaubt.	“{0}” non ha permesso di aprire questa pagina.	“{0}”不允许打开此页面。
+Servidor Não Encontrado	Server Not Found	Servidor no encontrado	Serveur introuvable	Server nicht gefunden	Server non trovato	找不到服务器
+O Marevo não encontrou “{0}”. Verifique se o endereço está certo.	Marevo could not find “{0}”. Check that the address is correct.	Marevo no encontró “{0}”. Comprueba que la dirección sea correcta.	Marevo n’a pas trouvé « {0} ». Vérifiez que l’adresse est correcte.	Marevo konnte „{0}“ nicht finden. Prüfe, ob die Adresse stimmt.	Marevo non ha trovato “{0}”. Controlla che l’indirizzo sia corretto.	Marevo 找不到“{0}”。请检查地址是否正确。
+Não Foi Possível Conectar	Could Not Connect	No se pudo conectar	Connexion impossible	Verbindung nicht möglich	Impossibile connettersi	无法连接
+“{0}” recusou a conexão ou está fora do ar.	“{0}” refused the connection or is down.	“{0}” rechazó la conexión o está fuera de servicio.	« {0} » a refusé la connexion ou est hors service.	„{0}“ hat die Verbindung abgelehnt oder ist nicht erreichbar.	“{0}” ha rifiutato la connessione o non è raggiungibile.	“{0}”拒绝连接或已停止服务。
+O Site Demorou a Responder	The Site Took Too Long to Respond	El sitio tardó demasiado en responder	Le site a mis trop de temps à répondre	Die Website hat zu lange nicht geantwortet	Il sito ha impiegato troppo a rispondere	网站响应时间过长
+“{0}” não respondeu a tempo. Tente novamente em alguns minutos.	“{0}” did not respond in time. Try again in a few minutes.	“{0}” no respondió a tiempo. Inténtalo de nuevo en unos minutos.	« {0} » n’a pas répondu à temps. Réessayez dans quelques minutes.	„{0}“ hat nicht rechtzeitig geantwortet. Versuche es in einigen Minuten erneut.	“{0}” non ha risposto in tempo. Riprova tra qualche minuto.	“{0}”未及时响应。请几分钟后重试。
+O Marevo não pode abrir a página porque a conexão caiu.	Marevo can’t open the page because the connection dropped.	Marevo no puede abrir la página porque se cortó la conexión.	Marevo ne peut pas ouvrir la page car la connexion a été perdue.	Marevo kann die Seite nicht öffnen, weil die Verbindung abgebrochen ist.	Marevo non può aprire la pagina perché la connessione è caduta.	连接已断开，Marevo 无法打开此页面。
+A Conexão Foi Interrompida	The Connection Was Interrupted	La conexión se interrumpió	La connexion a été interrompue	Die Verbindung wurde unterbrochen	La connessione è stata interrotta	连接已中断
+“{0}” encerrou a conexão antes de a página abrir.	“{0}” closed the connection before the page opened.	“{0}” cerró la conexión antes de que se abriera la página.	« {0} » a fermé la connexion avant l’ouverture de la page.	„{0}“ hat die Verbindung beendet, bevor die Seite geöffnet war.	“{0}” ha chiuso la connessione prima che la pagina si aprisse.	“{0}”在页面打开前关闭了连接。
+A Página Não Abre	The Page Won’t Open	La página no se abre	La page ne s’ouvre pas	Die Seite lässt sich nicht öffnen	La pagina non si apre	页面无法打开
+“{0}” redireciona sem parar. Remover os cookies deste site pode resolver.	“{0}” keeps redirecting. Removing this site’s cookies may fix it.	“{0}” redirige sin parar. Eliminar las cookies de este sitio puede solucionarlo.	« {0} » redirige sans fin. Supprimer les cookies de ce site peut résoudre le problème.	„{0}“ leitet endlos weiter. Die Cookies dieser Website zu löschen kann helfen.	“{0}” reindirizza senza fine. Rimuovere i cookie del sito può risolvere.	“{0}”不断重定向。删除该网站的 Cookie 可能解决问题。
+Não É Possível Abrir a Página	Can’t Open the Page	No se puede abrir la página	Impossible d’ouvrir la page	Seite kann nicht geöffnet werden	Impossibile aprire la pagina	无法打开页面
+Ocorreu um erro ao abrir “{0}”.	Something went wrong opening “{0}”.	Se produjo un error al abrir “{0}”.	Une erreur s’est produite à l’ouverture de « {0} ».	Beim Öffnen von „{0}“ ist ein Fehler aufgetreten.	Si è verificato un errore aprendo “{0}”.	打开“{0}”时出错。
+Esta página parou de funcionar	This page stopped working	Esta página dejó de funcionar	Cette page a cessé de fonctionner	Diese Seite funktioniert nicht mehr	Questa pagina ha smesso di funzionare	此页面已停止运行
+Ocorreu um problema repetido em “{0}”.	A problem keeps happening on “{0}”.	Se produjo un problema repetido en “{0}”.	Un problème se répète sur « {0} ».	Auf „{0}“ tritt wiederholt ein Problem auf.	Un problema si ripete su “{0}”.	“{0}”反复出现问题。
+Recarregar	Reload	Recargar	Actualiser	Neu laden	Ricarica	重新加载
+Cancelar	Cancel	Cancelar	Annuler	Abbrechen	Annulla	取消
+Modo Privacidade nesta aba: fora de prints e gravações	Privacy Mode in this tab: hidden from screenshots and recordings	Modo privacidad en esta pestaña: fuera de capturas y grabaciones	Mode confidentialité dans cet onglet : masqué des captures et enregistrements	Privatmodus in diesem Tab: nicht in Screenshots und Aufnahmen	Modalità privacy in questa scheda: fuori da screenshot e registrazioni	此标签页的隐私模式：截图和录屏中不可见
+Fechar	Close	Cerrar	Fermer	Schließen	Chiudi	关闭
+Minimizar	Minimize	Minimizar	Réduire	Minimieren	Riduci a icona	最小化
+Maximizar ou restaurar	Maximize or restore	Maximizar o restaurar	Agrandir ou restaurer	Maximieren oder wiederherstellen	Ingrandisci o ripristina	最大化或还原
+Mostrar barra lateral (Ctrl+Shift+L)	Show sidebar (Ctrl+Shift+L)	Mostrar barra lateral (Ctrl+Shift+L)	Afficher la barre latérale (Ctrl+Maj+L)	Seitenleiste einblenden (Strg+Umschalt+L)	Mostra barra laterale (Ctrl+Maiusc+L)	显示边栏 (Ctrl+Shift+L)
+Avançar (Alt+→)	Forward (Alt+→)	Adelante (Alt+→)	Suivant (Alt+→)	Vorwärts (Alt+→)	Avanti (Alt+→)	前进 (Alt+→)
+Extensões	Extensions	Extensiones	Extensions	Erweiterungen	Estensioni	扩展
+Compartilhar	Share	Compartir	Partager	Teilen	Condividi	分享
+Mais	More	Más	Plus	Mehr	Altro	更多
+Privado	Private	Privado	Privé	Privat	Privato	隐私
+Personalizar Barra de Ferramentas…	Customize Toolbar…	Personalizar barra de herramientas…	Personnaliser la barre d’outils…	Symbolleiste anpassen…	Personalizza barra strumenti…	自定义工具栏…
+Campo de busca e endereço	Search and address field	Campo de búsqueda y dirección	Champ de recherche et d’adresse	Such- und Adressfeld	Campo di ricerca e indirizzo	搜索和地址栏
+Proteções deste site	Protections for this site	Protecciones de este sitio	Protections de ce site	Schutz für diese Website	Protezioni di questo sito	此网站的保护
+Busque ou digite o nome do site	Search or enter website name	Busca o escribe el nombre del sitio	Rechercher ou saisir un nom de site	Suchen oder Websitename eingeben	Cerca o inserisci il nome del sito	搜索或输入网站名称
+Fechar aba (Ctrl+W)	Close tab (Ctrl+W)	Cerrar pestaña (Ctrl+W)	Fermer l’onglet (Ctrl+W)	Tab schließen (Strg+W)	Chiudi scheda (Ctrl+W)	关闭标签页 (Ctrl+W)
+Recortar	Cut	Cortar	Couper	Ausschneiden	Taglia	剪切
+Copiar	Copy	Copiar	Copier	Kopieren	Copia	复制
+Colar	Paste	Pegar	Coller	Einfügen	Incolla	粘贴
+Colar e Buscar	Paste and Search	Pegar y buscar	Coller et rechercher	Einfügen und suchen	Incolla e cerca	粘贴并搜索
+Pesquisar no 	Search with 	Buscar en 	Rechercher avec 	Suchen mit 	Cerca con 	搜索引擎：
+Proteções deste site: {0}	Protections for this site: {0}	Protecciones de este sitio: {0}	Protections de ce site : {0}	Schutz für diese Website: {0}	Protezioni di questo sito: {0}	此网站的保护：{0}
+item bloqueado	item blocked	elemento bloqueado	élément bloqué	Element blockiert	elemento bloccato	项已拦截
+itens bloqueados	items blocked	elementos bloqueados	éléments bloqués	Elemente blockiert	elementi bloccati	项已拦截
+Aba privada — Marevo	Private tab — Marevo	Pestaña privada — Marevo	Onglet privé — Marevo	Privater Tab — Marevo	Scheda privata — Marevo	隐私标签页 — Marevo
+Parar	Stop	Detener	Arrêter	Stoppen	Interrompi	停止
+Não seguro — 	Not secure — 	No es seguro — 	Non sécurisé — 	Nicht sicher — 	Non sicuro — 	不安全 — 
+Ativar som	Unmute	Activar sonido	Activer le son	Ton einschalten	Attiva audio	取消静音
+Silenciar aba	Mute tab	Silenciar pestaña	Couper le son de l’onglet	Tab stummschalten	Disattiva audio scheda	将标签页静音
+Aba privada	Private tab	Pestaña privada	Onglet privé	Privater Tab	Scheda privata	隐私标签页
+Aba privada: usa os seus logins, não grava nada e não aparece em prints.	Private tab: uses your logins, saves nothing and stays out of screenshots.	Pestaña privada: usa tus sesiones, no guarda nada y no aparece en capturas.	Onglet privé : utilise vos connexions, n’enregistre rien et n’apparaît pas dans les captures.	Privater Tab: nutzt deine Anmeldungen, speichert nichts und erscheint nicht in Screenshots.	Scheda privata: usa i tuoi accessi, non salva nulla e non compare negli screenshot.	隐私标签页：使用你的登录状态，不记录任何内容，且不会出现在截图中。
+Mover Aba para Nova Janela	Move Tab to New Window	Mover pestaña a una ventana nueva	Placer l’onglet dans une nouvelle fenêtre	Tab in neues Fenster bewegen	Sposta scheda in una nuova finestra	将标签页移至新窗口
+Mesclar Todas as Janelas	Merge All Windows	Combinar todas las ventanas	Fusionner toutes les fenêtres	Alle Fenster zusammenführen	Unisci tutte le finestre	合并所有窗口
+Novo Grupo com Estas Abas	New Group with These Tabs	Nuevo grupo con estas pestañas	Nouveau groupe avec ces onglets	Neue Gruppe mit diesen Tabs	Nuovo gruppo con queste schede	用这些标签页新建分组
+Fechar as Outras Abas	Close Other Tabs	Cerrar las demás pestañas	Fermer les autres onglets	Andere Tabs schließen	Chiudi le altre schede	关闭其他标签页
+Grupo {0}	Group {0}	Grupo {0}	Groupe {0}	Gruppe {0}	Gruppo {0}	分组 {0}
+Adicionado aos Favoritos.	Added to Favorites.	Añadido a favoritos.	Ajouté aux favoris.	Zu Favoriten hinzugefügt.	Aggiunto ai preferiti.	已添加到收藏。
+Adicionado à Lista de Leitura.	Added to Reading List.	Añadido a la lista de lectura.	Ajouté à la liste de lecture.	Zur Leseliste hinzugefügt.	Aggiunto all’elenco lettura.	已添加到阅读列表。
+Link copiado.	Link copied.	Enlace copiado.	Lien copié.	Link kopiert.	Link copiato.	链接已复制。
+Salvar esta senha?	Save this password?	¿Guardar esta contraseña?	Enregistrer ce mot de passe ?	Dieses Passwort sichern?	Salvare questa password?	保存此密码吗？
+Atualizar a senha salva?	Update the saved password?	¿Actualizar la contraseña guardada?	Mettre à jour le mot de passe enregistré ?	Gespeichertes Passwort aktualisieren?	Aggiornare la password salvata?	更新已保存的密码吗？
+Agora Não	Not Now	Ahora no	Pas maintenant	Jetzt nicht	Non ora	以后再说
+Salvar	Save	Guardar	Enregistrer	Sichern	Salva	保存
+Atualizar	Update	Actualizar	Mettre à jour	Aktualisieren	Aggiorna	更新
+Preencher a senha salva?	Fill in the saved password?	¿Rellenar la contraseña guardada?	Saisir le mot de passe enregistré ?	Gespeichertes Passwort einsetzen?	Inserire la password salvata?	填充已保存的密码吗？
+Preencher com Windows Hello	Fill with Windows Hello	Rellenar con Windows Hello	Remplir avec Windows Hello	Mit Windows Hello ausfüllen	Compila con Windows Hello	使用 Windows Hello 填充
+Preencher a senha de {0}	Fill in password for {0}	Rellenar la contraseña de {0}	Saisir le mot de passe de {0}	Passwort für {0} einsetzen	Inserisci la password di {0}	填充 {0} 的密码
+Extensões desligadas no modo privado	Extensions are off in private mode	Extensiones desactivadas en modo privado	Extensions désactivées en mode privé	Erweiterungen sind im privaten Modus aus	Estensioni disattivate in modalità privata	隐私模式下扩展已停用
+Gerenciar Extensões…	Manage Extensions…	Administrar extensiones…	Gérer les extensions…	Erweiterungen verwalten…	Gestisci estensioni…	管理扩展…
+Link não reconhecido	Link not recognized	Enlace no reconocido	Lien non reconnu	Link nicht erkannt	Link non riconosciuto	无法识别链接
+Cole o link da página da extensão na Chrome Web Store ou o ID dela.	Paste the extension’s Chrome Web Store page link or its ID.	Pega el enlace de la página de la extensión en Chrome Web Store o su ID.	Collez le lien de la page de l’extension sur le Chrome Web Store ou son identifiant.	Füge den Link zur Seite der Erweiterung im Chrome Web Store oder ihre ID ein.	Incolla il link della pagina dell’estensione nel Chrome Web Store o il suo ID.	请粘贴扩展在 Chrome 应用商店的页面链接或其 ID。
+Indisponível na navegação privada	Unavailable in private browsing	No disponible en navegación privada	Indisponible en navigation privée	Beim privaten Surfen nicht verfügbar	Non disponibile in navigazione privata	隐私浏览中不可用
+Abra uma janela comum para instalar extensões.	Open a regular window to install extensions.	Abre una ventana normal para instalar extensiones.	Ouvrez une fenêtre normale pour installer des extensions.	Öffne ein normales Fenster, um Erweiterungen zu installieren.	Apri una finestra normale per installare estensioni.	请打开普通窗口安装扩展。
+Baixando extensão…	Downloading extension…	Descargando extensión…	Téléchargement de l’extension…	Erweiterung wird geladen…	Download dell’estensione…	正在下载扩展…
+Adicionar “{0}”?	Add “{0}”?	¿Añadir “{0}”?	Ajouter « {0} » ?	„{0}“ hinzufügen?	Aggiungere “{0}”?	添加“{0}”吗？
+Ela pede acesso a:\n{0}\n\nInstale apenas extensões em que você confia.	It asks for access to:\n{0}\n\nInstall only extensions you trust.	Pide acceso a:\n{0}\n\nInstala solo extensiones en las que confíes.	Elle demande l’accès à :\n{0}\n\nN’installez que des extensions de confiance.	Sie verlangt Zugriff auf:\n{0}\n\nInstalliere nur Erweiterungen, denen du vertraust.	Richiede l’accesso a:\n{0}\n\nInstalla solo estensioni di cui ti fidi.	它请求访问：\n{0}\n\n请只安装你信任的扩展。
+Adicionar	Add	Añadir	Ajouter	Hinzufügen	Aggiungi	添加
+Extensão adicionada.	Extension added.	Extensión añadida.	Extension ajoutée.	Erweiterung hinzugefügt.	Estensione aggiunta.	已添加扩展。
+Não foi possível instalar a extensão	Could not install the extension	No se pudo instalar la extensión	Impossible d’installer l’extension	Erweiterung konnte nicht installiert werden	Impossibile installare l’estensione	无法安装扩展
+A faixa aparece sobre as páginas das outras abas.	The strip appears over the pages of other tabs.	La franja aparece sobre las páginas de las otras pestañas.	La bande s’affiche au-dessus des pages des autres onglets.	Die Leiste erscheint über den Seiten der anderen Tabs.	La barra compare sopra le pagine delle altre schede.	性能条显示在其他标签页的网页上。
+Memória do Marevo	Marevo’s memory	Memoria de Marevo	Mémoire de Marevo	Speicher von Marevo	Memoria di Marevo	Marevo 占用内存
+Quadros por segundo da página	Page frames per second	Fotogramas por segundo de la página	Images par seconde de la page	Bilder pro Sekunde der Seite	Fotogrammi al secondo della pagina	页面每秒帧数
+Energia do processador	Processor power	Energía del procesador	Puissance du processeur	Leistung des Prozessors	Potenza del processore	处理器功耗
+Faixa de Desempenho	Performance Strip	Franja de rendimiento	Bande de performances	Leistungsleiste	Barra prestazioni	性能条
+Fechar a faixa	Close the strip	Cerrar la franja	Fermer la bande	Leiste schließen	Chiudi la barra	关闭性能条
+Arraste para mover. Clique duas vezes para diminuir.	Drag to move. Double-click to shrink.	Arrastra para mover. Haz doble clic para reducir.	Faites glisser pour déplacer. Double-cliquez pour réduire.	Zum Bewegen ziehen. Doppelklick zum Verkleinern.	Trascina per spostare. Doppio clic per ridurre.	拖动可移动，双击可缩小。
+Só os Anéis	Rings Only	Solo los anillos	Anneaux seuls	Nur Ringe	Solo anelli	仅圆环
+Abrir o Monitor de Atividade	Open Activity Monitor	Abrir el Monitor de actividad	Ouvrir le Moniteur d’activité	Aktivitätsanzeige öffnen	Apri Monitoraggio attività	打开活动监视器
+Fechar a Faixa	Close the Strip	Cerrar la franja	Fermer la bande	Leiste schließen	Chiudi la barra	关闭性能条
+Vídeo a {0} fps, {1}	Video at {0} fps, {1}	Vídeo a {0} fps, {1}	Vidéo à {0} i/s, {1}	Video mit {0} fps, {1}	Video a {0} fps, {1}	视频 {0} fps，{1}
+quadro perdido	dropped frame	fotograma perdido	image perdue	verlorenes Bild	fotogramma perso	丢帧
+quadros perdidos	dropped frames	fotogramas perdidos	images perdues	verlorene Bilder	fotogrammi persi	丢帧
+Aba	Tab	Pestaña	Onglet	Tab	Scheda	标签页
+Abas	Tabs	Pestañas	Onglets	Tabs	Schede	标签页
+Buscar abas	Search tabs	Buscar pestañas	Rechercher des onglets	Tabs suchen	Cerca schede	搜索标签页
+Todas as Abas	All Tabs	Todas las pestañas	Tous les onglets	Alle Tabs	Tutte le schede	所有标签页
+Filtrado por {0}	Filtered by {0}	Filtrado por {0}	Filtré par {0}	Gefiltert nach {0}	Filtrate per {0}	按 {0} 筛选
+Filtrar abas por site	Filter tabs by site	Filtrar pestañas por sitio	Filtrer les onglets par site	Tabs nach Website filtern	Filtra schede per sito	按网站筛选标签页
+Opções das abas	Tab options	Opciones de las pestañas	Options des onglets	Tab-Optionen	Opzioni schede	标签页选项
+Fechar Todas as Abas	Close All Tabs	Cerrar todas las pestañas	Fermer tous les onglets	Alle Tabs schließen	Chiudi tutte le schede	关闭所有标签页
+Nova aba	New tab	Nueva pestaña	Nouvel onglet	Neuer Tab	Nuova scheda	新标签页
+Janela privada	Private window	Ventana privada	Fenêtre privée	Privates Fenster	Finestra privata	隐私窗口
+Abas desta janela	Tabs in this window	Pestañas de esta ventana	Onglets de cette fenêtre	Tabs in diesem Fenster	Schede di questa finestra	此窗口的标签页
+Concluir	Finish	Finalizar	Terminer	Fertig	Fine	完成
+Filtrar por	Filter by	Filtrar por	Filtrer par	Filtern nach	Filtra per	筛选方式
+Abrir 	Open 	Abrir 	Ouvrir 	Öffnen: 	Apri 	打开 
+Fechar 	Close 	Cerrar 	Fermer 	Schließen: 	Chiudi 	关闭 
+Buscar na página	Find on page	Buscar en la página	Rechercher dans la page	Auf der Seite suchen	Trova nella pagina	页内查找
+Próximo (Enter)	Next (Enter)	Siguiente (Intro)	Suivant (Entrée)	Weiter (Eingabe)	Successivo (Invio)	下一个 (Enter)
+Adicionar ao Marevo	Add to Marevo	Añadir a Marevo	Ajouter à Marevo	Zu Marevo hinzufügen	Aggiungi a Marevo	添加到 Marevo
+Extensão da Chrome Web Store	Chrome Web Store extension	Extensión de Chrome Web Store	Extension du Chrome Web Store	Erweiterung aus dem Chrome Web Store	Estensione del Chrome Web Store	Chrome 应用商店扩展
+Filtrar a barra lateral	Filter the sidebar	Filtrar la barra lateral	Filtrer la barre latérale	Seitenleiste filtern	Filtra la barra laterale	筛选边栏
+Buscar	Search	Buscar	Rechercher	Suchen	Cerca	搜索
+Ocultar barra lateral (Ctrl+Shift+L)	Hide sidebar (Ctrl+Shift+L)	Ocultar barra lateral (Ctrl+Shift+L)	Masquer la barre latérale (Ctrl+Maj+L)	Seitenleiste ausblenden (Strg+Umschalt+L)	Nascondi barra laterale (Ctrl+Maiusc+L)	隐藏边栏 (Ctrl+Shift+L)
+Favoritos	Favorites	Favoritos	Favoris	Favoriten	Preferiti	收藏
+Lista de Leitura	Reading List	Lista de lectura	Liste de lecture	Leseliste	Elenco lettura	阅读列表
+Histórico	History	Historial	Historique	Verlauf	Cronologia	历史记录
+Grupos de Abas	Tab Groups	Grupos de pestañas	Groupes d’onglets	Tabgruppen	Gruppi di schede	标签页分组
+Grupos não estão disponíveis na navegação privada.	Groups are not available in private browsing.	Los grupos no están disponibles en navegación privada.	Les groupes ne sont pas disponibles en navigation privée.	Gruppen sind beim privaten Surfen nicht verfügbar.	I gruppi non sono disponibili in navigazione privata.	隐私浏览中无法使用分组。
+Renomear	Rename	Renombrar	Renommer	Umbenennen	Rinomina	重命名
+Apagar “{0}”?	Delete “{0}”?	¿Eliminar “{0}”?	Supprimer « {0} » ?	„{0}“ löschen?	Eliminare “{0}”?	删除“{0}”吗？
+As abas deste grupo serão fechadas.	The tabs in this group will be closed.	Se cerrarán las pestañas de este grupo.	Les onglets de ce groupe seront fermés.	Die Tabs dieser Gruppe werden geschlossen.	Le schede di questo gruppo verranno chiuse.	此分组中的标签页将被关闭。
+Apagar	Delete	Eliminar	Supprimer	Löschen	Elimina	删除
+Novo Grupo de Abas	New Tab Group	Nuevo grupo de pestañas	Nouveau groupe d’onglets	Neue Tabgruppe	Nuovo gruppo di schede	新建标签页分组
+Hoje	Today	Hoy	Aujourd’hui	Heute	Oggi	今天
+Ontem	Yesterday	Ayer	Hier	Gestern	Ieri	昨天
+Abrir em Nova Aba	Open in New Tab	Abrir en una pestaña nueva	Ouvrir dans un nouvel onglet	In neuem Tab öffnen	Apri in una nuova scheda	在新标签页中打开
+Remover	Remove	Quitar	Retirer	Entfernen	Rimuovi	移除
+Use Ctrl+D para adicionar a página atual.	Use Ctrl+D to add the current page.	Usa Ctrl+D para añadir la página actual.	Utilisez Ctrl+D pour ajouter la page actuelle.	Mit Strg+D fügst du die aktuelle Seite hinzu.	Usa Ctrl+D per aggiungere la pagina corrente.	按 Ctrl+D 添加当前页面。
+Use Ctrl+Shift+D para guardar uma página para depois.	Use Ctrl+Shift+D to save a page for later.	Usa Ctrl+Shift+D para guardar una página para después.	Utilisez Ctrl+Maj+D pour garder une page pour plus tard.	Mit Strg+Umschalt+D merkst du dir eine Seite für später.	Usa Ctrl+Maiusc+D per leggere una pagina più tardi.	按 Ctrl+Shift+D 将页面留到以后阅读。
+As páginas visitadas aparecem aqui.	Visited pages appear here.	Las páginas visitadas aparecen aquí.	Les pages visitées apparaissent ici.	Besuchte Seiten erscheinen hier.	Le pagine visitate compaiono qui.	访问过的页面显示在这里。
+Limpar Histórico…	Clear History…	Borrar historial…	Effacer l’historique…	Verlauf löschen…	Cancella cronologia…	清除历史记录…
+Limpar o histórico?	Clear history?	¿Borrar el historial?	Effacer l’historique ?	Verlauf löschen?	Cancellare la cronologia?	清除历史记录吗？
+O histórico, os cookies e o cache deste perfil serão apagados, e você sairá dos sites em que está conectado. Não é possível desfazer.	This profile’s history, cookies and cache will be deleted, and you will be signed out of sites. This can’t be undone.	Se eliminarán el historial, las cookies y la caché de este perfil, y se cerrarán tus sesiones. No se puede deshacer.	L’historique, les cookies et le cache de ce profil seront effacés et vous serez déconnecté des sites. Action irréversible.	Verlauf, Cookies und Cache dieses Profils werden gelöscht und du wirst von Websites abgemeldet. Das lässt sich nicht rückgängig machen.	Cronologia, cookie e cache di questo profilo saranno eliminati e uscirai dai siti. L’operazione non è reversibile.	将删除此配置文件的历史记录、Cookie 和缓存，并退出已登录的网站。此操作无法撤销。
+Limpar	Clear	Borrar	Effacer	Löschen	Cancella	清除
+Não encontrado	Not found	No encontrado	Introuvable	Nicht gefunden	Non trovato	未找到
+Proteções	Protections	Protecciones	Protections	Schutz	Protezioni	保护
+ nesta página	 on this page	 en esta página	 sur cette page	 auf dieser Seite	 in questa pagina	（此页面）
+Bloquear anúncios neste site	Block ads on this site	Bloquear anuncios en este sitio	Bloquer les publicités sur ce site	Werbung auf dieser Website blockieren	Blocca annunci su questo sito	在此网站拦截广告
+Permitir janelas pop-up	Allow pop-up windows	Permitir ventanas emergentes	Autoriser les fenêtres pop-up	Pop-ups erlauben	Consenti finestre pop-up	允许弹出窗口
+Usar o Leitor automaticamente	Use Reader automatically	Usar el Lector automáticamente	Utiliser le mode Lecteur automatiquement	Reader automatisch verwenden	Usa Lettura automaticamente	自动使用阅读器
+Ajustes de Privacidade…	Privacy Settings…	Ajustes de privacidad…	Réglages de confidentialité…	Datenschutzeinstellungen…	Impostazioni privacy…	隐私设置…
+Enviar por E-mail	Send by Email	Enviar por correo	Envoyer par e-mail	Per E-Mail senden	Invia via email	通过电子邮件发送
+Adicionar aos Favoritos	Add to Favorites	Añadir a favoritos	Ajouter aux favoris	Zu Favoriten hinzufügen	Aggiungi ai preferiti	添加到收藏
+Adicionar à Lista de Leitura	Add to Reading List	Añadir a la lista de lectura	Ajouter à la liste de lecture	Zur Leseliste hinzufügen	Aggiungi all’elenco lettura	添加到阅读列表
+Perfil: 	Profile: 	Perfil: 	Profil : 	Profil: 	Profilo: 	配置文件：
+Buscar na Página	Find on Page	Buscar en la página	Rechercher dans la page	Auf der Seite suchen	Trova nella pagina	页内查找
+Ampliar	Zoom In	Ampliar	Zoom avant	Vergrößern	Ingrandisci	放大
+Reduzir	Zoom Out	Reducir	Zoom arrière	Verkleinern	Riduci	缩小
+Imprimir…	Print…	Imprimir…	Imprimer…	Drucken…	Stampa…	打印…
+Sair da Tela Cheia	Exit Full Screen	Salir de pantalla completa	Quitter le plein écran	Vollbild beenden	Esci da schermo intero	退出全屏
+Barra de Favoritos	Favorites Bar	Barra de favoritos	Barre des favoris	Favoritenleiste	Barra dei preferiti	收藏栏
+Ajustes…	Settings…	Ajustes…	Réglages…	Einstellungen…	Impostazioni…	设置…
+Sobre o Marevo	About Marevo	Acerca de Marevo	À propos de Marevo	Über Marevo	Informazioni su Marevo	关于 Marevo
+Reiniciar para Atualizar para a {0}	Restart to Update to {0}	Reiniciar para actualizar a la {0}	Redémarrer pour passer à la {0}	Neu starten und auf {0} aktualisieren	Riavvia per aggiornare alla {0}	重新启动以更新到 {0}
+Atualizar para a Versão {0}…	Update to Version {0}…	Actualizar a la versión {0}…	Passer à la version {0}…	Auf Version {0} aktualisieren…	Aggiorna alla versione {0}…	更新到版本 {0}…
+Programa aguardando: no aviso, clique com o botão direito no arquivo e escolha Manter.	Program waiting: in the notice, right-click the file and choose Keep.	Programa en espera: en el aviso, haz clic derecho en el archivo y elige Conservar.	Programme en attente : dans l’avertissement, faites un clic droit sur le fichier et choisissez Conserver.	Programm wartet: Klicke im Hinweis mit der rechten Maustaste auf die Datei und wähle „Behalten“.	Programma in attesa: nell’avviso, fai clic destro sul file e scegli Mantieni.	程序等待确认：在提示中右键单击该文件，然后选择“保留”。
+Download concluído.	Download complete.	Descarga completada.	Téléchargement terminé.	Download abgeschlossen.	Download completato.	下载完成。
+Nenhum download nesta sessão.	No downloads in this session.	No hay descargas en esta sesión.	Aucun téléchargement dans cette session.	Keine Downloads in dieser Sitzung.	Nessun download in questa sessione.	本次会话中没有下载。
+Interrompido	Interrupted	Interrumpido	Interrompu	Unterbrochen	Interrotto	已中断
+Aguardando sua confirmação	Waiting for your confirmation	Esperando tu confirmación	En attente de votre confirmation	Wartet auf deine Bestätigung	In attesa della tua conferma	等待你确认
+Baixando… {0}%	Downloading… {0}%	Descargando… {0}%	Téléchargement… {0} %	Wird geladen… {0} %	Download in corso… {0}%	正在下载… {0}%
+Baixando…	Downloading…	Descargando…	Téléchargement…	Wird geladen…	Download in corso…	正在下载…
+Manter ou excluir…	Keep or delete…	Conservar o eliminar…	Conserver ou supprimer…	Behalten oder löschen…	Mantieni o elimina…	保留或删除…
+Mostrar na pasta	Show in folder	Mostrar en la carpeta	Afficher dans le dossier	Im Ordner anzeigen	Mostra nella cartella	在文件夹中显示
+Ver todos os downloads	Show all downloads	Ver todas las descargas	Voir tous les téléchargements	Alle Downloads anzeigen	Mostra tutti i download	查看所有下载
+Para fixar: botão direito no ícone do Marevo na barra de tarefas › Fixar na barra de tarefas.	To pin: right-click the Marevo icon on the taskbar › Pin to taskbar.	Para anclar: clic derecho en el icono de Marevo en la barra de tareas › Anclar a la barra de tareas.	Pour épingler : clic droit sur l’icône de Marevo dans la barre des tâches › Épingler à la barre des tâches.	Zum Anheften: Rechtsklick auf das Marevo-Symbol in der Taskleiste › An Taskleiste anheften.	Per fissare: clic destro sull’icona di Marevo nella barra delle applicazioni › Aggiungi alla barra delle applicazioni.	固定方法：右键单击任务栏上的 Marevo 图标 › 固定到任务栏。
+Voltar e Avançar	Back and Forward	Atrás y adelante	Précédent et suivant	Zurück und vorwärts	Indietro e avanti	后退和前进
+Visão Geral das Abas	Tab Overview	Vista general de pestañas	Aperçu des onglets	Tab-Übersicht	Panoramica schede	标签页概览
+Nova janela privada	New private window	Nueva ventana privada	Nouvelle fenêtre privée	Neues privates Fenster	Nuova finestra privata	新建隐私窗口
+Monitor de Atividade (Shift+Esc)	Activity Monitor (Shift+Esc)	Monitor de actividad (Mayús+Esc)	Moniteur d’activité (Maj+Échap)	Aktivitätsanzeige (Umschalt+Esc)	Monitoraggio attività (Maiusc+Esc)	活动监视器 (Shift+Esc)
+Fora de prints e gravações de tela	Hidden from screenshots and recordings	Fuera de capturas y grabaciones de pantalla	Masqué des captures et enregistrements d’écran	Nicht in Screenshots und Bildschirmaufnahmen	Fuori da screenshot e registrazioni	截图和录屏中不可见
+Desativar	Turn Off	Desactivar	Désactiver	Deaktivieren	Disattiva	关闭
+Prints e gravações de tela não mostram o Marevo	Screenshots and screen recordings don’t show Marevo	Las capturas y grabaciones de pantalla no muestran Marevo	Les captures et enregistrements d’écran n’affichent pas Marevo	Screenshots und Aufnahmen zeigen Marevo nicht	Screenshot e registrazioni non mostrano Marevo	截图和录屏不会显示 Marevo
+Modo Privacidade ativado	Privacy Mode on	Modo privacidad activado	Mode confidentialité activé	Privatmodus aktiviert	Modalità privacy attivata	隐私模式已开启
+Nova aba (Ctrl+T)	New tab (Ctrl+T)	Nueva pestaña (Ctrl+T)	Nouvel onglet (Ctrl+T)	Neuer Tab (Strg+T)	Nuova scheda (Ctrl+T)	新标签页 (Ctrl+T)
+Nenhuma aba fechada	No closed tabs	Ninguna pestaña cerrada	Aucun onglet fermé	Keine geschlossenen Tabs	Nessuna scheda chiusa	没有已关闭的标签页
+Personalizar Barra de Ferramentas	Customize Toolbar	Personalizar barra de herramientas	Personnaliser la barre d’outils	Symbolleiste anpassen	Personalizza barra strumenti	自定义工具栏
+Arraste os itens ou clique neles. O endereço fica no centro e o botão Mais é fixo.	Drag the items or click them. The address stays in the center and the More button is fixed.	Arrastra los elementos o haz clic en ellos. La dirección queda en el centro y el botón Más es fijo.	Faites glisser les éléments ou cliquez dessus. L’adresse reste au centre et le bouton Plus est fixe.	Ziehe die Objekte oder klicke sie an. Die Adresse bleibt in der Mitte, die Taste „Mehr“ ist fest.	Trascina gli elementi o fai clic. L’indirizzo resta al centro e il pulsante Altro è fisso.	拖动或单击项目。地址栏固定居中，“更多”按钮固定不动。
+À esquerda do endereço	Left of the address	A la izquierda de la dirección	À gauche de l’adresse	Links von der Adresse	A sinistra dell’indirizzo	地址栏左侧
+À direita do endereço	Right of the address	A la derecha de la dirección	À droite de l’adresse	Rechts von der Adresse	A destra dell’indirizzo	地址栏右侧
+Disponíveis	Available	Disponibles	Disponibles	Verfügbar	Disponibili	可用项目
+Concluído	Done	Terminado	Terminé	Fertig	Fatto	完成
+Restaurar Padrão	Restore Default	Restaurar valores	Rétablir par défaut	Standard wiederherstellen	Ripristina predefiniti	恢复默认
+Adicionar à Esquerda	Add to the Left	Añadir a la izquierda	Ajouter à gauche	Links hinzufügen	Aggiungi a sinistra	添加到左侧
+Adicionar à Direita	Add to the Right	Añadir a la derecha	Ajouter à droite	Rechts hinzufügen	Aggiungi a destra	添加到右侧
+Mover para Antes	Move Earlier	Mover antes	Déplacer avant	Nach vorne bewegen	Sposta prima	前移
+Mover para Depois	Move Later	Mover después	Déplacer après	Nach hinten bewegen	Sposta dopo	后移
+Mover para o Outro Lado	Move to the Other Side	Mover al otro lado	Déplacer de l’autre côté	Auf die andere Seite	Sposta dall’altro lato	移到另一侧
+Remover da Barra	Remove from Toolbar	Quitar de la barra	Retirer de la barre	Aus der Leiste entfernen	Rimuovi dalla barra	从工具栏移除
+Geral	General	General	Général	Allgemein	Generali	通用
+Preencher	AutoFill	Autorrelleno	Remplissage	Ausfüllen	Compilazione	自动填充
+Senhas	Passwords	Contraseñas	Mots de passe	Passwörter	Password	密码
+Busca	Search	Búsqueda	Recherche	Suche	Ricerca	搜索
+Segurança	Security	Seguridad	Sécurité	Sicherheit	Sicurezza	安全
+Privacidade	Privacy	Privacidad	Confidentialité	Datenschutz	Privacy	隐私
+Sites	Sites	Sitios	Sites	Websites	Siti	网站
+Perfis	Profiles	Perfiles	Profils	Profile	Profili	配置文件
+Aparência	Appearance	Apariencia	Apparence	Darstellung	Aspetto	外观
+Avançado	Advanced	Avanzado	Avancé	Erweitert	Avanzate	高级
+Desempenho	Performance	Rendimiento	Performances	Leistung	Prestazioni	性能
+Notícias	News	Noticias	Actualités	Nachrichten	Notizie	新闻
+Sobre	About	Acerca de	À propos	Info	Info	关于
+Apresentação do Marevo	Marevo introduction	Presentación de Marevo	Présentation de Marevo	Marevo-Einführung	Presentazione di Marevo	Marevo 介绍
+Ver de Novo	Show Again	Ver de nuevo	Revoir	Erneut ansehen	Rivedi	再次查看
+Versão {0} (64 bits){1}	Version {0} (64-bit){1}	Versión {0} (64 bits){1}	Version {0} (64 bits){1}	Version {0} (64-Bit){1}	Versione {0} (64 bit){1}	版本 {0}（64 位）{1}
+, portátil	, portable	, portátil	, portable	, portabel	, portatile	，便携版
+Navegue leve, com menos anúncios e mais privacidade.	Browse light, with fewer ads and more privacy.	Navega ligero, con menos anuncios y más privacidad.	Naviguez léger, avec moins de publicités et plus de confidentialité.	Leicht surfen, mit weniger Werbung und mehr Privatsphäre.	Naviga leggero, con meno pubblicità e più privacy.	轻快浏览，广告更少，隐私更强。
+Windows {0}, compilação {1}	Windows {0}, build {1}	Windows {0}, compilación {1}	Windows {0}, build {1}	Windows {0}, Build {1}	Windows {0}, build {1}	Windows {0}，内部版本 {1}
+Motor de páginas	Page engine	Motor de páginas	Moteur de pages	Seiten-Engine	Motore delle pagine	网页引擎
+Plataforma	Platform	Plataforma	Plateforme	Plattform	Piattaforma	平台
+Sistema	System	Sistema	Système	System	Sistema	系统
+Informações da versão	Version information	Información de la versión	Informations de version	Versionsinformationen	Informazioni sulla versione	版本信息
+O motor de páginas é atualizado pelo próprio Windows, junto com o WebView2.	The page engine is updated by Windows itself, along with WebView2.	El motor de páginas lo actualiza el propio Windows, junto con WebView2.	Le moteur de pages est mis à jour par Windows, avec WebView2.	Die Seiten-Engine wird von Windows selbst zusammen mit WebView2 aktualisiert.	Il motore delle pagine è aggiornato da Windows insieme a WebView2.	网页引擎由 Windows 随 WebView2 一起更新。
+Atualização	Update	Actualización	Mise à jour	Aktualisierung	Aggiornamento	更新
+Versão {0} pronta	Version {0} ready	Versión {0} lista	Version {0} prête	Version {0} bereit	Versione {0} pronta	版本 {0} 已就绪
+Versão {0} disponível	Version {0} available	Versión {0} disponible	Version {0} disponible	Version {0} verfügbar	Versione {0} disponibile	有新版本 {0}
+Atualizar agora	Update now	Actualizar ahora	Mettre à jour	Jetzt aktualisieren	Aggiorna ora	立即更新
+Baixar	Download	Descargar	Télécharger	Laden	Scarica	下载
+Procurar	Check	Buscar	Vérifier	Suchen	Controlla	检查
+Procurando…	Checking…	Buscando…	Recherche…	Wird gesucht…	Controllo…	正在检查…
+Não foi possível verificar agora	Couldn’t check right now	No se pudo comprobar ahora	Vérification impossible pour le moment	Suche derzeit nicht möglich	Impossibile controllare ora	暂时无法检查
+Esta é a versão mais recente	This is the latest version	Esta es la versión más reciente	C’est la version la plus récente	Das ist die neueste Version	Questa è la versione più recente	已是最新版本
+Não foi possível atualizar agora	Couldn’t update right now	No se pudo actualizar ahora	Mise à jour impossible pour le moment	Aktualisierung derzeit nicht möglich	Impossibile aggiornare ora	暂时无法更新
+Procurar versão nova	Check for a new version	Buscar versión nueva	Rechercher une nouvelle version	Nach neuer Version suchen	Cerca una nuova versione	检查新版本
+Verificar ao abrir o Marevo	Check when Marevo opens	Comprobar al abrir Marevo	Vérifier à l’ouverture de Marevo	Beim Start von Marevo suchen	Controlla all’apertura di Marevo	启动 Marevo 时检查
+Baixar e instalar sozinho	Download and install automatically	Descargar e instalar automáticamente	Télécharger et installer automatiquement	Automatisch laden und installieren	Scarica e installa automaticamente	自动下载并安装
+A versão nova vem das publicações no GitHub e só é instalada se estiver assinada pelo projeto. Ao atualizar, o Marevo reinicia; na instalação para todos, o Windows pede permissão.	New versions come from GitHub releases and are installed only if signed by the project. Marevo restarts to update; for an all-users install, Windows asks for permission.	La versión nueva viene de las publicaciones de GitHub y solo se instala si está firmada por el proyecto. Al actualizar, Marevo se reinicia; en la instalación para todos, Windows pide permiso.	La nouvelle version vient des publications GitHub et n’est installée que si elle est signée par le projet. Marevo redémarre pour se mettre à jour ; pour une installation pour tous, Windows demande l’autorisation.	Neue Versionen stammen aus den GitHub-Releases und werden nur installiert, wenn sie vom Projekt signiert sind. Zum Aktualisieren startet Marevo neu; bei Installation für alle fragt Windows nach Erlaubnis.	La nuova versione arriva dalle pubblicazioni su GitHub e si installa solo se firmata dal progetto. Marevo si riavvia per aggiornarsi; nell’installazione per tutti, Windows chiede il permesso.	新版本来自 GitHub 发布页，仅在由本项目签名时安装。更新时 Marevo 会重启；为所有用户安装时，Windows 会请求许可。
+Créditos	Credits	Créditos	Crédits	Danksagungen	Riconoscimenti	鸣谢
+Motor das páginas · The Chromium Authors · BSD	Page engine · The Chromium Authors · BSD	Motor de las páginas · The Chromium Authors · BSD	Moteur des pages · The Chromium Authors · BSD	Seiten-Engine · The Chromium Authors · BSD	Motore delle pagine · The Chromium Authors · BSD	网页引擎 · The Chromium Authors · BSD
+Liga o motor ao navegador · © Microsoft · licença própria da Microsoft	Connects the engine to the browser · © Microsoft · Microsoft’s own license	Conecta el motor al navegador · © Microsoft · licencia propia de Microsoft	Relie le moteur au navigateur · © Microsoft · licence Microsoft	Verbindet die Engine mit dem Browser · © Microsoft · eigene Microsoft-Lizenz	Collega il motore al browser · © Microsoft · licenza Microsoft	连接引擎与浏览器 · © Microsoft · 微软专有许可
+Base do programa · © .NET Foundation e colaboradores · MIT	Program foundation · © .NET Foundation and contributors · MIT	Base del programa · © .NET Foundation y colaboradores · MIT	Base du programme · © .NET Foundation et contributeurs · MIT	Grundlage des Programms · © .NET Foundation und Mitwirkende · MIT	Base del programma · © .NET Foundation e collaboratori · MIT	程序基础 · © .NET Foundation 及贡献者 · MIT
+Filtros de anúncios · The EasyList authors · GPL 3 ou CC BY-SA 3.0	Ad filters · The EasyList authors · GPL 3 or CC BY-SA 3.0	Filtros de anuncios · The EasyList authors · GPL 3 o CC BY-SA 3.0	Filtres publicitaires · The EasyList authors · GPL 3 ou CC BY-SA 3.0	Werbefilter · The EasyList authors · GPL 3 oder CC BY-SA 3.0	Filtri pubblicitari · The EasyList authors · GPL 3 o CC BY-SA 3.0	广告过滤器 · The EasyList authors · GPL 3 或 CC BY-SA 3.0
+Filtros de anúncios e privacidade · Raymond Hill e colaboradores · GPL 3	Ad and privacy filters · Raymond Hill and contributors · GPL 3	Filtros de anuncios y privacidad · Raymond Hill y colaboradores · GPL 3	Filtres publicité et confidentialité · Raymond Hill et contributeurs · GPL 3	Werbe- und Datenschutzfilter · Raymond Hill und Mitwirkende · GPL 3	Filtri per annunci e privacy · Raymond Hill e collaboratori · GPL 3	广告与隐私过滤器 · Raymond Hill 及贡献者 · GPL 3
+Lista de endereços de anúncios · HaGeZi · GPL 3	Ad address list · HaGeZi · GPL 3	Lista de direcciones de anuncios · HaGeZi · GPL 3	Liste d’adresses publicitaires · HaGeZi · GPL 3	Liste von Werbeadressen · HaGeZi · GPL 3	Elenco di indirizzi pubblicitari · HaGeZi · GPL 3	广告地址列表 · HaGeZi · GPL 3
+Previsão do tempo · open-meteo.com · CC BY 4.0	Weather forecast · open-meteo.com · CC BY 4.0	Pronóstico del tiempo · open-meteo.com · CC BY 4.0	Prévisions météo · open-meteo.com · CC BY 4.0	Wettervorhersage · open-meteo.com · CC BY 4.0	Previsioni meteo · open-meteo.com · CC BY 4.0	天气预报 · open-meteo.com · CC BY 4.0
+Busca da cidade, pela Open-Meteo · geonames.org · CC BY 4.0	City search, via Open-Meteo · geonames.org · CC BY 4.0	Búsqueda de ciudades, por Open-Meteo · geonames.org · CC BY 4.0	Recherche de ville, via Open-Meteo · geonames.org · CC BY 4.0	Städtesuche über Open-Meteo · geonames.org · CC BY 4.0	Ricerca città, tramite Open-Meteo · geonames.org · CC BY 4.0	城市搜索（经 Open-Meteo）· geonames.org · CC BY 4.0
+Referência para sensores de notebooks, pelos autores de cada projeto	Reference for laptop sensors, by each project’s authors	Referencia para sensores de portátiles, por los autores de cada proyecto	Référence pour les capteurs des portables, par les auteurs de chaque projet	Referenz für Notebook-Sensoren, von den Autoren der Projekte	Riferimento per i sensori dei portatili, dagli autori di ogni progetto	笔记本传感器参考，来自各项目作者
+Os filtros e o tempo são baixados desses serviços; os nomes e marcas pertencem aos seus donos.	Filters and weather are downloaded from these services; names and trademarks belong to their owners.	Los filtros y el tiempo se descargan de esos servicios; los nombres y marcas pertenecen a sus dueños.	Les filtres et la météo sont téléchargés depuis ces services ; les noms et marques appartiennent à leurs propriétaires.	Filter und Wetter werden von diesen Diensten geladen; Namen und Marken gehören ihren Inhabern.	Filtri e meteo vengono scaricati da questi servizi; nomi e marchi appartengono ai rispettivi proprietari.	过滤器和天气数据从这些服务下载；名称和商标归其所有者所有。
+Mostrar notícias e tempo na página inicial	Show news and weather on the start page	Mostrar noticias y tiempo en la página de inicio	Afficher actualités et météo sur la page d’accueil	Nachrichten und Wetter auf der Startseite anzeigen	Mostra notizie e meteo nella pagina iniziale	在起始页显示新闻和天气
+Tempo	Weather	Tiempo	Météo	Wetter	Meteo	天气
+Sua cidade	Your city	Tu ciudad	Votre ville	Deine Stadt	La tua città	你的城市
+A cidade que você escrever é enviada à Open-Meteo para buscar o tempo. Deixe vazio para não usar.	The city you type is sent to Open-Meteo to get the weather. Leave empty to not use it.	La ciudad que escribas se envía a Open-Meteo para consultar el tiempo. Déjalo vacío para no usarlo.	La ville saisie est envoyée à Open-Meteo pour la météo. Laissez vide pour ne pas l’utiliser.	Die eingegebene Stadt wird für das Wetter an Open-Meteo gesendet. Leer lassen, um es nicht zu nutzen.	La città inserita viene inviata a Open-Meteo per il meteo. Lascia vuoto per non usarlo.	输入的城市会发送给 Open-Meteo 查询天气。留空则不使用。
+Portais na página inicial	News sites on the start page	Portales en la página de inicio	Sites d’actualité sur la page d’accueil	Nachrichtenportale auf der Startseite	Testate nella pagina iniziale	起始页的新闻网站
+Outro site	Another site	Otro sitio	Autre site	Andere Website	Altro sito	其他网站
+Endereço RSS	RSS address	Dirección RSS	Adresse RSS	RSS-Adresse	Indirizzo RSS	RSS 地址
+Endereço inválido	Invalid address	Dirección no válida	Adresse non valide	Ungültige Adresse	Indirizzo non valido	地址无效
+Cole o endereço RSS completo, começando com https://.	Paste the full RSS address, starting with https://.	Pega la dirección RSS completa, que empiece por https://.	Collez l’adresse RSS complète, commençant par https://.	Füge die vollständige RSS-Adresse ein, beginnend mit https://.	Incolla l’indirizzo RSS completo, che inizia con https://.	请粘贴以 https:// 开头的完整 RSS 地址。
+Gráficos do monitor	Monitor charts	Gráficos del monitor	Graphiques du moniteur	Diagramme der Anzeige	Grafici del monitoraggio	监视器图表
+Tipo de gráfico	Chart type	Tipo de gráfico	Type de graphique	Diagrammtyp	Tipo di grafico	图表类型
+Cores	Colors	Colores	Couleurs	Farben	Colori	颜色
+Voltar ao padrão	Back to default	Volver al predeterminado	Revenir au réglage par défaut	Zurück zum Standard	Torna al predefinito	恢复默认
+Restaurar	Restore	Restaurar	Rétablir	Wiederherstellen	Ripristina	恢复
+Onde aparece	Where it appears	Dónde aparece	Où elle apparaît	Wo sie erscheint	Dove compare	显示位置
+Faixa de desempenho na página inicial	Performance strip on the start page	Franja de rendimiento en la página de inicio	Bande de performances sur la page d’accueil	Leistungsleiste auf der Startseite	Barra prestazioni nella pagina iniziale	起始页的性能条
+Gravar o histórico de uso	Record usage history	Guardar el historial de uso	Enregistrer l’historique d’utilisation	Nutzungsverlauf aufzeichnen	Registra la cronologia d’uso	记录使用历史
+Ao abrir o Marevo	When Marevo opens	Al abrir Marevo	À l’ouverture de Marevo	Beim Öffnen von Marevo	All’apertura di Marevo	启动 Marevo 时
+Reabrir a última sessão	Reopen the last session	Reabrir la última sesión	Rouvrir la dernière session	Letzte Sitzung wieder öffnen	Riapri l’ultima sessione	恢复上次会话
+Uma nova janela	A new window	Una ventana nueva	Une nouvelle fenêtre	Ein neues Fenster	Una nuova finestra	打开新窗口
+Novas abas abrem com	New tabs open with	Las pestañas nuevas se abren con	Les nouveaux onglets s’ouvrent avec	Neue Tabs öffnen mit	Le nuove schede si aprono con	新标签页打开
+Sua homepage	Your homepage	Tu página principal	Votre page personnelle	Deine Homepage	La tua homepage	你的主页
+Página em branco	Blank page	Página en blanco	Page blanche	Leere Seite	Pagina bianca	空白页
+Homepage	Homepage	Página principal	Page personnelle	Homepage	Homepage	主页
+Remover itens do histórico	Remove history items	Eliminar elementos del historial	Supprimer les éléments de l’historique	Verlaufsobjekte entfernen	Rimuovi voci di cronologia	删除历史记录项
+Após um dia	After one day	Después de un día	Après un jour	Nach einem Tag	Dopo un giorno	一天后
+Após uma semana	After one week	Después de una semana	Après une semaine	Nach einer Woche	Dopo una settimana	一周后
+Após um mês	After one month	Después de un mes	Après un mois	Nach einem Monat	Dopo un mese	一个月后
+Após um ano	After one year	Después de un año	Après un an	Nach einem Jahr	Dopo un anno	一年后
+Manualmente	Manually	Manualmente	Manuellement	Manuell	Manualmente	手动
+Local dos downloads	Download location	Ubicación de las descargas	Emplacement des téléchargements	Speicherort für Downloads	Posizione dei download	下载位置
+Importar favoritos de um arquivo HTML	Import favorites from an HTML file	Importar favoritos de un archivo HTML	Importer des favoris depuis un fichier HTML	Favoriten aus einer HTML-Datei importieren	Importa preferiti da un file HTML	从 HTML 文件导入收藏
+Importar…	Import…	Importar…	Importer…	Importieren…	Importa…	导入…
+Exportar favoritos	Export favorites	Exportar favoritos	Exporter les favoris	Favoriten exportieren	Esporta preferiti	导出收藏
+Exportar…	Export…	Exportar…	Exporter…	Exportieren…	Esporta…	导出…
+Ajustes, sites, favoritos, lista de leitura e grupos	Settings, sites, favorites, reading list and groups	Ajustes, sitios, favoritos, lista de lectura y grupos	Réglages, sites, favoris, liste de lecture et groupes	Einstellungen, Websites, Favoriten, Leseliste und Gruppen	Impostazioni, siti, preferiti, elenco lettura e gruppi	设置、网站、收藏、阅读列表和分组
+Importar de um backup	Import from a backup	Importar de una copia de seguridad	Importer depuis une sauvegarde	Aus einem Backup importieren	Importa da un backup	从备份导入
+Não foi possível importar	Could not import	No se pudo importar	Importation impossible	Import nicht möglich	Impossibile importare	无法导入
+Exportar um backup	Export a backup	Exportar una copia de seguridad	Exporter une sauvegarde	Backup exportieren	Esporta un backup	导出备份
+Senhas não entram no backup; use o painel Senhas.	Passwords are not included in the backup; use the Passwords pane.	Las contraseñas no entran en la copia; usa el panel Contraseñas.	Les mots de passe ne sont pas inclus ; utilisez le panneau Mots de passe.	Passwörter sind nicht im Backup; nutze den Bereich „Passwörter“.	Le password non sono nel backup; usa il pannello Password.	备份不包含密码；请使用“密码”面板。
+Layout das abas	Tab layout	Diseño de las pestañas	Disposition des onglets	Tab-Layout	Layout delle schede	标签页布局
+Separado	Separate	Separado	Séparée	Getrennt	Separato	分离
+Compacto	Compact	Compacto	Compacte	Kompakt	Compatto	紧凑
+Abrir links de novas janelas em abas	Open new-window links in tabs	Abrir enlaces de ventanas nuevas en pestañas	Ouvrir les liens de nouvelles fenêtres dans des onglets	Links für neue Fenster in Tabs öffnen	Apri in schede i link per nuove finestre	在标签页中打开新窗口链接
+Suspender abas inativas	Suspend inactive tabs	Suspender pestañas inactivas	Suspendre les onglets inactifs	Inaktive Tabs anhalten	Sospendi schede inattive	休眠不活动的标签页
+Após 5 minutos	After 5 minutes	Después de 5 minutos	Après 5 minutes	Nach 5 Minuten	Dopo 5 minuti	5 分钟后
+Após 10 minutos	After 10 minutes	Después de 10 minutos	Après 10 minutes	Nach 10 Minuten	Dopo 10 minuti	10 分钟后
+Após 30 minutos	After 30 minutes	Después de 30 minutos	Après 30 minutes	Nach 30 Minuten	Dopo 30 minuti	30 分钟后
+Nunca	Never	Nunca	Jamais	Nie	Mai	从不
+Abas suspensas liberam memória e voltam ao ponto em que estavam quando você as seleciona.\n\nAtalhos: Ctrl+T nova aba, Ctrl+W fechar, Ctrl+Shift+T reabrir, Ctrl+Tab alternar, Ctrl+1 a Ctrl+9 ir para a aba.	Suspended tabs free memory and return to where they were when you select them.\n\nShortcuts: Ctrl+T new tab, Ctrl+W close, Ctrl+Shift+T reopen, Ctrl+Tab switch, Ctrl+1 to Ctrl+9 go to tab.	Las pestañas suspendidas liberan memoria y vuelven a donde estaban al seleccionarlas.\n\nAtajos: Ctrl+T nueva pestaña, Ctrl+W cerrar, Ctrl+Shift+T reabrir, Ctrl+Tab alternar, Ctrl+1 a Ctrl+9 ir a la pestaña.	Les onglets suspendus libèrent de la mémoire et reprennent là où ils étaient quand vous les sélectionnez.\n\nRaccourcis : Ctrl+T nouvel onglet, Ctrl+W fermer, Ctrl+Maj+T rouvrir, Ctrl+Tab alterner, Ctrl+1 à Ctrl+9 aller à l’onglet.	Angehaltene Tabs geben Speicher frei und kehren beim Auswählen an ihre Stelle zurück.\n\nKürzel: Strg+T neuer Tab, Strg+W schließen, Strg+Umschalt+T wieder öffnen, Strg+Tab wechseln, Strg+1 bis Strg+9 zum Tab.	Le schede sospese liberano memoria e tornano dove erano quando le selezioni.\n\nScorciatoie: Ctrl+T nuova scheda, Ctrl+W chiudi, Ctrl+Maiusc+T riapri, Ctrl+Tab passa, Ctrl+1–Ctrl+9 vai alla scheda.	休眠的标签页会释放内存，选中时恢复原状。\n\n快捷键：Ctrl+T 新建，Ctrl+W 关闭，Ctrl+Shift+T 重新打开，Ctrl+Tab 切换，Ctrl+1 至 Ctrl+9 转到标签页。
+Preencher formulários com dados já digitados	Fill forms with previously typed data	Rellenar formularios con datos ya escritos	Remplir les formulaires avec les données déjà saisies	Formulare mit früher eingegebenen Daten ausfüllen	Compila i moduli con dati già digitati	用输入过的数据填写表单
+Os dados ficam somente neste computador. Nenhuma conta é necessária.	Data stays only on this computer. No account needed.	Los datos se quedan solo en este equipo. No hace falta ninguna cuenta.	Les données restent sur cet ordinateur. Aucun compte nécessaire.	Die Daten bleiben nur auf diesem Computer. Kein Konto nötig.	I dati restano solo su questo computer. Non serve un account.	数据只保存在本机，无需账户。
+Oferecer para salvar e preencher senhas	Offer to save and fill passwords	Ofrecer guardar y rellenar contraseñas	Proposer d’enregistrer et de saisir les mots de passe	Sichern und Ausfüllen von Passwörtern anbieten	Proponi di salvare e inserire le password	提示保存和填充密码
+Importar senhas de um arquivo CSV	Import passwords from a CSV file	Importar contraseñas de un archivo CSV	Importer des mots de passe depuis un CSV	Passwörter aus einer CSV-Datei importieren	Importa password da un file CSV	从 CSV 文件导入密码
+senha importada	password imported	contraseña importada	mot de passe importé	Passwort importiert	password importata	个密码已导入
+senhas importadas	passwords imported	contraseñas importadas	mots de passe importés	Passwörter importiert	password importate	个密码已导入
+Apague o arquivo CSV: ele contém as senhas em texto aberto.	Delete the CSV file: it contains the passwords in plain text.	Elimina el archivo CSV: contiene las contraseñas en texto sin cifrar.	Supprimez le fichier CSV : il contient les mots de passe en clair.	Lösche die CSV-Datei: Sie enthält die Passwörter im Klartext.	Elimina il file CSV: contiene le password in chiaro.	请删除该 CSV 文件：其中的密码是明文。
+Exportar senhas para CSV	Export passwords to CSV	Exportar contraseñas a CSV	Exporter les mots de passe en CSV	Passwörter als CSV exportieren	Esporta password in CSV	将密码导出为 CSV
+Exportar todas as senhas salvas	Export all saved passwords	Exportar todas las contraseñas guardadas	Exporter tous les mots de passe enregistrés	Alle gesicherten Passwörter exportieren	Esporta tutte le password salvate	导出所有已保存密码
+Exportar todas as senhas?	Export all passwords?	¿Exportar todas las contraseñas?	Exporter tous les mots de passe ?	Alle Passwörter exportieren?	Esportare tutte le password?	导出所有密码吗？
+O arquivo CSV guarda as senhas em texto aberto. Qualquer pessoa ou programa com acesso a ele poderá lê-las.	The CSV file stores passwords in plain text. Anyone or any program with access to it can read them.	El archivo CSV guarda las contraseñas sin cifrar. Cualquier persona o programa con acceso podrá leerlas.	Le fichier CSV contient les mots de passe en clair. Toute personne ou programme y ayant accès pourra les lire.	Die CSV-Datei speichert Passwörter im Klartext. Jeder mit Zugriff kann sie lesen.	Il file CSV conserva le password in chiaro. Chiunque vi acceda potrà leggerle.	CSV 文件以明文保存密码，任何能访问它的人或程序都能读取。
+Exportar	Export	Exportar	Exporter	Exportieren	Esporta	导出
+Alterar a proteção das senhas	Change password protection	Cambiar la protección de contraseñas	Modifier la protection des mots de passe	Passwortschutz ändern	Modifica la protezione delle password	更改密码保护
+Exigir Windows Hello para preencher senhas	Require Windows Hello to fill passwords	Exigir Windows Hello para rellenar contraseñas	Exiger Windows Hello pour saisir les mots de passe	Windows Hello zum Ausfüllen verlangen	Richiedi Windows Hello per inserire le password	填充密码需 Windows Hello 验证
+Senhas salvas	Saved passwords	Contraseñas guardadas	Mots de passe enregistrés	Gesicherte Passwörter	Password salvate	已保存的密码
+senha protegida	protected password	contraseña protegida	mot de passe protégé	geschütztes Passwort	password protetta	个受保护密码
+senhas protegidas	protected passwords	contraseñas protegidas	mots de passe protégés	geschützte Passwörter	password protette	个受保护密码
+Desbloquear…	Unlock…	Desbloquear…	Déverrouiller…	Entsperren…	Sblocca…	解锁…
+Ver as senhas salvas	View saved passwords	Ver las contraseñas guardadas	Voir les mots de passe enregistrés	Gesicherte Passwörter anzeigen	Visualizza le password salvate	查看已保存的密码
+Para ver, copiar ou apagar senhas, confirme que é você com o Windows Hello (rosto, digital ou PIN). Sem o Windows Hello configurado no Windows, não há confirmação.	To view, copy or delete passwords, confirm it’s you with Windows Hello (face, fingerprint or PIN). Without Windows Hello set up, there is no confirmation.	Para ver, copiar o eliminar contraseñas, confirma que eres tú con Windows Hello (rostro, huella o PIN). Sin Windows Hello configurado, no hay confirmación.	Pour voir, copier ou supprimer des mots de passe, confirmez votre identité avec Windows Hello (visage, empreinte ou code PIN). Sans Windows Hello configuré, aucune confirmation n’a lieu.	Zum Ansehen, Kopieren oder Löschen bestätige mit Windows Hello (Gesicht, Fingerabdruck oder PIN). Ohne eingerichtetes Windows Hello gibt es keine Bestätigung.	Per vedere, copiare o eliminare password, conferma la tua identità con Windows Hello (volto, impronta o PIN). Senza Windows Hello configurato non c’è conferma.	查看、复制或删除密码前，请用 Windows Hello（人脸、指纹或 PIN）验证身份。未设置 Windows Hello 时不会验证。
+Senhas salvas ({0})	Saved passwords ({0})	Contraseñas guardadas ({0})	Mots de passe enregistrés ({0})	Gesicherte Passwörter ({0})	Password salvate ({0})	已保存的密码 ({0})
+Nenhuma senha salva	No saved passwords	No hay contraseñas guardadas	Aucun mot de passe enregistré	Keine gesicherten Passwörter	Nessuna password salvata	没有已保存的密码
+Mostrar	Show	Mostrar	Afficher	Anzeigen	Mostra	显示
+Apagar esta senha?	Delete this password?	¿Eliminar esta contraseña?	Supprimer ce mot de passe ?	Dieses Passwort löschen?	Eliminare questa password?	删除此密码吗？
+As senhas ficam somente neste computador, cifradas com a sua conta do Windows.	Passwords stay only on this computer, encrypted with your Windows account.	Las contraseñas se quedan en este equipo, cifradas con tu cuenta de Windows.	Les mots de passe restent sur cet ordinateur, chiffrés avec votre compte Windows.	Passwörter bleiben nur auf diesem Computer, mit deinem Windows-Konto verschlüsselt.	Le password restano su questo computer, cifrate con il tuo account Windows.	密码只保存在本机，并用你的 Windows 账户加密。
+Ferramenta de busca	Search engine	Buscador	Moteur de recherche	Suchmaschine	Motore di ricerca	搜索引擎
+Busca personalizada	Custom search	Búsqueda personalizada	Recherche personnalisée	Eigene Suche	Ricerca personalizzata	自定义搜索
+Para usar outra ferramenta, escolha “Personalizado” e cole o endereço da busca dela, com %s no lugar do que se procura. Exemplo: https://br.search.yahoo.com/search?p=%s	To use another engine, choose “Custom” and paste its search address, with %s where the query goes. Example: https://br.search.yahoo.com/search?p=%s	Para usar otro buscador, elige “Personalizado” y pega su dirección de búsqueda, con %s donde va lo buscado. Ejemplo: https://br.search.yahoo.com/search?p=%s	Pour utiliser un autre moteur, choisissez « Personnalisé » et collez son adresse de recherche, avec %s à la place de la requête. Exemple : https://br.search.yahoo.com/search?p=%s	Für eine andere Suchmaschine wähle „Eigene“ und füge ihre Suchadresse ein, mit %s für den Suchbegriff. Beispiel: https://br.search.yahoo.com/search?p=%s	Per usare un altro motore, scegli “Personalizzato” e incolla il suo indirizzo di ricerca, con %s al posto del testo. Esempio: https://br.search.yahoo.com/search?p=%s	要使用其他搜索引擎，请选择“自定义”并粘贴其搜索地址，用 %s 代替搜索词。例如：https://br.search.yahoo.com/search?p=%s
+Incluir sugestões da ferramenta de busca	Include search engine suggestions	Incluir sugerencias del buscador	Inclure les suggestions du moteur	Vorschläge der Suchmaschine einbeziehen	Includi i suggerimenti del motore	显示搜索引擎建议
+Com as sugestões ativadas, o texto digitado no campo de endereço é enviado à ferramenta de busca. Janelas privadas nunca enviam.	With suggestions on, what you type in the address field is sent to the search engine. Private windows never send it.	Con las sugerencias activadas, lo que escribes en la barra se envía al buscador. Las ventanas privadas nunca lo envían.	Avec les suggestions activées, le texte saisi est envoyé au moteur. Les fenêtres privées ne l’envoient jamais.	Mit Vorschlägen wird die Eingabe an die Suchmaschine gesendet. Private Fenster senden sie nie.	Con i suggerimenti attivi, il testo digitato viene inviato al motore. Le finestre private non lo inviano mai.	开启建议后，地址栏中输入的内容会发送给搜索引擎。隐私窗口从不发送。
+Avisar ao visitar um site fraudulento	Warn when visiting a fraudulent site	Avisar al visitar un sitio fraudulento	Avertir en cas de site frauduleux	Vor betrügerischen Websites warnen	Avvisa se visiti un sito fraudolento	访问欺诈网站时发出警告
+Bloquear janelas pop-up	Block pop-up windows	Bloquear ventanas emergentes	Bloquer les fenêtres pop-up	Pop-ups blockieren	Blocca finestre pop-up	拦截弹出窗口
+O aviso de sites fraudulentos usa o Microsoft SmartScreen, que verifica os endereços visitados.	Fraudulent site warnings use Microsoft SmartScreen, which checks visited addresses.	El aviso de sitios fraudulentos usa Microsoft SmartScreen, que verifica las direcciones visitadas.	L’avertissement utilise Microsoft SmartScreen, qui vérifie les adresses visitées.	Die Warnung nutzt Microsoft SmartScreen, das besuchte Adressen prüft.	L’avviso usa Microsoft SmartScreen, che controlla gli indirizzi visitati.	欺诈网站警告使用 Microsoft SmartScreen 检查访问的地址。
+Esconder o Marevo de prints e gravações de tela	Hide Marevo from screenshots and screen recordings	Ocultar Marevo en capturas y grabaciones	Masquer Marevo des captures et enregistrements	Marevo vor Screenshots und Aufnahmen verbergen	Nascondi Marevo da screenshot e registrazioni	在截图和录屏中隐藏 Marevo
+Print Screen, gravadores e chamadas de vídeo com a tela compartilhada não mostram as janelas do navegador. Um selo no topo lembra que está ativado. Listas que a própria página abre fora da janela podem aparecer, e nada impede uma foto da tela.	Print Screen, recorders and screen-sharing calls don’t show the browser windows. A badge at the top reminds you it’s on. Lists a page opens outside the window may show, and nothing prevents a photo of the screen.	Imprimir pantalla, grabadores y videollamadas con pantalla compartida no muestran las ventanas del navegador. Un sello arriba te lo recuerda. Las listas que la página abre fuera de la ventana pueden verse, y nada impide fotografiar la pantalla.	La touche Impr. écran, les enregistreurs et le partage d’écran n’affichent pas les fenêtres du navigateur. Un badge en haut le rappelle. Les listes ouvertes hors de la fenêtre peuvent apparaître, et rien n’empêche de photographier l’écran.	Druck-Taste, Rekorder und Bildschirmfreigaben zeigen die Browserfenster nicht. Ein Hinweis oben erinnert daran. Listen außerhalb des Fensters können erscheinen, und ein Foto vom Bildschirm lässt sich nicht verhindern.	Stamp, registratori e condivisione schermo non mostrano le finestre del browser. Un badge in alto lo ricorda. Gli elenchi aperti fuori dalla finestra possono apparire, e nulla impedisce di fotografare lo schermo.	截屏、录屏软件和屏幕共享通话中不会显示浏览器窗口。顶部标记提醒你此功能已开启。网页在窗口外打开的列表可能仍可见，也无法阻止他人拍摄屏幕。
+Rastreamento	Tracking	Rastreo	Suivi	Tracking	Tracciamento	跟踪
+Enviar o sinal “não me rastreie”	Send the “do not track” signal	Enviar la señal “no rastrear”	Envoyer le signal « Ne pas me suivre »	„Nicht verfolgen“ senden	Invia il segnale “non tracciare”	发送“请勿跟踪”信号
+Pede aos sites que não rastreiem nem vendam seus dados (DNT e Global Privacy Control). Vale em todas as abas e janelas. O site pode ignorar o pedido.	Asks sites not to track or sell your data (DNT and Global Privacy Control). Applies to all tabs and windows. A site may ignore it.	Pide a los sitios que no rastreen ni vendan tus datos (DNT y Global Privacy Control). Vale en todas las pestañas y ventanas. El sitio puede ignorarlo.	Demande aux sites de ne pas suivre ni vendre vos données (DNT et Global Privacy Control). S’applique à tous les onglets et fenêtres. Un site peut l’ignorer.	Bittet Websites, deine Daten nicht zu verfolgen oder zu verkaufen (DNT und Global Privacy Control). Gilt in allen Tabs und Fenstern. Websites können es ignorieren.	Chiede ai siti di non tracciare né vendere i tuoi dati (DNT e Global Privacy Control). Vale in tutte le schede e finestre. Il sito può ignorarlo.	请求网站不跟踪或出售你的数据（DNT 和 Global Privacy Control）。适用于所有标签页和窗口，网站可能忽略。
+Bloquear cookies de terceiros *	Block third-party cookies *	Bloquear cookies de terceros *	Bloquer les cookies tiers *	Drittanbieter-Cookies blockieren *	Blocca cookie di terze parti *	阻止第三方 Cookie *
+Bloqueio estrito de rastreadores	Strict tracker blocking	Bloqueo estricto de rastreadores	Blocage strict des traqueurs	Strenges Blockieren von Trackern	Blocco rigoroso dei tracker	严格拦截跟踪器
+Dificultar a identificação do computador (impressão digital)	Make the computer harder to identify (fingerprinting)	Dificultar la identificación del equipo (huella digital)	Compliquer l’identification de l’ordinateur (empreinte)	Identifizierung des Computers erschweren (Fingerprinting)	Rendi più difficile identificare il computer (fingerprinting)	增加设备识别难度（指纹）
+A aba privada usa os logins que você já tem e não grava histórico, senhas nem cookies novos.	The private tab uses the logins you already have and saves no history, passwords or new cookies.	La pestaña privada usa las sesiones que ya tienes y no guarda historial, contraseñas ni cookies nuevas.	L’onglet privé utilise vos connexions existantes et n’enregistre ni historique, ni mots de passe, ni nouveaux cookies.	Der private Tab nutzt vorhandene Anmeldungen und speichert weder Verlauf noch Passwörter noch neue Cookies.	La scheda privata usa gli accessi esistenti e non salva cronologia, password né nuovi cookie.	隐私标签页使用已有的登录状态，不保存历史记录、密码或新的 Cookie。
+Cookies bloqueados e bloqueio estrito podem impedir logins e vídeos incorporados em alguns sites. A impressão digital fica mais difícil de ler, mas não impossível.	Blocked cookies and strict blocking can prevent logins and embedded videos on some sites. The fingerprint becomes harder to read, not impossible.	Las cookies bloqueadas y el bloqueo estricto pueden impedir inicios de sesión y vídeos incrustados en algunos sitios. La huella es más difícil de leer, no imposible.	Le blocage des cookies et le blocage strict peuvent empêcher des connexions et des vidéos intégrées. L’empreinte devient plus difficile à lire, pas impossible.	Blockierte Cookies und strenges Blockieren können Anmeldungen und eingebettete Videos verhindern. Der Fingerabdruck wird schwerer lesbar, nicht unmöglich.	Cookie bloccati e blocco rigoroso possono impedire accessi e video incorporati. L’impronta diventa più difficile da leggere, non impossibile.	阻止 Cookie 和严格拦截可能导致部分网站无法登录或播放嵌入视频。指纹会更难读取，但并非不可能。
+Conexão	Connection	Conexión	Connexion	Verbindung	Connessione	连接
+DNS criptografado *	Encrypted DNS *	DNS cifrado *	DNS chiffré *	Verschlüsseltes DNS *	DNS crittografato *	加密 DNS *
+Abrir sites somente com HTTPS	Open sites over HTTPS only	Abrir sitios solo con HTTPS	Ouvrir les sites en HTTPS uniquement	Websites nur mit HTTPS öffnen	Apri i siti solo con HTTPS	仅通过 HTTPS 打开网站
+Não revelar o endereço de rede pelo WebRTC *	Don’t reveal the network address through WebRTC *	No revelar la dirección de red por WebRTC *	Ne pas révéler l’adresse réseau via WebRTC *	Netzwerkadresse nicht über WebRTC preisgeben *	Non rivelare l’indirizzo di rete tramite WebRTC *	不通过 WebRTC 泄露网络地址 *
+* Vale depois de fechar e abrir o Marevo. Com DNS criptografado, o provedor de internet deixa de ver as consultas de nomes, que passam a ir para a empresa escolhida. Em redes que exigem página de login, volte para o DNS do sistema. O ajuste do WebRTC pode piorar chamadas de vídeo.	* Takes effect after closing and reopening Marevo. With encrypted DNS, your provider no longer sees name lookups, which go to the chosen company. On networks with a login page, switch back to system DNS. The WebRTC setting may degrade video calls.	* Se aplica tras cerrar y abrir Marevo. Con DNS cifrado, el proveedor deja de ver las consultas de nombres, que pasan a la empresa elegida. En redes con página de acceso, vuelve al DNS del sistema. El ajuste de WebRTC puede empeorar las videollamadas.	* Prend effet après avoir fermé et rouvert Marevo. Avec le DNS chiffré, le fournisseur ne voit plus les requêtes de noms, envoyées à l’entreprise choisie. Sur les réseaux avec page de connexion, revenez au DNS du système. Le réglage WebRTC peut dégrader les appels vidéo.	* Gilt nach dem Neustart von Marevo. Mit verschlüsseltem DNS sieht der Anbieter die Namensabfragen nicht mehr; sie gehen an das gewählte Unternehmen. In Netzen mit Anmeldeseite wieder System-DNS wählen. Die WebRTC-Einstellung kann Videoanrufe verschlechtern.	* Vale dopo aver chiuso e riaperto Marevo. Con il DNS crittografato il provider non vede più le richieste di nomi, che vanno all’azienda scelta. Nelle reti con pagina di accesso torna al DNS di sistema. L’opzione WebRTC può peggiorare le videochiamate.	* 重启 Marevo 后生效。启用加密 DNS 后，网络服务商看不到域名查询，查询改由所选公司处理。在需要网页登录的网络中请改回系统 DNS。WebRTC 选项可能影响视频通话质量。
+Bloqueador de conteúdo	Content blocker	Bloqueador de contenido	Bloqueur de contenu	Inhaltsblocker	Blocco dei contenuti	内容拦截器
+Bloquear anúncios e rastreadores	Block ads and trackers	Bloquear anuncios y rastreadores	Bloquer publicités et traqueurs	Werbung und Tracker blockieren	Blocca annunci e tracker	拦截广告和跟踪器
+Bloquear anúncios do YouTube	Block YouTube ads	Bloquear anuncios de YouTube	Bloquer les publicités YouTube	YouTube-Werbung blockieren	Blocca gli annunci di YouTube	拦截 YouTube 广告
+Impedir rastreamento entre sites	Prevent cross-site tracking	Impedir el rastreo entre sitios	Empêcher le suivi entre sites	Cross-Site-Tracking verhindern	Impedisci il tracciamento tra siti	阻止跨网站跟踪
+ainda não baixadas	not downloaded yet	aún sin descargar	pas encore téléchargées	noch nicht geladen	non ancora scaricati	尚未下载
+Atualizando…	Updating…	Actualizando…	Mise à jour…	Wird aktualisiert…	Aggiornamento…	正在更新…
+Listas não atualizadas	Lists not updated	Listas sin actualizar	Listes non mises à jour	Listen nicht aktualisiert	Elenchi non aggiornati	列表未更新
+Não foi possível baixar todas as listas. Verifique a conexão e tente novamente.	Not all lists could be downloaded. Check the connection and try again.	No se pudieron descargar todas las listas. Revisa la conexión e inténtalo de nuevo.	Impossible de télécharger toutes les listes. Vérifiez la connexion et réessayez.	Nicht alle Listen konnten geladen werden. Prüfe die Verbindung und versuche es erneut.	Impossibile scaricare tutti gli elenchi. Controlla la connessione e riprova.	无法下载全部列表。请检查网络后重试。
+Meus filtros (sintaxe do EasyList)	My filters (EasyList syntax)	Mis filtros (sintaxis de EasyList)	Mes filtres (syntaxe EasyList)	Meine Filter (EasyList-Syntax)	I miei filtri (sintassi EasyList)	我的过滤规则（EasyList 语法）
+Editar…	Edit…	Editar…	Modifier…	Bearbeiten…	Modifica…	编辑…
+Relatório de Privacidade	Privacy Report	Informe de privacidad	Rapport de confidentialité	Datenschutzbericht	Rapporto sulla privacy	隐私报告
+Zerar	Reset	Poner a cero	Remettre à zéro	Zurücksetzen	Azzera	清零
+Dados dos sites	Site data	Datos de los sitios	Données des sites	Website-Daten	Dati dei siti	网站数据
+Cookies, cache e armazenamento deste perfil	This profile’s cookies, cache and storage	Cookies, caché y almacenamiento de este perfil	Cookies, cache et stockage de ce profil	Cookies, Cache und Speicher dieses Profils	Cookie, cache e archivio di questo profilo	此配置文件的 Cookie、缓存和存储
+Remover…	Remove…	Eliminar…	Supprimer…	Entfernen…	Rimuovi…	移除…
+Remover os dados de todos os sites?	Remove data for all sites?	¿Eliminar los datos de todos los sitios?	Supprimer les données de tous les sites ?	Daten aller Websites entfernen?	Rimuovere i dati di tutti i siti?	删除所有网站的数据吗？
+Cookies e armazenamento serão apagados, e você sairá das suas contas. Não é possível desfazer.	Cookies and storage will be deleted, and you will be signed out. This can’t be undone.	Se eliminarán cookies y almacenamiento, y se cerrarán tus sesiones. No se puede deshacer.	Les cookies et le stockage seront effacés et vous serez déconnecté. Action irréversible.	Cookies und Speicher werden gelöscht und du wirst abgemeldet. Das lässt sich nicht rückgängig machen.	Cookie e archivio saranno eliminati e uscirai dagli account. Non è reversibile.	Cookie 和存储将被删除，你会退出账户。此操作无法撤销。
+Nenhum site tem ajustes próprios. Use o ícone de escudo no campo de endereço para criá-los.	No site has its own settings. Use the shield icon in the address field to create them.	Ningún sitio tiene ajustes propios. Usa el icono de escudo de la barra de direcciones para crearlos.	Aucun site n’a de réglages propres. Utilisez l’icône bouclier dans le champ d’adresse pour en créer.	Keine Website hat eigene Einstellungen. Lege sie über das Schildsymbol im Adressfeld an.	Nessun sito ha impostazioni proprie. Usa l’icona dello scudo nel campo indirizzo per crearle.	还没有网站单独设置。可用地址栏中的盾牌图标创建。
+Desativar o bloqueador	Turn off the blocker	Desactivar el bloqueador	Désactiver le bloqueur	Blocker ausschalten	Disattiva il blocco	关闭拦截器
+Permitir pop-ups	Allow pop-ups	Permitir ventanas emergentes	Autoriser les pop-up	Pop-ups erlauben	Consenti pop-up	允许弹窗
+Leitor automático	Automatic Reader	Lector automático	Lecteur automatique	Automatischer Reader	Lettura automatica	自动阅读器
+Câmera	Camera	Cámara	Caméra	Kamera	Fotocamera	摄像头
+Microfone	Microphone	Micrófono	Micro	Mikrofon	Microfono	麦克风
+Localização	Location	Ubicación	Position	Standort	Posizione	位置
+Notificações	Notifications	Notificaciones	Notifications	Mitteilungen	Notifiche	通知
+Área de transferência	Clipboard	Portapapeles	Presse-papiers	Zwischenablage	Appunti	剪贴板
+Zoom: {0}	Zoom: {0}	Zoom: {0}	Zoom : {0}	Zoom: {0}	Zoom: {0}	缩放：{0}
+Zoom padrão	Default zoom	Zoom predeterminado	Zoom par défaut	Standardzoom	Zoom predefinito	默认缩放
+Abrir	Open	Abrir	Ouvrir	Öffnen	Apri	打开
+Apagar o perfil “{0}”?	Delete the profile “{0}”?	¿Eliminar el perfil “{0}”?	Supprimer le profil « {0} » ?	Profil „{0}“ löschen?	Eliminare il profilo “{0}”?	删除配置文件“{0}”吗？
+Os favoritos, o histórico e as senhas dele também serão apagados. Não é possível desfazer.	Its favorites, history and passwords will be deleted too. This can’t be undone.	También se eliminarán sus favoritos, historial y contraseñas. No se puede deshacer.	Ses favoris, son historique et ses mots de passe seront aussi supprimés. Action irréversible.	Favoriten, Verlauf und Passwörter werden ebenfalls gelöscht. Das lässt sich nicht rückgängig machen.	Verranno eliminati anche preferiti, cronologia e password. Non è reversibile.	其收藏、历史记录和密码也将删除。此操作无法撤销。
+Criar	Create	Crear	Créer	Erstellen	Crea	创建
+Novo perfil	New profile	Nuevo perfil	Nouveau profil	Neues Profil	Nuovo profilo	新建配置文件
+Cada perfil tem cookies, senhas, histórico, favoritos e grupos separados.	Each profile has its own cookies, passwords, history, favorites and groups.	Cada perfil tiene sus propias cookies, contraseñas, historial, favoritos y grupos.	Chaque profil a ses cookies, mots de passe, historique, favoris et groupes.	Jedes Profil hat eigene Cookies, Passwörter, Verlauf, Favoriten und Gruppen.	Ogni profilo ha cookie, password, cronologia, preferiti e gruppi propri.	每个配置文件有独立的 Cookie、密码、历史记录、收藏和分组。
+Instalar	Install	Instalar	Installer	Installieren	Installa	安装
+Link ou ID	Link or ID	Enlace o ID	Lien ou ID	Link oder ID	Link o ID	链接或 ID
+Procurar extensões	Find extensions	Buscar extensiones	Chercher des extensions	Erweiterungen suchen	Cerca estensioni	查找扩展
+Abrir a Loja	Open the Store	Abrir la tienda	Ouvrir la boutique	Store öffnen	Apri lo Store	打开应用商店
+Instaladas	Installed	Instaladas	Installées	Installiert	Installate	已安装
+Extensões podem ler as páginas visitadas: instale apenas as de confiança. Algumas funções do Chrome não existem neste motor, e extensões antigas (Manifest V2) não carregam.	Extensions can read the pages you visit: install only ones you trust. Some Chrome features don’t exist in this engine, and old (Manifest V2) extensions don’t load.	Las extensiones pueden leer las páginas visitadas: instala solo las de confianza. Algunas funciones de Chrome no existen en este motor, y las antiguas (Manifest V2) no cargan.	Les extensions peuvent lire les pages visitées : n’installez que celles de confiance. Certaines fonctions de Chrome n’existent pas ici et les anciennes (Manifest V2) ne se chargent pas.	Erweiterungen können besuchte Seiten lesen: Installiere nur vertrauenswürdige. Manche Chrome-Funktionen fehlen dieser Engine, alte (Manifest V2) laden nicht.	Le estensioni possono leggere le pagine visitate: installa solo quelle affidabili. Alcune funzioni di Chrome non esistono in questo motore e quelle vecchie (Manifest V2) non si caricano.	扩展可以读取你访问的页面：请只安装可信扩展。此引擎不支持部分 Chrome 功能，旧版（Manifest V2）扩展无法加载。
+Carregar de uma pasta descompactada	Load from an unpacked folder	Cargar desde una carpeta descomprimida	Charger depuis un dossier décompressé	Aus entpacktem Ordner laden	Carica da una cartella non compressa	从解压的文件夹加载
+Carregar Pasta…	Load Folder…	Cargar carpeta…	Charger un dossier…	Ordner laden…	Carica cartella…	加载文件夹…
+Não foi possível carregar a extensão	Could not load the extension	No se pudo cargar la extensión	Impossible de charger l’extension	Erweiterung konnte nicht geladen werden	Impossibile caricare l’estensione	无法加载扩展
+Automática	Automatic	Automática	Automatique	Automatisch	Automatico	自动
+Clara	Light	Clara	Clair	Hell	Chiaro	浅色
+Escura	Dark	Oscura	Sombre	Dunkel	Scuro	深色
+Cor de destaque	Accent color	Color de énfasis	Couleur d’accentuation	Akzentfarbe	Colore di evidenza	强调色
+Turquesa	Turquoise	Turquesa	Turquoise	Türkis	Turchese	青绿
+Peri	Peri	Peri	Peri	Peri	Peri	长春花蓝
+Coral	Coral	Coral	Corail	Koralle	Corallo	珊瑚红
+Mimosa	Mimosa	Mimosa	Mimosa	Mimose	Mimosa	含羞草黄
+Magenta	Magenta	Magenta	Magenta	Magenta	Magenta	洋红
+Azul	Blue	Azul	Bleu	Blau	Blu	蓝色
+Verde	Green	Verde	Vert	Grün	Verde	绿色
+Grafite	Graphite	Grafito	Graphite	Graphit	Grafite	石墨灰
+Transparência (vidro)	Transparency (glass)	Transparencia (cristal)	Transparence (verre)	Transparenz (Glas)	Trasparenza (vetro)	透明（玻璃）效果
+Botões da janela	Window buttons	Botones de la ventana	Boutons de la fenêtre	Fensterknöpfe	Pulsanti della finestra	窗口按钮
+Mostrar barra de favoritos	Show favorites bar	Mostrar barra de favoritos	Afficher la barre des favoris	Favoritenleiste anzeigen	Mostra barra dei preferiti	显示收藏栏
+Visitados com frequência	Frequently visited	Visitados con frecuencia	Souvent visités	Häufig besucht	Visitati di frequente	经常访问
+Relatório de privacidade	Privacy report	Informe de privacidad	Rapport de confidentialité	Datenschutzbericht	Rapporto sulla privacy	隐私报告
+Resumo do computador	Computer summary	Resumen del equipo	Résumé de l’ordinateur	Computerübersicht	Riepilogo del computer	电脑概况
+Lista de leitura	Reading list	Lista de lectura	Liste de lecture	Leseliste	Elenco lettura	阅读列表
+Imagem de fundo	Background image	Imagen de fondo	Image de fond	Hintergrundbild	Immagine di sfondo	背景图片
+Pôr do sol	Sunset	Atardecer	Coucher de soleil	Sonnenuntergang	Tramonto	日落
+Oceano	Ocean	Océano	Océan	Ozean	Oceano	海洋
+Floresta	Forest	Bosque	Forêt	Wald	Foresta	森林
+Nenhuma	None	Ninguna	Aucune	Keines	Nessuna	无
+Sua foto	Your photo	Tu foto	Votre photo	Dein Foto	La tua foto	你的照片
+Escolher foto	Choose photo	Elegir foto	Choisir une photo	Foto wählen	Scegli foto	选择照片
+Escolher…	Choose…	Elegir…	Choisir…	Wählen…	Scegli…	选择…
+Uma foto nova aparece nas abas abertas depois de escolhida.	A new photo appears in tabs opened after choosing it.	La foto nueva aparece en las pestañas abiertas después de elegirla.	La nouvelle photo apparaît dans les onglets ouverts ensuite.	Ein neues Foto erscheint in danach geöffneten Tabs.	La nuova foto compare nelle schede aperte dopo la scelta.	新照片会出现在之后打开的标签页中。
+Mostrar o endereço completo do site	Show the full site address	Mostrar la dirección completa del sitio	Afficher l’adresse complète du site	Vollständige Adresse anzeigen	Mostra l’indirizzo completo del sito	显示网站完整地址
+Zoom padrão das páginas	Default page zoom	Zoom predeterminado de las páginas	Zoom par défaut des pages	Standardzoom für Seiten	Zoom predefinito delle pagine	页面默认缩放
+Mostrar recursos para desenvolvedores	Show developer features	Mostrar funciones para desarrolladores	Afficher les outils de développement	Entwicklerfunktionen anzeigen	Mostra strumenti per sviluppatori	显示开发者功能
+Definir como navegador padrão	Set as default browser	Definir como navegador predeterminado	Définir comme navigateur par défaut	Als Standardbrowser festlegen	Imposta come browser predefinito	设为默认浏览器
+Apps Padrão do Windows…	Windows Default Apps…	Aplicaciones predeterminadas de Windows…	Applications par défaut de Windows…	Windows-Standard-Apps…	App predefinite di Windows…	Windows 默认应用…
+Pasta de dados	Data folder	Carpeta de datos	Dossier de données	Datenordner	Cartella dei dati	数据文件夹
+favorito importado	favorite imported	favorito importado	favori importé	Favorit importiert	preferito importato	个收藏已导入
+favoritos importados	favorites imported	favoritos importados	favoris importés	Favoriten importiert	preferiti importati	个收藏已导入
+Eles já aparecem na barra lateral e na página inicial.	They already appear in the sidebar and on the start page.	Ya aparecen en la barra lateral y en la página de inicio.	Ils apparaissent déjà dans la barre latérale et sur la page d’accueil.	Sie erscheinen schon in der Seitenleiste und auf der Startseite.	Compaiono già nella barra laterale e nella pagina iniziale.	它们已显示在边栏和起始页中。
+Em uso	In use	En uso	Utilisé	Belegt	In uso	已用
+Livre	Free	Libre	Libre	Frei	Libero	可用
+Quadros por segundo	Frames per second	Fotogramas por segundo	Images par seconde	Bilder pro Sekunde	Fotogrammi al secondo	每秒帧数
+Rede	Network	Red	Réseau	Netzwerk	Rete	网络
+Disco	Disk	Disco	Disque	Festplatte	Disco	磁盘
+Abas e processos	Tabs and processes	Pestañas y procesos	Onglets et processus	Tabs und Prozesse	Schede e processi	标签页与进程
+sem página à vista	no page in view	sin página a la vista	aucune page à l’écran	keine Seite sichtbar	nessuna pagina in vista	没有可见页面
+lê {0}/s   grava {1}/s	reads {0}/s   writes {1}/s	lee {0}/s   escribe {1}/s	lit {0}/s   écrit {1}/s	liest {0}/s   schreibt {1}/s	legge {0}/s   scrive {1}/s	读取 {0}/s   写入 {1}/s
+Threads	Threads	Hilos	Threads	Threads	Thread	线程
+Vídeo	Video	Vídeo	Vidéo	Grafik	Video	显卡
+Alternar entre as partes do navegador e o computador todo	Switch between the browser’s parts and the whole computer	Alternar entre las partes del navegador y todo el equipo	Basculer entre les parties du navigateur et tout l’ordinateur	Zwischen Browserteilen und ganzem Computer wechseln	Passa dalle parti del browser a tutto il computer	在浏览器各部分与整台电脑间切换
+Ordenar por 	Sort by 	Ordenar por 	Trier par 	Sortieren nach 	Ordina per 	排序方式：
+Computador todo  ⇄	Whole computer  ⇄	Todo el equipo  ⇄	Tout l’ordinateur  ⇄	Ganzer Computer  ⇄	Tutto il computer  ⇄	整台电脑  ⇄
+Tudo	All	Todo	Tout	Alle	Tutto	全部
+Documentos	Documents	Documentos	Documents	Dokumente	Documenti	文档
+Imagens	Images	Imágenes	Images	Bilder	Immagini	图片
+Vídeo e áudio	Video and audio	Vídeo y audio	Vidéo et audio	Video und Audio	Video e audio	视频和音频
+Compactados	Archives	Comprimidos	Archives	Archive	Archivi	压缩包
+Programas	Programs	Programas	Programmes	Programme	Programmi	程序
+Abrir a pasta	Open the folder	Abrir la carpeta	Ouvrir le dossier	Ordner öffnen	Apri la cartella	打开文件夹
+Nesta sessão	This session	En esta sesión	Cette session	Diese Sitzung	In questa sessione	本次会话
+Últimos arquivos da pasta	Latest files in the folder	Últimos archivos de la carpeta	Derniers fichiers du dossier	Neueste Dateien im Ordner	Ultimi file della cartella	文件夹中的最新文件
+Nome	Name	Nombre	Nom	Name	Nome	名称
+Tamanho	Size	Tamaño	Taille	Größe	Dimensione	大小
+Quando	When	Cuándo	Quand	Wann	Quando	时间
+arquivo baixando	file downloading	archivo descargando	fichier en cours	Datei wird geladen	file in download	个文件下载中
+arquivos baixando	files downloading	archivos descargando	fichiers en cours	Dateien werden geladen	file in download	个文件下载中
+Nada baixado desde que o Marevo foi aberto.	Nothing downloaded since Marevo was opened.	Nada descargado desde que se abrió Marevo.	Aucun téléchargement depuis l’ouverture de Marevo.	Seit dem Start von Marevo nichts geladen.	Nessun download dall’apertura di Marevo.	自 Marevo 打开以来没有下载。
+aguardando você	waiting for you	esperándote	en attente	wartet auf dich	in attesa	等待你确认
+concluído	complete	completado	terminé	fertig	completato	已完成
+Nenhum arquivo deste tipo na pasta.	No files of this type in the folder.	No hay archivos de este tipo en la carpeta.	Aucun fichier de ce type dans le dossier.	Keine Dateien dieses Typs im Ordner.	Nessun file di questo tipo nella cartella.	文件夹中没有此类文件。
+Energia	Energy	Energía	Énergie	Energie	Energia	能耗
+Painel	Panel	Panel	Tableau	Übersicht	Pannello	面板
+Gráficos	Charts	Gráficos	Graphiques	Diagramme	Grafici	图表
+Peças	Parts	Piezas	Composants	Komponenten	Componenti	硬件
+Temperaturas	Temperatures	Temperaturas	Températures	Temperaturen	Temperature	温度
+Manutenção	Maintenance	Mantenimiento	Maintenance	Wartung	Manutenzione	维护
+Flutuar	Float	Flotar	Détacher	Schweben	Mobile	悬浮
+Faixa flutuante	Floating strip	Franja flotante	Bande flottante	Schwebende Leiste	Barra mobile	悬浮条
+Mostra uma faixa pequena sobre a página, inclusive em vídeo de tela cheia	Shows a small strip over the page, including full-screen video	Muestra una franja pequeña sobre la página, también en vídeo a pantalla completa	Affiche une petite bande sur la page, même en vidéo plein écran	Zeigt eine kleine Leiste über der Seite, auch bei Vollbildvideo	Mostra una piccola barra sulla pagina, anche nei video a schermo intero	在页面上显示小型性能条，全屏视频时也可见
+Selecionado	Selected	Seleccionado	Sélectionné	Ausgewählt	Selezionato	已选
+Memória do computador	Computer memory	Memoria del equipo	Mémoire de l’ordinateur	Arbeitsspeicher	Memoria del computer	电脑内存
+Baixando	Downloading	Descargando	Réception	Empfangen	Ricezione	下载中
+Enviando	Uploading	Enviando	Envoi	Senden	Invio	上传中
+Memória de vídeo	Video memory	Memoria de vídeo	Mémoire vidéo	Grafikspeicher	Memoria video	显存
+Leitura do disco	Disk read	Lectura del disco	Lecture disque	Lesen	Lettura disco	磁盘读取
+Gravação no disco	Disk write	Escritura en disco	Écriture disque	Schreiben	Scrittura disco	磁盘写入
+Processador: uso de cada núcleo. O traço claro é a frequência.	Processor: usage of each core. The light line is the frequency.	Procesador: uso de cada núcleo. El trazo claro es la frecuencia.	Processeur : utilisation de chaque cœur. Le trait clair est la fréquence.	Prozessor: Auslastung jedes Kerns. Die helle Linie ist die Frequenz.	Processore: uso di ogni core. La linea chiara è la frequenza.	处理器：各核心使用率。浅色线为频率。
+Memória do computador. O traço claro é a parte do Marevo.	Computer memory. The light line is Marevo’s share.	Memoria del equipo. El trazo claro es la parte de Marevo.	Mémoire de l’ordinateur. Le trait clair est la part de Marevo.	Arbeitsspeicher. Die helle Linie ist der Anteil von Marevo.	Memoria del computer. La linea chiara è la quota di Marevo.	电脑内存。浅色线为 Marevo 占用部分。
+Download	Download	Descarga	Réception	Download	Download	下载
+Envio	Upload	Subida	Envoi	Upload	Upload	上传
+Energia do processador inteiro	Power of the whole processor	Energía de todo el procesador	Puissance du processeur entier	Leistung des gesamten Prozessors	Potenza dell’intero processore	整个处理器功耗
+Memória de vídeo em uso	Video memory in use	Memoria de vídeo en uso	Mémoire vidéo utilisée	Belegter Grafikspeicher	Memoria video in uso	已用显存
+Leitura	Read	Lectura	Lecture	Lesen	Lettura	读取
+Gravação	Write	Escritura	Écriture	Schreiben	Scrittura	写入
+Temperatura mais alta entre as peças. Os detalhes estão em Temperaturas.	Highest temperature among the parts. Details are in Temperatures.	Temperatura más alta entre las piezas. Los detalles están en Temperaturas.	Température la plus élevée des composants. Détails dans Températures.	Höchste Temperatur aller Komponenten. Details unter „Temperaturen“.	Temperatura più alta tra i componenti. Dettagli in Temperature.	各硬件中的最高温度，详情见“温度”。
+Ordenar por processador	Sort by processor	Ordenar por procesador	Trier par processeur	Nach Prozessor sortieren	Ordina per processore	按处理器排序
+Ordenar por memória	Sort by memory	Ordenar por memoria	Trier par mémoire	Nach Speicher sortieren	Ordina per memoria	按内存排序
+Trocar entre o navegador e o computador todo	Switch between the browser and the whole computer	Cambiar entre el navegador y todo el equipo	Basculer entre le navigateur et tout l’ordinateur	Zwischen Browser und ganzem Computer wechseln	Passa dal browser a tutto il computer	在浏览器与整台电脑间切换
+Parte usada pelo Marevo, marcada pelo traço claro	Part used by Marevo, marked by the light line	Parte usada por Marevo, marcada por el trazo claro	Part utilisée par Marevo, indiquée par le trait clair	Anteil von Marevo, durch die helle Linie markiert	Quota usata da Marevo, indicata dalla linea chiara	浅色线标示 Marevo 占用部分
+ (o traço claro na coluna)	 (the light line in the column)	 (el trazo claro en la columna)	 (le trait clair dans la colonne)	 (die helle Linie in der Säule)	 (la linea chiara nella colonna)	（柱中浅色线）
+Núcleo lógico {0}: {1}% a {2} GHz	Logical core {0}: {1}% at {2} GHz	Núcleo lógico {0}: {1}% a {2} GHz	Cœur logique {0} : {1} % à {2} GHz	Logischer Kern {0}: {1} % bei {2} GHz	Core logico {0}: {1}% a {2} GHz	逻辑核心 {0}：{1}%，{2} GHz
+, últimos 2 minutos	, last 2 minutes	, últimos 2 minutos	, 2 dernières minutes	, letzte 2 Minuten	, ultimi 2 minuti	，最近 2 分钟
+sem leitura	no reading	sin lectura	aucune mesure	kein Messwert	nessuna lettura	无读数
+ há {0} s	 {0} s ago	 hace {0} s	 il y a {0} s	 vor {0} s	 {0} s fa	（{0} 秒前）
+Parte do total desta lista	Share of this list’s total	Parte del total de esta lista	Part du total de cette liste	Anteil an der Summe dieser Liste	Quota del totale di questo elenco	占此列表总量
+CPU {0}%   ·   Memória {1}   ·   Vídeo {2}%   ·   {3} threads	CPU {0}%   ·   Memory {1}   ·   Video {2}%   ·   {3} threads	CPU {0}%   ·   Memoria {1}   ·   Vídeo {2}%   ·   {3} hilos	CPU {0} %   ·   Mémoire {1}   ·   Vidéo {2} %   ·   {3} threads	CPU {0} %   ·   Speicher {1}   ·   Grafik {2} %   ·   {3} Threads	CPU {0}%   ·   Memoria {1}   ·   Video {2}%   ·   {3} thread	CPU {0}%   ·   内存 {1}   ·   显卡 {2}%   ·   {3} 线程
+Ir para a Aba	Go to Tab	Ir a la pestaña	Aller à l’onglet	Zum Tab	Vai alla scheda	转到标签页
+Repousar	Put to Sleep	Suspender	Mettre en veille	Ruhen lassen	Sospendi	休眠
+Acordar	Wake	Reactivar	Réveiller	Aufwecken	Riattiva	唤醒
+Uma aba à vista, carregando ou tocando som não repousa.	A tab in view, loading or playing sound does not sleep.	Una pestaña a la vista, cargando o con sonido no se suspende.	Un onglet visible, en chargement ou sonore ne se met pas en veille.	Ein sichtbarer, ladender oder tönender Tab ruht nicht.	Una scheda visibile, in caricamento o con audio non si sospende.	可见、正在加载或播放声音的标签页不会休眠。
+  sem gravação	  not recording	  sin grabación	  sans enregistrement	  ohne Aufzeichnung	  senza registrazione	  未记录
+Área com degradê	Gradient area	Área con degradado	Aire en dégradé	Fläche mit Verlauf	Area sfumata	渐变面积
+Linha	Line	Línea	Courbe	Linie	Linea	折线
+Barras	Bars	Barras	Barres	Balken	Barre	柱形
+Pontos	Dots	Puntos	Points	Punkte	Punti	散点
+ no gráfico	 on the chart	 en el gráfico	 sur le graphique	 im Diagramm	 nel grafico	（图表中）
+Uso	Usage	Uso	Utilisation	Auslastung	Utilizzo	使用率
+há {0} s  {1}	{0} s ago  {1}	hace {0} s  {1}	il y a {0} s  {1}	vor {0} s  {1}	{0} s fa  {1}	{0} 秒前  {1}
+Frequência	Frequency	Frecuencia	Fréquence	Frequenz	Frequenza	频率
+Tensão	Voltage	Tensión	Tension	Spannung	Tensione	电压
+Memória dela	Its memory	Su memoria	Sa mémoire	Ihr Speicher	La sua memoria	其显存
+Placa-mãe	Motherboard	Placa base	Carte mère	Hauptplatine	Scheda madre	主板
+Linha de 3,3 V	3.3 V rail	Línea de 3,3 V	Ligne 3,3 V	3,3-V-Schiene	Linea 3,3 V	3.3 V 线路
+3,3 V em espera	3.3 V standby	3,3 V en espera	3,3 V en veille	3,3 V Standby	3,3 V in standby	3.3 V 待机
+Bateria da placa	Board battery	Batería de la placa	Pile de la carte	Platinenbatterie	Batteria della scheda	主板电池
+Bateria	Battery	Batería	Batterie	Akku	Batteria	电池
+Carga	Charge	Carga	Charge	Ladestand	Carica	电量
+Aparelhos sem fio	Wireless devices	Dispositivos inalámbricos	Appareils sans fil	Funkgeräte	Dispositivi wireless	无线设备
+Programas que mais leram e gravaram	Programs that read and wrote the most	Programas que más leyeron y escribieron	Programmes ayant le plus lu et écrit	Programme mit den meisten Lese- und Schreibzugriffen	Programmi che hanno letto e scritto di più	读写最多的程序
+Carregando	Charging	Cargando	En charge	Wird geladen	In carica	充电中
+Usando a bateria	On battery	Usando la batería	Sur batterie	Akkubetrieb	A batteria	使用电池
+Na tomada	Plugged in	Conectado a la corriente	Sur secteur	Am Netz	Alimentazione di rete	已接通电源
+ Saúde: {0}% da capacidade de fábrica ({1} de {2} Wh).	 Health: {0}% of factory capacity ({1} of {2} Wh).	 Salud: {0}% de la capacidad de fábrica ({1} de {2} Wh).	 Santé : {0} % de la capacité d’origine ({1} sur {2} Wh).	 Zustand: {0} % der Werkskapazität ({1} von {2} Wh).	 Salute: {0}% della capacità di fabbrica ({1} di {2} Wh).	 健康度：出厂容量的 {0}%（{1} / {2} Wh）。
+Tensão e temperatura aparecem com a instalação “Para todos, com leitura completa”.	Voltage and temperature appear with the “For everyone, with full readings” install.	Tensión y temperatura aparecen con la instalación “Para todos, con lectura completa”.	Tension et température apparaissent avec l’installation « Pour tous, lecture complète ».	Spannung und Temperatur erscheinen bei der Installation „Für alle, mit vollständigen Messwerten“.	Tensione e temperatura compaiono con l’installazione “Per tutti, con lettura completa”.	选择“为所有用户安装（完整读数）”后显示电压和温度。
+Lendo	Reading	Leyendo	Lecture	Liest	Lettura	正在读取
+Gravando	Writing	Escribiendo	Écriture	Schreibt	Scrittura	正在写入
+Saúde: {0}	Health: {0}	Salud: {0}	Santé : {0}	Zustand: {0}	Salute: {0}	健康状况：{0}
+disco rígido	hard disk	disco duro	disque dur	Festplatte	disco rigido	机械硬盘
+nenhum setor com defeito	no bad sectors	ningún sector defectuoso	aucun secteur défectueux	keine defekten Sektoren	nessun settore difettoso	无坏扇区
+Desde que cada programa foi aberto.	Since each program was opened.	Desde que se abrió cada programa.	Depuis l’ouverture de chaque programme.	Seit dem Start jedes Programms.	Dall’apertura di ogni programma.	自各程序打开以来。
+Monitor atual (IPS, VA ou TN). LED e LCD atual são a mesma coisa: LCD iluminado por LED	Current monitor (IPS, VA or TN). LED and modern LCD are the same thing: LED-lit LCD	Monitor actual (IPS, VA o TN). LED y LCD actual son lo mismo: LCD iluminado por LED	Écran actuel (IPS, VA ou TN). LED et LCD actuel : la même chose, un LCD éclairé par LED	Aktueller Monitor (IPS, VA oder TN). LED und heutiges LCD sind dasselbe: LCD mit LED-Licht	Monitor attuale (IPS, VA o TN). LED e LCD attuale sono la stessa cosa: LCD illuminato a LED	现代显示器（IPS、VA 或 TN）。LED 与现代 LCD 相同：LED 背光的液晶屏
+Só os antigos, mais grossos, iluminados por lâmpada fluorescente	Only old, thicker ones lit by fluorescent lamps	Solo los antiguos, más gruesos, iluminados por fluorescente	Seulement les anciens, plus épais, à tube fluorescent	Nur alte, dickere mit Leuchtstoffröhren	Solo quelli vecchi, più spessi, con lampada fluorescente	仅旧式较厚、荧光灯背光的屏幕
+Tamanho de {0} em polegadas	Size of {0} in inches	Tamaño de {0} en pulgadas	Taille de {0} en pouces	Größe von {0} in Zoll	Dimensione di {0} in pollici	{0} 的尺寸（英寸）
+Monitor {0}	Monitor {0}	Monitor {0}	Écran {0}	Monitor {0}	Monitor {0}	显示器 {0}
+Monitor	Monitor	Monitor	Écran	Monitor	Monitor	显示器
+, em polegadas	, in inches	, en pulgadas	, en pouces	, in Zoll	, in pollici	（英寸）
+Tamanho informado pelo próprio monitor. Confirme o tipo da tela	Size reported by the monitor itself. Confirm the screen type	Tamaño informado por el propio monitor. Confirma el tipo de pantalla	Taille indiquée par l’écran. Confirmez le type de dalle	Vom Monitor gemeldete Größe. Bestätige den Bildschirmtyp	Dimensione comunicata dal monitor. Conferma il tipo di schermo	尺寸由显示器自身提供，请确认屏幕类型
+Consumo do monitor, em watts	Monitor power draw, in watts	Consumo del monitor, en vatios	Consommation de l’écran, en watts	Verbrauch des Monitors in Watt	Consumo del monitor, in watt	显示器功耗（瓦）
+Opcional: se você sabe o número, ele vale no lugar da estimativa. Vazio para calcular	Optional: if you know the number, it replaces the estimate. Empty to calculate	Opcional: si conoces el número, sustituye a la estimación. Vacío para calcular	Facultatif : si vous connaissez la valeur, elle remplace l’estimation. Vide pour calculer	Optional: Ein bekannter Wert ersetzt die Schätzung. Leer = berechnen	Facoltativo: se conosci il valore, sostituisce la stima. Vuoto per calcolare	选填：填写后代替估算值；留空则计算
+Consumo de {0} em watts	Power draw of {0} in watts	Consumo de {0} en vatios	Consommation de {0} en watts	Verbrauch von {0} in Watt	Consumo di {0} in watt	{0} 的功耗（瓦）
+Consumo agora	Current draw	Consumo actual	Consommation actuelle	Aktueller Verbrauch	Consumo attuale	当前功耗
+Preço do quilowatt-hora em reais	Price per kilowatt-hour	Precio del kilovatio-hora	Prix du kilowattheure	Preis pro Kilowattstunde	Prezzo del kilowattora	每千瓦时电价
+Watts de outros aparelhos	Watts of other devices	Vatios de otros aparatos	Watts des autres appareils	Watt anderer Geräte	Watt di altri apparecchi	其他设备瓦数
+Limite da placa de vídeo em watts	Graphics card limit in watts	Límite de la tarjeta gráfica en vatios	Limite de la carte graphique en watts	Grafikkartenlimit in Watt	Limite della scheda video in watt	显卡功耗上限（瓦）
+Potência da fonte em watts	Power supply rating in watts	Potencia de la fuente en vatios	Puissance de l’alimentation en watts	Netzteilleistung in Watt	Potenza dell’alimentatore in watt	电源额定功率（瓦）
+Não sei	I don’t know	No lo sé	Je ne sais pas	Weiß nicht	Non lo so	不清楚
+Selo da fonte: 	PSU rating: 	Sello de la fuente: 	Label de l’alimentation : 	Netzteil-Siegel: 	Certificazione alimentatore: 	电源认证：
+Selo 80 Plus da fonte	80 Plus rating of the PSU	Sello 80 Plus de la fuente	Label 80 Plus de l’alimentation	80-Plus-Siegel des Netzteils	Certificazione 80 Plus dell’alimentatore	电源的 80 Plus 认证
+Está na etiqueta da fonte. Sem ele, a perda é só aproximada	It’s on the PSU label. Without it, the loss is only approximate	Está en la etiqueta de la fuente. Sin él, la pérdida es solo aproximada	Indiqué sur l’étiquette. Sans lui, la perte n’est qu’approximative	Steht auf dem Netzteil-Etikett. Ohne es ist der Verlust nur geschätzt	È sull’etichetta. Senza, la perdita è solo approssimata	见电源标签。没有它，损耗只能估算
+Potência da fonte, em watts	Power supply rating, in watts	Potencia de la fuente, en vatios	Puissance de l’alimentation, en watts	Netzteilleistung in Watt	Potenza dell’alimentatore, in watt	电源额定功率（瓦）
+Vazio supõe 500 W. Quanto maior a sobra, menor a eficiência	Empty assumes 500 W. The bigger the headroom, the lower the efficiency	Vacío supone 500 W. Cuanto más sobra, menor eficiencia	Vide : 500 W supposés. Plus la marge est grande, moins le rendement est bon	Leer = 500 W. Je größer die Reserve, desto geringer der Wirkungsgrad	Vuoto presume 500 W. Più margine c’è, minore è l’efficienza	留空按 500 W。余量越大，效率越低
+Preço do kWh, em reais	Price per kWh	Precio del kWh	Prix du kWh	Preis pro kWh	Prezzo al kWh	每千瓦时价格
+Está na conta de luz. Exemplo: 0,95	It’s on your electricity bill. Example: 0.95	Está en la factura de la luz. Ejemplo: 0,95	Il figure sur votre facture d’électricité. Exemple : 0,25	Steht auf der Stromrechnung. Beispiel: 0,35	È sulla bolletta. Esempio: 0,25	见电费账单。例如：0.95
+Outros aparelhos, em watts	Other devices, in watts	Otros aparatos, en vatios	Autres appareils, en watts	Andere Geräte in Watt	Altri apparecchi, in watt	其他设备（瓦）
+Opcional: caixa de som, roteador, luminária. Não inclua o monitor	Optional: speakers, router, lamp. Don’t include the monitor	Opcional: altavoces, router, lámpara. No incluyas el monitor	Facultatif : enceintes, routeur, lampe. Sans l’écran	Optional: Lautsprecher, Router, Lampe. Ohne Monitor	Facoltativo: casse, router, lampada. Non includere il monitor	选填：音箱、路由器、台灯等，不含显示器
+Limite da placa de vídeo, em watts	Graphics card limit, in watts	Límite de la tarjeta gráfica, en vatios	Limite de la carte graphique, en watts	Grafikkartenlimit in Watt	Limite della scheda video, in watt	显卡功耗上限（瓦）
+Vazio usa o valor de fábrica do modelo	Empty uses the model’s factory value	Vacío usa el valor de fábrica del modelo	Vide : valeur d’usine du modèle	Leer = Werkswert des Modells	Vuoto usa il valore di fabbrica	留空使用型号的出厂值
+Começar a Gravar	Start Recording	Empezar a grabar	Commencer l’enregistrement	Aufzeichnung starten	Inizia a registrare	开始记录
+Somar por dia e por mês	Add up by day and month	Sumar por día y por mes	Totaliser par jour et par mois	Nach Tag und Monat summieren	Somma per giorno e mese	按日和月汇总
+Grava o consumo enquanto o Marevo está aberto. Fica só neste computador, por 90 dias	Records consumption while Marevo is open. Stays only on this computer, for 90 days	Guarda el consumo mientras Marevo está abierto. Se queda en este equipo, 90 días	Enregistre la consommation tant que Marevo est ouvert. Reste sur cet ordinateur, 90 jours	Zeichnet den Verbrauch auf, solange Marevo offen ist. Bleibt 90 Tage auf diesem Computer	Registra i consumi mentre Marevo è aperto. Resta su questo computer per 90 giorni	在 Marevo 打开时记录能耗。仅保存在本机，保留 90 天
+Este mês	This month	Este mes	Ce mois-ci	Diesen Monat	Questo mese	本月
+Total	Total	Total	Total	Gesamt	Totale	总计
+“Medido” vem de um medidor do computador. “Calculado” é uma estimativa e pode variar; só um medidor de tomada dá o valor exato.	“Measured” comes from a meter in the computer. “Calculated” is an estimate and may vary; only a plug-in meter gives the exact value.	“Medido” viene de un medidor del equipo. “Calculado” es una estimación y puede variar; solo un medidor de enchufe da el valor exacto.	« Mesuré » vient d’un capteur de l’ordinateur. « Calculé » est une estimation ; seul un wattmètre de prise donne la valeur exacte.	„Gemessen“ stammt von einem Messfühler im Computer. „Berechnet“ ist eine Schätzung; nur ein Steckdosenmessgerät liefert den genauen Wert.	“Misurato” viene da un sensore del computer. “Calcolato” è una stima; solo un misuratore da presa dà il valore esatto.	“实测”来自电脑内的传感器；“计算”为估算值，可能有偏差；只有插座功率计能给出准确值。
+Gasto de cada parte	Cost of each part	Gasto de cada pieza	Consommation de chaque composant	Verbrauch je Komponente	Consumo di ogni componente	各部件能耗
+✓ Salvo às {0}	✓ Saved at {0}	✓ Guardado a las {0}	✓ Enregistré à {0}	✓ Gesichert um {0}	✓ Salvato alle {0}	✓ 已于 {0} 保存
+Não foi possível salvar	Could not save	No se pudo guardar	Enregistrement impossible	Sichern nicht möglich	Impossibile salvare	无法保存
+Alterações ainda não salvas	Unsaved changes	Cambios sin guardar	Modifications non enregistrées	Ungesicherte Änderungen	Modifiche non salvate	有未保存的更改
+Ajustes da conta	Calculation settings	Ajustes de la cuenta	Réglages du calcul	Berechnungseinstellungen	Impostazioni del calcolo	计算设置
+R$ {0} por hora neste ritmo	R$ {0} per hour at this rate	R$ {0} por hora a este ritmo	R$ {0} par heure à ce rythme	R$ {0} pro Stunde bei diesem Tempo	R$ {0} all’ora a questo ritmo	按此速率每小时 R$ {0}
+Informe o preço do kWh, abaixo, para ver em reais	Enter the price per kWh below to see the cost	Indica el precio del kWh, abajo, para ver el costo	Indiquez le prix du kWh ci-dessous pour voir le coût	Gib unten den kWh-Preis ein, um Kosten zu sehen	Inserisci sotto il prezzo del kWh per vedere il costo	在下方填写电价即可查看费用
+Medido: 	Measured: 	Medido: 	Mesuré : 	Gemessen: 	Misurato: 	实测：
+Calculado: 	Calculated: 	Calculado: 	Calculé : 	Berechnet: 	Calcolato: 	计算：
+Fora da conta agora	Not counted now	Fuera de la cuenta ahora	Hors calcul pour le moment	Derzeit nicht mitgezählt	Ora esclusi dal conto	当前未计入
+Em uso: {0} W	In use: {0} W	En uso: {0} W	En cours : {0} W	Aktuell: {0} W	In uso: {0} W	当前：{0} W
+Vídeo integrado: já conta no processador	Integrated video: already counted in the processor	Vídeo integrado: ya cuenta en el procesador	Graphique intégré : déjà compté dans le processeur	Integrierte Grafik: bereits beim Prozessor gezählt	Video integrato: già contato nel processore	集成显卡：已计入处理器
+há {0} s  {1} W	{0} s ago  {1} W	hace {0} s  {1} W	il y a {0} s  {1} W	vor {0} s  {1} W	{0} s fa  {1} W	{0} 秒前  {1} W
+mín. {0} W  máx. {1} W	min {0} W  max {1} W	mín. {0} W  máx. {1} W	min. {0} W  max. {1} W	min. {0} W  max. {1} W	min {0} W  max {1} W	最低 {0} W  最高 {1} W
+Neste ritmo, 30 dias de uso dariam {0} kWh	At this rate, 30 days of use would be {0} kWh	A este ritmo, 30 días de uso serían {0} kWh	À ce rythme, 30 jours d’utilisation donneraient {0} kWh	Bei diesem Tempo ergäben 30 Tage {0} kWh	A questo ritmo, 30 giorni darebbero {0} kWh	按此速率，使用 30 天约 {0} kWh
+Conta só o tempo com o Marevo aberto.	Counts only the time with Marevo open.	Cuenta solo el tiempo con Marevo abierto.	Compte seulement le temps où Marevo est ouvert.	Zählt nur die Zeit mit geöffnetem Marevo.	Conta solo il tempo con Marevo aperto.	仅统计 Marevo 打开的时间。
+Somando desde que o monitor foi aberto.	Adding up since the monitor was opened.	Sumando desde que se abrió el monitor.	Cumul depuis l’ouverture du moniteur.	Summiert seit dem Öffnen der Anzeige.	Somma dall’apertura del monitoraggio.	自打开监视器起累计。
+Não deu certo desta vez. Tente de novo.	It didn’t work this time. Try again.	No salió bien esta vez. Inténtalo de nuevo.	Échec cette fois. Réessayez.	Das hat nicht geklappt. Versuche es erneut.	Questa volta non ha funzionato. Riprova.	这次没有成功，请重试。
+Ventoinhas	Fans	Ventiladores	Ventilateurs	Lüfter	Ventole	风扇
+Últimos 2 minutos	Last 2 minutes	Últimos 2 minutos	2 dernières minutes	Letzte 2 Minuten	Ultimi 2 minuti	最近 2 分钟
+Discos	Disks	Discos	Disques	Laufwerke	Dischi	磁盘
+Espaço	Space	Espacio	Espace	Speicherplatz	Spazio	空间
+mín. {0}°  máx. {1}°	min {0}°  max {1}°	mín. {0}°  máx. {1}°	min. {0}°  max. {1}°	min. {0}°  max. {1}°	min {0}°  max {1}°	最低 {0}°  最高 {1}°
+Nome da ventoinha	Fan name	Nombre del ventilador	Nom du ventilateur	Name des Lüfters	Nome della ventola	风扇名称
+Clique para dar um nome	Click to give it a name	Haz clic para ponerle nombre	Cliquez pour le nommer	Zum Benennen klicken	Fai clic per dare un nome	单击命名
+Parada	Stopped	Parado	À l’arrêt	Steht	Ferma	停转
+placa de vídeo a {0}% da potência	graphics card at {0}% power	tarjeta gráfica al {0}% de potencia	carte graphique à {0} % de sa puissance	Grafikkarte bei {0} % Leistung	scheda video al {0}% della potenza	显卡功率 {0}%
+Leitura básica. Processador, placa-mãe e ventoinhas aparecem quando o Marevo é instalado com a opção “Para todos, com leitura completa”, que pede administrador.	Basic reading. Processor, motherboard and fans appear when Marevo is installed with “For everyone, with full readings”, which requires administrator.	Lectura básica. Procesador, placa base y ventiladores aparecen al instalar Marevo con “Para todos, con lectura completa”, que pide administrador.	Lecture de base. Processeur, carte mère et ventilateurs apparaissent avec l’installation « Pour tous, lecture complète », qui exige un administrateur.	Basismessung. Prozessor, Hauptplatine und Lüfter erscheinen bei der Installation „Für alle, mit vollständigen Messwerten“ (Administrator nötig).	Lettura di base. Processore, scheda madre e ventole compaiono installando Marevo con “Per tutti, con lettura completa”, che richiede l’amministratore.	基础读数。以“为所有用户安装（完整读数）”安装（需管理员）后显示处理器、主板和风扇。
+Ligando o leitor de sensores…	Starting the sensor reader…	Iniciando el lector de sensores…	Démarrage du lecteur de capteurs…	Sensorleser wird gestartet…	Avvio del lettore dei sensori…	正在启动传感器读取…
+O fabricante deste computador não entrega estes sensores sem um driver próprio. Aparecem só as peças que o Windows mede.	This computer’s maker doesn’t expose these sensors without its own driver. Only the parts Windows measures appear.	El fabricante de este equipo no entrega estos sensores sin un controlador propio. Solo aparecen las piezas que Windows mide.	Le fabricant n’expose pas ces capteurs sans son propre pilote. Seuls les composants mesurés par Windows apparaissent.	Der Hersteller gibt diese Sensoren ohne eigenen Treiber nicht frei. Es erscheinen nur die von Windows gemessenen Teile.	Il produttore non fornisce questi sensori senza un driver proprio. Compaiono solo le parti misurate da Windows.	电脑厂商未安装专用驱动时不提供这些传感器，仅显示 Windows 能测量的部件。
+Arco-íris	Rainbow	Arcoíris	Arc-en-ciel	Regenbogen	Arcobaleno	彩虹
+Vermelho	Red	Rojo	Rouge	Rot	Rosso	红色
+Laranja	Orange	Naranja	Orange	Orange	Arancione	橙色
+Amarelo	Yellow	Amarillo	Jaune	Gelb	Giallo	黄色
+Roxo	Purple	Morado	Violet	Lila	Viola	紫色
+Rosa	Pink	Rosa	Rose	Rosa	Rosa	粉色
+Branco	White	Blanco	Blanc	Weiß	Bianco	白色
+Cor da ventoinha	Fan color	Color del ventilador	Couleur du ventilateur	Lüfterfarbe	Colore della ventola	风扇颜色
+Cor do Marevo	Marevo color	Color de Marevo	Couleur de Marevo	Marevo-Farbe	Colore di Marevo	Marevo 配色
+Clique para escolher a cor da luz desta ventoinha	Click to choose this fan’s light color	Haz clic para elegir el color de luz de este ventilador	Cliquez pour choisir la couleur de ce ventilateur	Klicken, um die Lichtfarbe dieses Lüfters zu wählen	Fai clic per scegliere il colore di questa ventola	单击选择此风扇灯光颜色
+Disco rígido	Hard disk	Disco duro	Disque dur	Festplatte	Disco rigido	机械硬盘
+, {0}% de vida	, {0}% life left	, {0}% de vida	, {0} % de vie	, {0} % Restlebensdauer	, {0}% di vita	，剩余寿命 {0}%
+Pode falhar	May fail	Puede fallar	Risque de panne	Kann ausfallen	Può guastarsi	可能故障
+Atenção	Warning	Atención	Attention	Achtung	Attenzione	注意
+Baixado	Downloaded	Descargado	Reçu	Empfangen	Scaricato	已下载
+O histórico guarda, minuto a minuto, uso, temperatura, energia, rede e quais programas ficaram na frente. Fica só neste computador, por 90 dias, e só grava com o Marevo aberto.	History keeps, minute by minute, usage, temperature, energy, network and which programs were in front. Stays only on this computer, for 90 days, and records only with Marevo open.	El historial guarda, minuto a minuto, uso, temperatura, energía, red y qué programas estaban delante. Se queda en este equipo, 90 días, y solo graba con Marevo abierto.	L’historique conserve, minute par minute, utilisation, température, énergie, réseau et programmes au premier plan. Reste sur cet ordinateur, 90 jours, uniquement avec Marevo ouvert.	Der Verlauf speichert minütlich Auslastung, Temperatur, Energie, Netzwerk und Programme im Vordergrund. Bleibt 90 Tage auf diesem Computer und zeichnet nur bei geöffnetem Marevo auf.	La cronologia registra, minuto per minuto, uso, temperatura, energia, rete e programmi in primo piano. Resta su questo computer per 90 giorni, solo con Marevo aperto.	历史记录逐分钟保存使用率、温度、能耗、网络和前台程序。仅存本机 90 天，且仅在 Marevo 打开时记录。
+Quer guardar o histórico?	Keep a history?	¿Guardar el historial?	Conserver un historique ?	Verlauf speichern?	Conservare la cronologia?	要保存历史记录吗？
+Ao longo do tempo	Over time	A lo largo del tiempo	Au fil du temps	Im Zeitverlauf	Nel tempo	随时间变化
+Planilha com o período escolhido	Spreadsheet of the chosen period	Hoja de cálculo del período elegido	Feuille de calcul de la période choisie	Tabelle des gewählten Zeitraums	Foglio di calcolo del periodo scelto	所选时段的表格
+Salvar CSV…	Save CSV…	Guardar CSV…	Enregistrer en CSV…	CSV sichern…	Salva CSV…	保存 CSV…
+Parar mantém o que já foi guardado	Stopping keeps what was already recorded	Detener conserva lo ya guardado	L’arrêt conserve les données déjà enregistrées	Beim Stoppen bleibt Gespeichertes erhalten	Fermando si conserva quanto registrato	停止后已记录内容会保留
+Apagar histórico	Delete history	Borrar historial	Effacer l’historique	Verlauf löschen	Cancella cronologia	删除历史记录
+Não pode ser desfeito	Can’t be undone	No se puede deshacer	Irréversible	Nicht rückgängig zu machen	Non reversibile	无法撤销
+Apagar…	Delete…	Borrar…	Effacer…	Löschen…	Cancella…	删除…
+Apagar todo o histórico do monitor?	Delete the whole monitor history?	¿Borrar todo el historial del monitor?	Effacer tout l’historique du moniteur ?	Gesamten Verlauf der Anzeige löschen?	Cancellare tutta la cronologia del monitoraggio?	删除监视器的全部历史记录吗？
+Os registros de uso, temperatura e energia deste computador serão apagados. Isso não pode ser desfeito.	This computer’s usage, temperature and energy records will be deleted. This can’t be undone.	Se eliminarán los registros de uso, temperatura y energía de este equipo. No se puede deshacer.	Les relevés d’utilisation, de température et d’énergie seront effacés. Action irréversible.	Die Aufzeichnungen zu Auslastung, Temperatur und Energie werden gelöscht. Nicht rückgängig zu machen.	Le registrazioni di uso, temperatura ed energia saranno eliminate. Non è reversibile.	此电脑的使用率、温度和能耗记录将被删除，无法撤销。
+Programas mais usados	Most used programs	Programas más usados	Programmes les plus utilisés	Meistgenutzte Programme	Programmi più usati	最常用程序
+Quando você usou o computador	When you used the computer	Cuándo usaste el equipo	Quand vous avez utilisé l’ordinateur	Wann du den Computer genutzt hast	Quando hai usato il computer	电脑使用时间
+Dados gravados	Recorded data	Datos grabados	Données enregistrées	Aufgezeichnete Daten	Dati registrati	已记录数据
+O primeiro registro aparece depois de um minuto de uso.	The first record appears after one minute of use.	El primer registro aparece tras un minuto de uso.	Le premier relevé apparaît après une minute.	Der erste Eintrag erscheint nach einer Minute.	La prima registrazione compare dopo un minuto.	使用一分钟后出现第一条记录。
+média {0}   máx. {1}	average {0}   max {1}	media {0}   máx. {1}	moyenne {0}   max. {1}	Mittel {0}   max. {1}	media {0}   max {1}	平均 {0}   最高 {1}
+Tempo de uso	Usage time	Tiempo de uso	Temps d’utilisation	Nutzungszeit	Tempo di utilizzo	使用时长
+Energia estimada	Estimated energy	Energía estimada	Énergie estimée	Geschätzte Energie	Energia stimata	估计能耗
+Custo	Cost	Costo	Coût	Kosten	Costo	费用
+informe em Energia	enter it in Energy	indícalo en Energía	à indiquer dans Énergie	unter „Energie“ eintragen	indicalo in Energia	请在“能耗”中填写
+Histórico do computador {0}.csv	Computer history {0}.csv	Historial del equipo {0}.csv	Historique de l’ordinateur {0}.csv	Computerverlauf {0}.csv	Cronologia del computer {0}.csv	电脑历史记录 {0}.csv
+Planilha salva.	Spreadsheet saved.	Hoja de cálculo guardada.	Feuille de calcul enregistrée.	Tabelle gesichert.	Foglio di calcolo salvato.	表格已保存。
+Não foi possível salvar nessa pasta.	Could not save in that folder.	No se pudo guardar en esa carpeta.	Impossible d’enregistrer dans ce dossier.	In diesem Ordner nicht speicherbar.	Impossibile salvare in quella cartella.	无法保存到该文件夹。
+Agora	Now	Ahora	Maintenant	Jetzt	Ora	现在
+Programas conectados	Connected programs	Programas conectados	Programmes connectés	Verbundene Programme	Programmi connessi	联网程序
+Sem internet por sua escolha	Offline by your choice	Sin internet por decisión tuya	Privé d’Internet à votre demande	Auf deinen Wunsch ohne Internet	Senza internet per tua scelta	已按你的选择断网
+Internet usada por programa	Internet used by program	Internet usada por programa	Internet utilisé par programme	Internetnutzung je Programm	Internet usato per programma	各程序网络流量
+Embaixo, em turquesa, o que foi baixado; em cima, em rosa, o que foi enviado.	Below, in turquoise, what was downloaded; above, in pink, what was sent.	Abajo, en turquesa, lo descargado; arriba, en rosa, lo enviado.	En bas, en turquoise, le reçu ; en haut, en rose, l’envoyé.	Unten in Türkis das Empfangene, oben in Rosa das Gesendete.	Sotto, in turchese, lo scaricato; sopra, in rosa, l’inviato.	下方青色为下载，上方粉色为上传。
+Somando…	Adding up…	Sumando…	Calcul en cours…	Wird summiert…	Calcolo…	正在汇总…
+O Windows não respondeu. Tente de novo.	Windows did not respond. Try again.	Windows no respondió. Inténtalo de nuevo.	Windows n’a pas répondu. Réessayez.	Windows hat nicht geantwortet. Versuche es erneut.	Windows non ha risposto. Riprova.	Windows 未响应，请重试。
+O Windows ainda não tem registros deste período.	Windows has no records for this period yet.	Windows aún no tiene registros de este período.	Windows n’a pas encore de relevés pour cette période.	Windows hat für diesen Zeitraum noch keine Daten.	Windows non ha ancora dati per questo periodo.	Windows 尚无此时段的记录。
+Quem conta é o Windows, inclusive com o Marevo fechado. O Marevo entra na linha Microsoft Edge WebView2, junto de outros programas que usam o mesmo motor.	Windows does the counting, even with Marevo closed. Marevo falls under Microsoft Edge WebView2, along with other programs using the same engine.	Windows lleva la cuenta, incluso con Marevo cerrado. Marevo entra en Microsoft Edge WebView2, junto a otros programas con el mismo motor.	C’est Windows qui compte, même Marevo fermé. Marevo figure sous Microsoft Edge WebView2, avec d’autres programmes utilisant le même moteur.	Windows zählt, auch wenn Marevo geschlossen ist. Marevo erscheint unter Microsoft Edge WebView2, mit anderen Programmen derselben Engine.	È Windows a contare, anche con Marevo chiuso. Marevo rientra in Microsoft Edge WebView2, con altri programmi dello stesso motore.	由 Windows 统计，即使 Marevo 已关闭。Marevo 计入 Microsoft Edge WebView2，与使用同一引擎的其他程序合并。
+conexão	connection	conexión	connexion	Verbindung	connessione	个连接
+conexões	connections	conexiones	connexions	Verbindungen	connessioni	个连接
+Bloquear…	Block…	Bloquear…	Bloquer…	Blockieren…	Blocca…	阻止…
+Bloquear a internet de 	Block internet access of 	Bloquear internet de 	Bloquer l’accès Internet de 	Internet sperren für 	Blocca internet a 	阻止联网：
+ e mais {0}	 and {0} more	 y {0} más	 et {0} de plus	 und {0} weitere	 e altri {0}	以及另外 {0} 个
+Liberar	Unblock	Liberar	Débloquer	Freigeben	Sblocca	解除
+Bloquear a internet de “{0}”?	Block “{0}” from the internet?	¿Bloquear internet a “{0}”?	Couper Internet à « {0} » ?	Internet für „{0}“ sperren?	Bloccare internet a “{0}”?	阻止“{0}”联网吗？
+O Firewall do Windows vai impedir este programa de usar a rede, mesmo com o Marevo fechado. O Windows pedirá sua permissão, e você pode liberar por aqui quando quiser.	Windows Firewall will stop this program from using the network, even with Marevo closed. Windows will ask for permission, and you can unblock it here anytime.	El Firewall de Windows impedirá que este programa use la red, incluso con Marevo cerrado. Windows pedirá permiso y puedes liberarlo aquí cuando quieras.	Le pare-feu Windows empêchera ce programme d’utiliser le réseau, même Marevo fermé. Windows demandera l’autorisation ; vous pourrez le débloquer ici.	Die Windows-Firewall sperrt das Netzwerk für dieses Programm, auch bei geschlossenem Marevo. Windows fragt nach Erlaubnis; hier kannst du es jederzeit freigeben.	Windows Firewall impedirà a questo programma di usare la rete, anche con Marevo chiuso. Windows chiederà il permesso e potrai sbloccarlo da qui.	Windows 防火墙将阻止此程序联网，即使 Marevo 已关闭。Windows 会请求许可，你可随时在此解除。
+Bloquear	Block	Bloquear	Bloquer	Blockieren	Blocca	阻止
+Nada mudou.	Nothing changed.	No cambió nada.	Rien n’a changé.	Nichts geändert.	Non è cambiato nulla.	未做任何更改。
+Filtrar programas	Filter programs	Filtrar programas	Filtrer les programmes	Programme filtern	Filtra programmi	筛选程序
+Programas com versão nova	Programs with a new version	Programas con versión nueva	Programmes à mettre à jour	Programme mit neuer Version	Programmi con una nuova versione	有新版本的程序
+Catálogo da Microsoft (winget)	Microsoft catalog (winget)	Catálogo de Microsoft (winget)	Catalogue Microsoft (winget)	Microsoft-Katalog (winget)	Catalogo Microsoft (winget)	微软目录（winget）
+Consulta a internet só quando você pede	Contacts the internet only when you ask	Consulta internet solo cuando lo pides	Ne contacte Internet qu’à votre demande	Fragt das Internet nur auf deinen Wunsch ab	Si collega a internet solo su richiesta	仅在你要求时联网查询
+Drivers	Drivers	Controladores	Pilotes	Treiber	Driver	驱动程序
+Procura drivers mais novos para as suas peças	Looks for newer drivers for your parts	Busca controladores más nuevos para tus piezas	Cherche des pilotes plus récents	Sucht neuere Treiber für deine Hardware	Cerca driver più recenti per i tuoi componenti	查找硬件的新版驱动
+Problemas nos últimos 30 dias	Problems in the last 30 days	Problemas en los últimos 30 días	Problèmes des 30 derniers jours	Probleme der letzten 30 Tage	Problemi degli ultimi 30 giorni	最近 30 天的问题
+Quando o computador ficou ligado	When the computer was on	Cuándo estuvo encendido el equipo	Quand l’ordinateur était allumé	Wann der Computer an war	Quando il computer era acceso	电脑开机时间
+Programas instalados	Installed programs	Programas instalados	Programmes installés	Installierte Programme	Programmi installati	已安装程序
+Lendo…	Reading…	Leyendo…	Lecture…	Wird gelesen…	Lettura…	正在读取…
+O Windows não respondeu.	Windows did not respond.	Windows no respondió.	Windows n’a pas répondu.	Windows hat nicht geantwortet.	Windows non ha risposto.	Windows 未响应。
+Nenhum problema registrado.	No problems recorded.	Ningún problema registrado.	Aucun problème enregistré.	Keine Probleme verzeichnet.	Nessun problema registrato.	没有记录到问题。
+ até 	 until 	 hasta 	 jusqu’à 	 bis 	 fino a 	 至 
+ até agora	 until now	 hasta ahora	 jusqu’à maintenant	 bis jetzt	 fino a ora	 至今
+Terminou sem encerrar o Windows	Ended without shutting down Windows	Terminó sin apagar Windows	Terminé sans arrêt de Windows	Ohne Herunterfahren beendet	Terminato senza arrestare Windows	未正常关闭 Windows
+O Windows não guardou registros.	Windows kept no records.	Windows no guardó registros.	Windows n’a conservé aucun relevé.	Windows hat keine Einträge.	Windows non ha conservato dati.	Windows 没有保存记录。
+Todos os drivers são do próprio Windows.	All drivers are Windows’ own.	Todos los controladores son del propio Windows.	Tous les pilotes sont ceux de Windows.	Alle Treiber stammen von Windows.	Tutti i driver sono di Windows.	所有驱动均为 Windows 自带。
+Procurando… costuma levar alguns segundos.	Searching… this usually takes a few seconds.	Buscando… suele tardar unos segundos.	Recherche… quelques secondes en général.	Suche läuft… dauert meist ein paar Sekunden.	Ricerca… di solito richiede alcuni secondi.	正在查找…通常需要几秒钟。
+O winget demorou demais. Tente de novo.	winget took too long. Try again.	winget tardó demasiado. Inténtalo de nuevo.	winget a mis trop de temps. Réessayez.	winget hat zu lange gebraucht. Versuche es erneut.	winget ha impiegato troppo. Riprova.	winget 超时，请重试。
+O winget não está neste computador. Ele vem no “Instalador de Aplicativo”, da Microsoft Store.	winget is not on this computer. It comes with “App Installer” from the Microsoft Store.	winget no está en este equipo. Viene en “Instalador de aplicación”, de Microsoft Store.	winget est absent. Il est fourni avec « Programme d’installation d’application » du Microsoft Store.	winget fehlt. Es ist Teil des „App-Installers“ aus dem Microsoft Store.	winget non è presente. Si trova in “Programma di installazione app” del Microsoft Store.	此电脑没有 winget，它随 Microsoft Store 的“应用安装程序”提供。
+atualização	update	actualización	mise à jour	Update	aggiornamento	个更新
+atualizações	updates	actualizaciones	mises à jour	Updates	aggiornamenti	个更新
+Atualizar…	Update…	Actualizar…	Mettre à jour…	Aktualisieren…	Aggiorna…	更新…
+Atualizar “{0}”?	Update “{0}”?	¿Actualizar “{0}”?	Mettre à jour « {0} » ?	„{0}“ aktualisieren?	Aggiornare “{0}”?	更新“{0}”吗？
+O winget vai baixar a versão {0} do fabricante e instalar. O Windows pode pedir sua permissão. Feche o programa antes.	winget will download version {0} from the maker and install it. Windows may ask for permission. Close the program first.	winget descargará la versión {0} del fabricante y la instalará. Windows puede pedir permiso. Cierra antes el programa.	winget téléchargera la version {0} de l’éditeur et l’installera. Windows peut demander l’autorisation. Fermez d’abord le programme.	winget lädt Version {0} vom Hersteller und installiert sie. Windows fragt evtl. nach Erlaubnis. Schließe das Programm vorher.	winget scaricherà la versione {0} dal produttore e la installerà. Windows può chiedere il permesso. Chiudi prima il programma.	winget 将从厂商下载版本 {0} 并安装。Windows 可能请求许可。请先关闭该程序。
+Atualizado	Updated	Actualizado	Mis à jour	Aktualisiert	Aggiornato	已更新
+Tentar de Novo	Try Again	Reintentar	Réessayer	Erneut versuchen	Riprova	重试
+versão atual desconhecida	current version unknown	versión actual desconocida	version actuelle inconnue	aktuelle Version unbekannt	versione attuale sconosciuta	当前版本未知
+Nenhuma versão nova encontrada.	No new version found.	No se encontró ninguna versión nueva.	Aucune nouvelle version.	Keine neue Version gefunden.	Nessuna nuova versione.	没有发现新版本。
+O Windows Update não tem drivers mais novos.	Windows Update has no newer drivers.	Windows Update no tiene controladores más nuevos.	Windows Update n’a pas de pilotes plus récents.	Windows Update hat keine neueren Treiber.	Windows Update non ha driver più recenti.	Windows 更新没有更新的驱动。
+driver novo	new driver	controlador nuevo	nouveau pilote	neuer Treiber	nuovo driver	个新驱动
+drivers novos	new drivers	controladores nuevos	nouveaux pilotes	neue Treiber	nuovi driver	个新驱动
+Abrir o Windows Update	Open Windows Update	Abrir Windows Update	Ouvrir Windows Update	Windows Update öffnen	Apri Windows Update	打开 Windows 更新
+Núcleos	Cores	Núcleos	Cœurs	Kerne	Core	核心
+Driver	Driver	Controlador	Pilote	Treiber	Driver	驱动
+Pentes	Memory sticks	Módulos de memoria	Barrettes	Riegel	Banchi	内存条
+Tela	Display	Pantalla	Écran	Bildschirm	Schermo	屏幕
+Ligado há	Up for	Encendido hace	Allumé depuis	Läuft seit	Acceso da	已开机
+Navegador	Browser	Navegador	Navigateur	Browser	Browser	浏览器
+Motor	Engine	Motor	Moteur	Engine	Motore	引擎
+Agendamento pela placa ativado	Hardware GPU scheduling on	Programación por la GPU activada	Planification GPU activée	Hardwaregeplante GPU-Planung an	Pianificazione GPU attiva	硬件加速 GPU 计划已开启
+Agendamento pela placa desativado	Hardware GPU scheduling off	Programación por la GPU desactivada	Planification GPU désactivée	Hardwaregeplante GPU-Planung aus	Pianificazione GPU disattivata	硬件加速 GPU 计划已关闭
+Modo de Jogo	Game Mode	Modo de juego	Mode Jeu	Spielmodus	Modalità gioco	游戏模式
+Ativado	On	Activado	Activé	Ein	Attivo	开启
+Desativado	Off	Desactivado	Désactivé	Aus	Disattivato	关闭
+Efeitos visuais	Visual effects	Efectos visuales	Effets visuels	Visuelle Effekte	Effetti visivi	视觉效果
+Transparência ativada	Transparency on	Transparencia activada	Transparence activée	Transparenz an	Trasparenza attiva	透明效果已开启
+Transparência desativada	Transparency off	Transparencia desactivada	Transparence désactivée	Transparenz aus	Trasparenza disattivata	透明效果已关闭
+Tema escuro	Dark theme	Tema oscuro	Thème sombre	Dunkles Design	Tema scuro	深色主题
+Tema claro	Light theme	Tema claro	Thème clair	Helles Design	Tema chiaro	浅色主题
+Armazenamento	Storage	Almacenamiento	Stockage	Speicher	Archiviazione	存储
+Inicialização	Startup	Inicio	Démarrage	Autostart	Avvio	启动项
+Programas que abrem com o Windows	Programs that start with Windows	Programas que se abren con Windows	Programmes lancés avec Windows	Programme beim Windows-Start	Programmi avviati con Windows	随 Windows 启动的程序
+Atualizações	Updates	Actualizaciones	Mises à jour	Updates	Aggiornamenti	更新
+Versão 	Version 	Versión 	Version 	Version 	Versione 	版本 
+Abrir ajustes de 	Open settings for 	Abrir ajustes de 	Ouvrir les réglages de 	Einstellungen öffnen für 	Apri le impostazioni di 	打开设置：
+Boas-vindas ao Marevo	Welcome to Marevo	Bienvenido a Marevo	Bienvenue dans Marevo	Willkommen bei Marevo	Benvenuto in Marevo	欢迎使用 Marevo
+Voltar	Go Back	Volver	Retour	Zurück	Indietro	返回
+Continuar	Continue	Continuar	Continuer	Weiter	Continua	继续
+Pular	Skip	Omitir	Passer	Überspringen	Salta	跳过
+Do seu jeito	Your way	A tu manera	À votre façon	Ganz wie du willst	A modo tuo	按你的喜好
+Tudo aqui pode ser mudado depois em Ajustes.	Everything here can be changed later in Settings.	Todo esto se puede cambiar después en Ajustes.	Tout peut être modifié plus tard dans les Réglages.	Alles lässt sich später in den Einstellungen ändern.	Tutto si può cambiare dopo nelle Impostazioni.	这里的一切都可以稍后在“设置”中更改。
+Sua privacidade	Your privacy	Tu privacidad	Votre confidentialité	Deine Privatsphäre	La tua privacy	你的隐私
+Escolha o quanto quer se proteger.	Choose how much you want to protect yourself.	Elige cuánto quieres protegerte.	Choisissez votre niveau de protection.	Wähle, wie stark du dich schützen willst.	Scegli quanto vuoi proteggerti.	选择你需要的保护程度。
+DNS e cookies valem depois de fechar e abrir o Marevo.	DNS and cookies take effect after closing and reopening Marevo.	DNS y cookies se aplican tras cerrar y abrir Marevo.	DNS et cookies s’appliquent après redémarrage de Marevo.	DNS und Cookies gelten nach dem Neustart von Marevo.	DNS e cookie valgono dopo aver riavviato Marevo.	DNS 和 Cookie 设置在重启 Marevo 后生效。
+Tudo pronto	All set	Todo listo	Tout est prêt	Alles bereit	Tutto pronto	准备就绪
+Traga seus favoritos e conheça quatro atalhos.	Bring your favorites and learn four shortcuts.	Trae tus favoritos y conoce cuatro atajos.	Importez vos favoris et découvrez quatre raccourcis.	Hol deine Favoriten und lerne vier Kürzel.	Porta i preferiti e scopri quattro scorciatoie.	导入收藏，了解四个快捷操作。
+Anúncios e rastreadores bloqueados	Ads and trackers blocked	Anuncios y rastreadores bloqueados	Publicités et traqueurs bloqués	Werbung und Tracker blockiert	Annunci e tracker bloccati	拦截广告和跟踪器
+Inclusive os anúncios do YouTube.	Including YouTube ads.	Incluidos los anuncios de YouTube.	Y compris les publicités YouTube.	Auch YouTube-Werbung.	Anche gli annunci di YouTube.	包括 YouTube 广告。
+Processador, placa de vídeo, temperaturas e consumo, dentro do navegador.	Processor, graphics card, temperatures and power, inside the browser.	Procesador, tarjeta gráfica, temperaturas y consumo, dentro del navegador.	Processeur, carte graphique, températures et consommation, dans le navigateur.	Prozessor, Grafikkarte, Temperaturen und Verbrauch direkt im Browser.	Processore, scheda video, temperature e consumi, nel browser.	处理器、显卡、温度和功耗，尽在浏览器中。
+Sem conta	No account	Sin cuenta	Sans compte	Ohne Konto	Senza account	无需账户
+Favoritos, histórico e senhas ficam neste computador.	Favorites, history and passwords stay on this computer.	Favoritos, historial y contraseñas se quedan en este equipo.	Favoris, historique et mots de passe restent sur cet ordinateur.	Favoriten, Verlauf und Passwörter bleiben auf diesem Computer.	Preferiti, cronologia e password restano su questo computer.	收藏、历史记录和密码保存在本机。
+Buscador	Search engine	Buscador	Moteur de recherche	Suchmaschine	Motore di ricerca	搜索引擎
+Bloquear cookies de terceiros	Block third-party cookies	Bloquear cookies de terceros	Bloquer les cookies tiers	Drittanbieter-Cookies blockieren	Blocca cookie di terze parti	阻止第三方 Cookie
+DNS criptografado	Encrypted DNS	DNS cifrado	DNS chiffré	Verschlüsseltes DNS	DNS crittografato	加密 DNS
+Do sistema	System default	Del sistema	Du système	Vom System	Di sistema	系统默认
+Importar favoritos de um arquivo HTML…	Import favorites from an HTML file…	Importar favoritos de un archivo HTML…	Importer des favoris depuis un fichier HTML…	Favoriten aus HTML-Datei importieren…	Importa preferiti da un file HTML…	从 HTML 文件导入收藏…
+Modo Privacidade numa aba	Privacy Mode in one tab	Modo privacidad en una pestaña	Mode confidentialité dans un onglet	Privatmodus für einen Tab	Modalità privacy in una scheda	单个标签页的隐私模式
+Botão direito na aba: ela some de prints e gravações.	Right-click the tab: it disappears from screenshots and recordings.	Clic derecho en la pestaña: desaparece de capturas y grabaciones.	Clic droit sur l’onglet : il disparaît des captures et enregistrements.	Rechtsklick auf den Tab: Er verschwindet aus Screenshots und Aufnahmen.	Clic destro sulla scheda: sparisce da screenshot e registrazioni.	右键单击标签页：它将从截图和录屏中消失。
+Janela privada · Ctrl+Shift+N	Private window · Ctrl+Shift+N	Ventana privada · Ctrl+Shift+N	Fenêtre privée · Ctrl+Maj+N	Privates Fenster · Strg+Umschalt+N	Finestra privata · Ctrl+Maiusc+N	隐私窗口 · Ctrl+Shift+N
+Não guarda histórico nem cookies.	Keeps no history or cookies.	No guarda historial ni cookies.	Ne garde ni historique ni cookies.	Speichert weder Verlauf noch Cookies.	Non salva cronologia né cookie.	不保留历史记录和 Cookie。
+Histórico · Ctrl+H	History · Ctrl+H	Historial · Ctrl+H	Historique · Ctrl+H	Verlauf · Strg+H	Cronologia · Ctrl+H	历史记录 · Ctrl+H
+Tudo o que você visitou, guardado só aqui.	Everything you visited, kept only here.	Todo lo que visitaste, guardado solo aquí.	Tout ce que vous avez visité, gardé ici seulement.	Alles Besuchte, nur hier gespeichert.	Tutto ciò che hai visitato, salvato solo qui.	你访问过的内容，只保存在这里。
+Monitor de Atividade · Shift+Esc	Activity Monitor · Shift+Esc	Monitor de actividad · Mayús+Esc	Moniteur d’activité · Maj+Échap	Aktivitätsanzeige · Umschalt+Esc	Monitoraggio attività · Maiusc+Esc	活动监视器 · Shift+Esc
+O que está pesando no computador.	What is weighing on the computer.	Qué está cargando el equipo.	Ce qui pèse sur l’ordinateur.	Was den Computer belastet.	Cosa sta appesantendo il computer.	看看什么在拖慢电脑。
+Começar a Navegar	Start Browsing	Empezar a navegar	Commencer à naviguer	Lossurfen	Inizia a navigare	开始浏览
+• nenhuma permissão especial	• no special permission	• ningún permiso especial	• aucune autorisation spéciale	• keine besonderen Berechtigungen	• nessuna autorizzazione speciale	• 无特殊权限
+A loja não devolveu um pacote de extensão.	The store did not return an extension package.	La tienda no devolvió un paquete de extensión.	La boutique n’a pas renvoyé de paquet d’extension.	Der Store hat kein Erweiterungspaket geliefert.	Lo store non ha restituito un pacchetto di estensione.	应用商店未返回扩展安装包。
+A assinatura da extensão não confere.	The extension signature does not match.	La firma de la extensión no coincide.	La signature de l’extension ne correspond pas.	Die Signatur der Erweiterung stimmt nicht.	La firma dell’estensione non corrisponde.	扩展签名不匹配。
+Cabeçalho inválido.	Invalid header.	Cabecera no válida.	En-tête non valide.	Ungültiger Header.	Intestazione non valida.	文件头无效。
+Pessoal	Personal	Personal	Personnel	Persönlich	Personale	个人
+LCD antigo	Old LCD	LCD antiguo	Ancien LCD	Altes LCD	LCD vecchio	旧式 LCD
+Não contar	Don’t count	No contar	Ne pas compter	Nicht zählen	Non contare	不计入
+, com os watts que você informou	, with the watts you entered	, con los vatios que indicaste	, avec les watts indiqués	, mit deinen Wattangaben	, con i watt indicati	，按你填写的瓦数
+, com brilho comum	, at typical brightness	, con brillo común	, à luminosité courante	, bei üblicher Helligkeit	, con luminosità normale	，按常见亮度
+Placa-mãe e ventoinhas	Motherboard and fans	Placa base y ventiladores	Carte mère et ventilateurs	Hauptplatine und Lüfter	Scheda madre e ventole	主板和风扇
+Tela, placa-mãe e demais peças	Display, motherboard and other parts	Pantalla, placa base y demás piezas	Écran, carte mère et autres composants	Bildschirm, Hauptplatine und übrige Teile	Schermo, scheda madre e altri componenti	屏幕、主板及其他部件
+Perda na fonte	PSU loss	Pérdida en la fuente	Perte de l’alimentation	Netzteilverlust	Perdita dell’alimentatore	电源损耗
+Outros aparelhos	Other devices	Otros aparatos	Autres appareils	Andere Geräte	Altri apparecchi	其他设备
+Sem selo	No rating	Sin sello	Sans label	Ohne Siegel	Senza certificazione	无认证
+pelo uso; este processador não tem medidor	from usage; this processor has no meter	por el uso; este procesador no tiene medidor	d’après l’utilisation ; ce processeur n’a pas de capteur	aus der Auslastung; dieser Prozessor hat keinen Messfühler	dall’uso; il processore non ha un sensore	按使用率估算；此处理器无功耗传感器
+pelo medidor do próprio processador	from the processor’s own meter	por el medidor del propio procesador	d’après le capteur du processeur	vom Messfühler des Prozessors	dal sensore del processore	来自处理器自身传感器
+a placa informa {0}% de um limite de {1} W	the card reports {0}% of a {1} W limit	la tarjeta informa {0}% de un límite de {1} W	la carte indique {0} % d’une limite de {1} W	die Karte meldet {0} % von {1} W Limit	la scheda indica {0}% di un limite di {1} W	显卡报告为 {1} W 上限的 {0}%
+pelo uso, com limite de {0} W	from usage, with a {0} W limit	por el uso, con límite de {0} W	d’après l’utilisation, limite de {0} W	aus der Auslastung, Limit {0} W	dall’uso, con limite di {0} W	按使用率估算，上限 {0} W
+o que a bateria entrega, menos as peças acima	what the battery delivers, minus the parts above	lo que entrega la batería, menos las piezas de arriba	ce que fournit la batterie, moins les composants ci-dessus	was der Akku liefert, abzüglich der obigen Teile	ciò che eroga la batteria, meno i componenti sopra	电池输出减去上述部件
+valor típico de um notebook	typical value for a laptop	valor típico de un portátil	valeur typique d’un portable	typischer Wert eines Notebooks	valore tipico di un portatile	笔记本典型值
+valor típico, com {0} ventoinhas girando	typical value, with {0} fans spinning	valor típico, con {0} ventiladores girando	valeur typique, {0} ventilateurs en marche	typischer Wert mit {0} laufenden Lüftern	valore tipico, con {0} ventole attive	典型值，{0} 个风扇运转
+valor típico de um computador de mesa	typical value for a desktop computer	valor típico de un equipo de sobremesa	valeur typique d’un ordinateur de bureau	typischer Wert eines Desktop-PCs	valore tipico di un computer fisso	台式机典型值
+, cerca de {0} W cada	, about {0} W each	, unos {0} W cada uno	, environ {0} W chacun	, je etwa {0} W	, circa {0} W ciascuno	，每个约 {0} W
+pelo tipo e pelo uso de cada disco	from each disk’s type and usage	según el tipo y el uso de cada disco	d’après le type et l’usage de chaque disque	nach Typ und Nutzung jedes Laufwerks	in base a tipo e uso di ogni disco	按各磁盘类型和使用情况
+aproximado, selo não informado	approximate, rating not provided	aproximado, sello no indicado	approximatif, label non renseigné	ungefähr, Siegel nicht angegeben	approssimato, certificazione non indicata	近似值，未填写认证
+aproximado, fonte sem selo	approximate, PSU without rating	aproximado, fuente sin sello	approximatif, alimentation sans label	ungefähr, Netzteil ohne Siegel	approssimato, alimentatore senza certificazione	近似值，电源无认证
+, {0}: aproveita {1}% nesta carga	, {0}: delivers {1}% at this load	, {0}: aprovecha {1}% con esta carga	, {0} : rendement de {1} % à cette charge	, {0}: {1} % Wirkungsgrad bei dieser Last	, {0}: efficienza {1}% a questo carico	，{0}：当前负载效率 {1}%
+valor que você informou	value you entered	valor que indicaste	valeur saisie	von dir angegebener Wert	valore inserito	你填写的值
+Personalizado	Custom	Personalizado	Personnalisé	Eigene	Personalizzato	自定义
+Janela, menus e este monitor	Window, menus and this monitor	Ventana, menús y este monitor	Fenêtre, menus et ce moniteur	Fenster, Menüs und diese Anzeige	Finestra, menu e questo monitoraggio	窗口、菜单和本监视器
+Coordena abas e extensões	Coordinates tabs and extensions	Coordina pestañas y extensiones	Coordonne onglets et extensions	Koordiniert Tabs und Erweiterungen	Coordina schede ed estensioni	协调标签页和扩展
+Desenho da tela	Screen drawing	Dibujo de la pantalla	Affichage	Bildschirmausgabe	Disegno dello schermo	画面绘制
+Páginas e vídeo na placa de vídeo	Pages and video on the graphics card	Páginas y vídeo en la tarjeta gráfica	Pages et vidéo sur la carte graphique	Seiten und Video auf der Grafikkarte	Pagine e video sulla scheda video	网页与视频（显卡）
+Rede, áudio e serviços	Network, audio and services	Red, audio y servicios	Réseau, audio et services	Netzwerk, Audio und Dienste	Rete, audio e servizi	网络、音频和服务
+Serviços do motor	Engine services	Servicios del motor	Services du moteur	Dienste der Engine	Servizi del motore	引擎服务
+Mesmo processo: 	Same process: 	Mismo proceso: 	Même processus : 	Gleicher Prozess: 	Stesso processo: 	同一进程：
+Página inicial	Start page	Página de inicio	Page d’accueil	Startseite	Pagina iniziale	起始页
+Reserva e extensões	Reserve and extensions	Reserva y extensiones	Réserve et extensions	Reserve und Erweiterungen	Riserva ed estensioni	备用与扩展
+Conteúdo embutido em uma página	Content embedded in a page	Contenido incrustado en una página	Contenu intégré à une page	In eine Seite eingebetteter Inhalt	Contenuto incorporato in una pagina	页面内嵌内容
+Processos sem página visível	Processes with no visible page	Procesos sin página visible	Processus sans page visible	Prozesse ohne sichtbare Seite	Processi senza pagina visibile	无可见页面的进程
+Processo protegido	Protected process	Proceso protegido	Processus protégé	Geschützter Prozess	Processo protetto	受保护进程
+Folha	Sheet	Hoja	Feuille	Blatt	Foglio	面板
+Céu limpo	Clear sky	Cielo despejado	Ciel dégagé	Klarer Himmel	Cielo sereno	晴
+Poucas nuvens	Few clouds	Pocas nubes	Peu nuageux	Leicht bewölkt	Poco nuvoloso	少云
+Nublado	Cloudy	Nublado	Nuageux	Bewölkt	Nuvoloso	多云
+Neblina	Fog	Niebla	Brouillard	Nebel	Nebbia	雾
+Garoa	Drizzle	Llovizna	Bruine	Nieselregen	Pioviggine	毛毛雨
+Chuva	Rain	Lluvia	Pluie	Regen	Pioggia	雨
+Neve	Snow	Nieve	Neige	Schnee	Neve	雪
+Pancadas de chuva	Rain showers	Chubascos	Averses	Regenschauer	Rovesci	阵雨
+Temporal	Storm	Tormenta	Orage	Gewitter	Temporale	雷雨
+O do sistema	The system’s	El del sistema	Celui du système	Vom System	Quello di sistema	系统设置
+Quad9 (bloqueia sites perigosos)	Quad9 (blocks dangerous sites)	Quad9 (bloquea sitios peligrosos)	Quad9 (bloque les sites dangereux)	Quad9 (blockiert gefährliche Websites)	Quad9 (blocca siti pericolosi)	Quad9（拦截危险网站）
+AdGuard (bloqueia anúncios)	AdGuard (blocks ads)	AdGuard (bloquea anuncios)	AdGuard (bloque les publicités)	AdGuard (blockiert Werbung)	AdGuard (blocca annunci)	AdGuard（拦截广告）
+O disco {0} avisa que pode falhar. Faça uma cópia dos seus arquivos.	Disk {0} warns it may fail. Back up your files.	El disco {0} avisa de que puede fallar. Haz una copia de tus archivos.	Le disque {0} signale un risque de panne. Sauvegardez vos fichiers.	Laufwerk {0} meldet einen möglichen Ausfall. Sichere deine Dateien.	Il disco {0} avvisa che può guastarsi. Fai una copia dei file.	磁盘 {0} 提示可能故障，请备份文件。
+O disco {0} está quase cheio: restam {1} GB.	Disk {0} is almost full: {1} GB left.	El disco {0} está casi lleno: quedan {1} GB.	Le disque {0} est presque plein : {1} Go restants.	Laufwerk {0} ist fast voll: {1} GB frei.	Il disco {0} è quasi pieno: restano {1} GB.	磁盘 {0} 即将满：剩余 {1} GB。
+Muito quente	Very hot	Muy caliente	Très chaud	Sehr heiß	Molto caldo	过热
+Quente	Hot	Caliente	Chaud	Heiß	Caldo	偏热
+Normal	Normal	Normal	Normale	Normal	Normale	正常
+Descansando	Resting	En reposo	Au repos	Ruht	A riposo	空闲
+Ótimo	Excellent	Excelente	Excellent	Ausgezeichnet	Ottimo	极佳
+Saudável	Healthy	Saludable	Bon état	Gut	In salute	良好
+Sem informação	No information	Sin información	Aucune information	Keine Angabe	Nessuna informazione	无信息
+Placa de vídeo {0}	Graphics card {0}	Tarjeta gráfica {0}	Carte graphique {0}	Grafikkarte {0}	Scheda video {0}	显卡 {0}
+Windows e serviços	Windows and services	Windows y servicios	Windows et services	Windows und Dienste	Windows e servizi	Windows 与服务
+O arquivo precisa das colunas url, username e password.	The file needs the columns url, username and password.	El archivo necesita las columnas url, username y password.	Le fichier doit avoir les colonnes url, username et password.	Die Datei braucht die Spalten url, username und password.	Il file deve avere le colonne url, username e password.	文件需要 url、username 和 password 列。
+Este arquivo não é um backup do Marevo.	This file is not a Marevo backup.	Este archivo no es una copia de Marevo.	Ce fichier n’est pas une sauvegarde Marevo.	Diese Datei ist kein Marevo-Backup.	Questo file non è un backup di Marevo.	此文件不是 Marevo 备份。
+O computador desligou sem encerrar o Windows	The computer turned off without shutting down Windows	El equipo se apagó sin cerrar Windows	L’ordinateur s’est éteint sans arrêter Windows	Der Computer ging ohne Herunterfahren aus	Il computer si è spento senza arrestare Windows	电脑未正常关闭 Windows 就断电
+Código 	Code 	Código 	Code 	Code 	Codice 	代码 
+Queda de energia, botão segurado ou travamento. O Windows não diz qual.	Power outage, held button or crash. Windows doesn’t say which.	Corte de luz, botón mantenido o bloqueo. Windows no dice cuál.	Coupure, bouton maintenu ou plantage. Windows ne précise pas.	Stromausfall, gehaltene Taste oder Absturz. Windows sagt nicht, was.	Blackout, pulsante tenuto o blocco. Windows non dice quale.	停电、长按电源键或死机，Windows 未说明原因。
+Tela azul	Blue screen	Pantalla azul	Écran bleu	Bluescreen	Schermata blu	蓝屏
+Erro ao ler ou gravar em um disco	Disk read or write error	Error al leer o escribir en un disco	Erreur de lecture ou d’écriture sur un disque	Lese- oder Schreibfehler auf einem Laufwerk	Errore di lettura o scrittura su disco	磁盘读写错误
+Erro informado por uma peça	Error reported by a part	Error informado por una pieza	Erreur signalée par un composant	Von einer Komponente gemeldeter Fehler	Errore segnalato da un componente	硬件报告的错误
+ fechou sozinho	 closed on its own	 se cerró solo	 s’est fermé seul	 wurde unerwartet beendet	 si è chiuso da solo	 自行关闭
+Módulo 	Module 	Módulo 	Module 	Modul 	Modulo 	模块 
+ parou de responder	 stopped responding	 dejó de responder	 ne répondait plus	 reagierte nicht mehr	 ha smesso di rispondere	 停止响应
+Processo da página falhou: 	Page process failed: 	Falló el proceso de la página: 	Le processus de la page a échoué : 	Seitenprozess abgestürzt: 	Il processo della pagina si è arrestato: 	页面进程出错：
+Backup do Marevo|*.json	Marevo backup|*.json	Copia de Marevo|*.json	Sauvegarde Marevo|*.json	Marevo-Backup|*.json	Backup di Marevo|*.json	Marevo 备份|*.json
+Ativar 	Enable 	Activar 	Activer 	Aktivieren: 	Attiva 	启用 
+Favoritos em HTML|*.html;*.htm	HTML favorites|*.html;*.htm	Favoritos en HTML|*.html;*.htm	Favoris HTML|*.html;*.htm	HTML-Favoriten|*.html;*.htm	Preferiti HTML|*.html;*.htm	HTML 收藏夹|*.html;*.htm
+Mostrar 	Show 	Mostrar 	Afficher 	Anzeigen: 	Mostra 	显示 
+! Uma regra por linha. Depois clique em Atualizar Agora.\n	! One rule per line. Then click Update Now.\n	! Una regla por línea. Después haz clic en Actualizar ahora.\n	! Une règle par ligne. Cliquez ensuite sur Mettre à jour.\n	! Eine Regel pro Zeile. Danach auf „Jetzt aktualisieren“ klicken.\n	! Una regola per riga. Poi fai clic su Aggiorna ora.\n	! 每行一条规则，然后单击“立即更新”。\n
+Tentar Novamente	Try Again	Reintentar	Réessayer	Erneut versuchen	Riprova	重试
+Detalhes	Details	Detalles	Détails	Details	Dettagli	详细信息
+Visitar Este Site Mesmo Assim	Visit This Website Anyway	Visitar este sitio de todos modos	Consulter quand même ce site	Diese Website trotzdem besuchen	Visita comunque il sito	仍然访问此网站
+Sem HTTPS	No HTTPS	Sin HTTPS	Sans HTTPS	Ohne HTTPS	Senza HTTPS	无 HTTPS
+Acesso Recusado	Access Denied	Acceso denegado	Accès refusé	Zugriff verweigert	Accesso negato	拒绝访问
+{0} em {1}	{0} in {1}	{0} en {1}	{0} à {1}	{0} in {1}	{0} a {1}	{1} {0}
+mín. {0}° · máx. {1}°	low {0}° · high {1}°	mín. {0}° · máx. {1}°	min. {0}° · max. {1}°	min. {0}° · max. {1}°	min {0}° · max {1}°	最低 {0}° · 最高 {1}°
+Visitados com Frequência	Frequently Visited	Visitados con frecuencia	Souvent visités	Häufig besucht	Visitati di frequente	经常访问
+Nenhum rastreador bloqueado ainda.	No trackers blocked yet.	Aún no se ha bloqueado ningún rastreador.	Aucun traqueur bloqué pour l’instant.	Noch keine Tracker blockiert.	Nessun tracker ancora bloccato.	尚未拦截任何跟踪器。
+anúncio ou rastreador bloqueado, de {0} domínio.	ad or tracker blocked, from {0} domain.	anuncio o rastreador bloqueado, de {0} dominio.	publicité ou traqueur bloqué, de {0} domaine.	Werbeanzeige oder Tracker blockiert, von {0} Domain.	annuncio o tracker bloccato, da {0} dominio.	个广告或跟踪器已拦截，来自 {0} 个域名。
+anúncio ou rastreador bloqueado, de {0} domínios.	ad or tracker blocked, from {0} domains.	anuncio o rastreador bloqueado, de {0} dominios.	publicité ou traqueur bloqué, de {0} domaines.	Werbeanzeige oder Tracker blockiert, von {0} Domains.	annuncio o tracker bloccato, da {0} domini.	个广告或跟踪器已拦截，来自 {0} 个域名。
+anúncios e rastreadores bloqueados, de {0} domínio.	ads and trackers blocked, from {0} domain.	anuncios y rastreadores bloqueados, de {0} dominio.	publicités et traqueurs bloqués, de {0} domaine.	Werbeanzeigen und Tracker blockiert, von {0} Domain.	annunci e tracker bloccati, da {0} dominio.	个广告和跟踪器已拦截，来自 {0} 个域名。
+anúncios e rastreadores bloqueados, de {0} domínios.	ads and trackers blocked, from {0} domains.	anuncios y rastreadores bloqueados, de {0} dominios.	publicités et traqueurs bloqués, de {0} domaines.	Werbeanzeigen und Tracker blockiert, von {0} Domains.	annunci e tracker bloccati, da {0} domini.	个广告和跟踪器已拦截，来自 {0} 个域名。
+Navegação Privada	Private Browsing	Navegación privada	Navigation privée	Privates Surfen	Navigazione privata	隐私浏览
+O Marevo não guarda o histórico nem os cookies desta janela. Arquivos baixados permanecem no seu computador.	Marevo keeps no history or cookies from this window. Downloaded files stay on your computer.	Marevo no guarda el historial ni las cookies de esta ventana. Los archivos descargados permanecen en tu equipo.	Marevo ne conserve ni l’historique ni les cookies de cette fenêtre. Les fichiers téléchargés restent sur votre ordinateur.	Marevo speichert weder Verlauf noch Cookies dieses Fensters. Geladene Dateien bleiben auf deinem Computer.	Marevo non conserva cronologia né cookie di questa finestra. I file scaricati restano sul computer.	Marevo 不保存此窗口的历史记录和 Cookie。下载的文件仍保留在电脑上。
+Ver {0} no Monitor de Atividade	See {0} in Activity Monitor	Ver {0} en el Monitor de actividad	Voir {0} dans le Moniteur d’activité	{0} in der Aktivitätsanzeige ansehen	Mostra {0} in Monitoraggio attività	在活动监视器中查看{0}
+Imagens|*.jpg;*.jpeg;*.png;*.webp;*.bmp	Images|*.jpg;*.jpeg;*.png;*.webp;*.bmp	Imágenes|*.jpg;*.jpeg;*.png;*.webp;*.bmp	Images|*.jpg;*.jpeg;*.png;*.webp;*.bmp	Bilder|*.jpg;*.jpeg;*.png;*.webp;*.bmp	Immagini|*.jpg;*.jpeg;*.png;*.webp;*.bmp	图片|*.jpg;*.jpeg;*.png;*.webp;*.bmp
+Planilha CSV|*.csv	CSV spreadsheet|*.csv	Hoja de cálculo CSV|*.csv	Feuille de calcul CSV|*.csv	CSV-Tabelle|*.csv	Foglio di calcolo CSV|*.csv	CSV 表格|*.csv
+Instalar o Marevo	Install Marevo	Instalar Marevo	Installer Marevo	Marevo installieren	Installa Marevo	安装 Marevo
+Desinstalar o Marevo	Uninstall Marevo	Desinstalar Marevo	Désinstaller Marevo	Marevo deinstallieren	Disinstalla Marevo	卸载 Marevo
+Desinstalar o Marevo?	Uninstall Marevo?	¿Desinstalar Marevo?	Désinstaller Marevo ?	Marevo deinstallieren?	Disinstallare Marevo?	要卸载 Marevo 吗？
+Preparando o Marevo…	Preparing Marevo…	Preparando Marevo…	Préparation de Marevo…	Marevo wird vorbereitet…	Preparazione di Marevo…	正在准备 Marevo…
+Criar atalho na Área de Trabalho	Create a desktop shortcut	Crear acceso directo en el escritorio	Créer un raccourci sur le Bureau	Desktopverknüpfung erstellen	Crea collegamento sul desktop	创建桌面快捷方式
+Adicionar ao menu Iniciar	Add to the Start menu	Añadir al menú Inicio	Ajouter au menu Démarrer	Zum Startmenü hinzufügen	Aggiungi al menu Start	添加到“开始”菜单
+Fixar na barra de tarefas (o Windows pede sua confirmação)	Pin to the taskbar (Windows asks you to confirm)	Anclar a la barra de tareas (Windows pide tu confirmación)	Épingler à la barre des tâches (Windows demande confirmation)	An die Taskleiste anheften (Windows fragt nach)	Aggiungi alla barra delle applicazioni (Windows chiede conferma)	固定到任务栏（Windows 会请你确认）
+Criar Portátil	Create Portable	Crear portátil	Créer la version portable	Portable erstellen	Crea portatile	创建便携版
+Escolher a pasta	Choose the folder	Elegir la carpeta	Choisir le dossier	Ordner wählen	Scegli la cartella	选择文件夹
+Escolha a pasta	Choose the folder	Elige la carpeta	Choisissez le dossier	Ordner wählen	Scegli la cartella	选择文件夹
+Atualizar o Marevo	Update Marevo	Actualizar Marevo	Mettre à jour Marevo	Marevo aktualisieren	Aggiorna Marevo	更新 Marevo
+Seus favoritos, senhas e ajustes serão mantidos.	Your favorites, passwords and settings will be kept.	Se conservarán tus favoritos, contraseñas y ajustes.	Vos favoris, mots de passe et réglages seront conservés.	Favoriten, Passwörter und Einstellungen bleiben erhalten.	Preferiti, password e impostazioni saranno mantenuti.	收藏、密码和设置将保留。
+Um navegador leve, com bloqueador de anúncios. Não precisa de conta.	A light browser with an ad blocker. No account needed.	Un navegador ligero con bloqueador de anuncios. Sin cuenta.	Un navigateur léger avec bloqueur de publicités. Sans compte.	Ein leichter Browser mit Werbeblocker. Ohne Konto.	Un browser leggero con blocco annunci. Senza account.	轻量浏览器，内置广告拦截，无需账户。
+Para todos, com leitura completa	For everyone, with full readings	Para todos, con lectura completa	Pour tous, lecture complète	Für alle, mit vollständigen Messwerten	Per tutti, con lettura completa	为所有用户安装（完整读数）
+O monitor mostra também a temperatura do processador, da placa-mãe e as ventoinhas. Pede administrador.	The monitor also shows processor and motherboard temperatures and fans. Requires administrator.	El monitor muestra además la temperatura del procesador, la placa base y los ventiladores. Pide administrador.	Le moniteur affiche aussi les températures du processeur, de la carte mère et les ventilateurs. Administrateur requis.	Die Anzeige zeigt auch Temperaturen von Prozessor und Hauptplatine sowie Lüfter. Administrator nötig.	Il monitoraggio mostra anche le temperature di processore e scheda madre e le ventole. Richiede l’amministratore.	监视器还显示处理器、主板温度和风扇。需要管理员权限。
+Só para mim	Only for me	Solo para mí	Pour moi seulement	Nur für mich	Solo per me	仅为我安装
+Não pede administrador. O monitor mostra o que o Windows informa.	No administrator needed. The monitor shows what Windows reports.	No pide administrador. El monitor muestra lo que informa Windows.	Sans administrateur. Le moniteur affiche ce que Windows indique.	Ohne Administrator. Die Anzeige zeigt, was Windows meldet.	Non richiede l’amministratore. Il monitoraggio mostra ciò che indica Windows.	无需管理员权限。监视器显示 Windows 提供的信息。
+Portátil	Portable	Portátil	Portable	Portabel	Portatile	便携版
+Um único arquivo na pasta que você escolher. Não aparece no menu Iniciar nem como navegador padrão.	A single file in the folder you choose. It isn’t listed in the Start menu or as a default browser.	Un solo archivo en la carpeta que elijas. No aparece en el menú Inicio ni como navegador predeterminado.	Un seul fichier dans le dossier choisi. N’apparaît ni dans le menu Démarrer ni comme navigateur par défaut.	Eine einzige Datei im gewählten Ordner. Erscheint weder im Startmenü noch als Standardbrowser.	Un solo file nella cartella scelta. Non compare nel menu Start né come browser predefinito.	所选文件夹中的单个文件。不会出现在“开始”菜单或默认浏览器列表中。
+Essa pasta é a da instalação atual. Para mudar o tipo, escolha outra pasta.	That folder holds the current installation. To change the type, choose another folder.	Esa carpeta es la de la instalación actual. Para cambiar el tipo, elige otra.	Ce dossier contient l’installation actuelle. Pour changer de type, choisissez-en un autre.	In diesem Ordner liegt die aktuelle Installation. Wähle zum Ändern des Typs einen anderen.	Quella cartella contiene l’installazione attuale. Per cambiare tipo scegline un’altra.	该文件夹是当前安装位置。要更改类型，请选择其他文件夹。
+Escolha outra pasta	Choose another folder	Elige otra carpeta	Choisissez un autre dossier	Anderen Ordner wählen	Scegli un’altra cartella	请选择其他文件夹
+Criando o portátil…	Creating the portable version…	Creando la versión portátil…	Création de la version portable…	Portable Version wird erstellt…	Creazione della versione portatile…	正在创建便携版…
+O portátil está pronto	The portable version is ready	La versión portátil está lista	La version portable est prête	Die portable Version ist fertig	La versione portatile è pronta	便携版已就绪
+Na primeira abertura ele cria ao lado uma pasta com seus favoritos e ajustes. Em outro computador, senhas e logins salvos precisam ser informados de novo, porque o Windows os protege por computador.	On first launch it creates a folder beside it with your favorites and settings. On another computer, enter saved passwords and logins again, because Windows protects them per computer.	Al abrirlo por primera vez crea al lado una carpeta con favoritos y ajustes. En otro equipo hay que volver a introducir contraseñas e inicios de sesión, porque Windows los protege por equipo.	Au premier lancement, un dossier est créé à côté avec favoris et réglages. Sur un autre ordinateur, ressaisissez mots de passe et connexions, car Windows les protège par ordinateur.	Beim ersten Start wird daneben ein Ordner mit Favoriten und Einstellungen angelegt. Auf einem anderen Computer müssen Passwörter und Anmeldungen neu eingegeben werden, da Windows sie pro Computer schützt.	Al primo avvio crea accanto una cartella con preferiti e impostazioni. Su un altro computer password e accessi vanno reinseriti, perché Windows li protegge per computer.	首次打开时会在旁边创建包含收藏和设置的文件夹。在其他电脑上需重新输入已保存的密码和登录信息，因为 Windows 按电脑保护它们。
+Mostrar na Pasta	Show in Folder	Mostrar en la carpeta	Afficher dans le dossier	Im Ordner anzeigen	Mostra nella cartella	在文件夹中显示
+Abrir Agora	Open Now	Abrir ahora	Ouvrir maintenant	Jetzt öffnen	Apri ora	立即打开
+Instalando…	Installing…	Instalando…	Installation…	Wird installiert…	Installazione…	正在安装…
+O Marevo está pronto	Marevo is ready	Marevo está listo	Marevo est prêt	Marevo ist bereit	Marevo è pronto	Marevo 已就绪
+Ao abrir, o Windows pergunta se o Marevo pode ser fixado na barra de tarefas.	When it opens, Windows asks whether Marevo may be pinned to the taskbar.	Al abrirse, Windows pregunta si Marevo puede anclarse a la barra de tareas.	À l’ouverture, Windows demande si Marevo peut être épinglé à la barre des tâches.	Beim Öffnen fragt Windows, ob Marevo an die Taskleiste angeheftet werden darf.	All’apertura, Windows chiede se Marevo può essere aggiunto alla barra delle applicazioni.	打开时，Windows 会询问是否将 Marevo 固定到任务栏。
+Você também o encontra no menu Iniciar.	You’ll also find it in the Start menu.	También lo encuentras en el menú Inicio.	Vous le trouverez aussi dans le menu Démarrer.	Du findest es auch im Startmenü.	Lo trovi anche nel menu Start.	也可以在“开始”菜单中找到它。
+Abra pelo botão abaixo quando quiser começar.	Use the button below when you want to start.	Ábrelo con el botón de abajo cuando quieras.	Ouvrez-le avec le bouton ci-dessous.	Starte mit der Taste unten.	Aprilo con il pulsante qui sotto.	需要时点下面的按钮打开。
+Abrir e Fixar	Open and Pin	Abrir y anclar	Ouvrir et épingler	Öffnen und anheften	Apri e aggiungi	打开并固定
+Abrir o Marevo	Open Marevo	Abrir Marevo	Ouvrir Marevo	Marevo öffnen	Apri Marevo	打开 Marevo
+Para exibir páginas, o Marevo usa o WebView2 da Microsoft, que não está neste computador. Baixe o “Instalador do Evergreen” no site da Microsoft.	Marevo uses Microsoft WebView2 to display pages, and it isn’t on this computer. Download the “Evergreen Bootstrapper” from Microsoft’s site.	Marevo usa WebView2 de Microsoft para mostrar páginas y no está en este equipo. Descarga el “Evergreen Bootstrapper” en el sitio de Microsoft.	Marevo utilise WebView2 de Microsoft, absent de cet ordinateur. Téléchargez « Evergreen Bootstrapper » sur le site de Microsoft.	Marevo nutzt Microsoft WebView2, das auf diesem Computer fehlt. Lade den „Evergreen Bootstrapper“ von der Microsoft-Website.	Marevo usa WebView2 di Microsoft, assente su questo computer. Scarica “Evergreen Bootstrapper” dal sito Microsoft.	Marevo 使用 Microsoft WebView2 显示网页，此电脑尚未安装。请到微软网站下载“Evergreen 引导程序”。
+Abrir o Site da Microsoft	Open Microsoft’s Website	Abrir el sitio de Microsoft	Ouvrir le site de Microsoft	Microsoft-Website öffnen	Apri il sito Microsoft	打开微软网站
+Apagar também favoritos, senhas e histórico	Also delete favorites, passwords and history	Eliminar también favoritos, contraseñas e historial	Supprimer aussi favoris, mots de passe et historique	Auch Favoriten, Passwörter und Verlauf löschen	Elimina anche preferiti, password e cronologia	同时删除收藏、密码和历史记录
+O programa e os atalhos serão removidos. Sem marcar a opção abaixo, seus dados ficam guardados para uma próxima instalação. Marcada, ela não pode ser desfeita.	The program and shortcuts will be removed. If you leave the box unchecked, your data is kept for a future install. If checked, this can’t be undone.	Se quitarán el programa y los accesos directos. Sin marcar la opción, tus datos se guardan para otra instalación. Marcada, no se puede deshacer.	Le programme et les raccourcis seront supprimés. Case non cochée, vos données sont conservées. Cochée, l’action est irréversible.	Programm und Verknüpfungen werden entfernt. Ohne Häkchen bleiben deine Daten erhalten. Mit Häkchen ist es nicht rückgängig zu machen.	Il programma e i collegamenti saranno rimossi. Senza la spunta i dati restano salvati. Con la spunta non è reversibile.	将删除程序和快捷方式。不勾选下面选项时，数据会保留供下次安装使用；勾选后无法撤销。
+Desinstalar	Uninstall	Desinstalar	Désinstaller	Deinstallieren	Disinstalla	卸载
+Desinstalando…	Uninstalling…	Desinstalando…	Désinstallation…	Wird deinstalliert…	Disinstallazione…	正在卸载…
+O Marevo foi desinstalado	Marevo was uninstalled	Marevo se ha desinstalado	Marevo a été désinstallé	Marevo wurde deinstalliert	Marevo è stato disinstallato	Marevo 已卸载
+Seus dados também foram apagados.	Your data was deleted too.	Tus datos también se eliminaron.	Vos données ont aussi été supprimées.	Deine Daten wurden ebenfalls gelöscht.	Anche i tuoi dati sono stati eliminati.	你的数据也已删除。
+Seus favoritos, senhas e ajustes continuam guardados.	Your favorites, passwords and settings are still saved.	Tus favoritos, contraseñas y ajustes siguen guardados.	Vos favoris, mots de passe et réglages sont conservés.	Favoriten, Passwörter und Einstellungen bleiben gespeichert.	Preferiti, password e impostazioni restano salvati.	收藏、密码和设置仍然保留。
+O Marevo está aberto	Marevo is open	Marevo está abierto	Marevo est ouvert	Marevo ist geöffnet	Marevo è aperto	Marevo 正在运行
+Ele precisa ser fechado para continuar.	It needs to close to continue.	Hay que cerrarlo para continuar.	Il faut le fermer pour continuer.	Es muss zum Fortfahren geschlossen werden.	Va chiuso per continuare.	需要关闭它才能继续。
+Fechar e Continuar	Close and Continue	Cerrar y continuar	Fermer et continuer	Schließen und fortfahren	Chiudi e continua	关闭并继续
+Confirme a permissão que o Windows vai pedir. Depois, leva alguns segundos.	Confirm the permission Windows asks for. Then it takes a few seconds.	Confirma el permiso que pedirá Windows. Después tarda unos segundos.	Confirmez l’autorisation demandée par Windows. Puis quelques secondes.	Bestätige die Windows-Nachfrage. Danach dauert es einige Sekunden.	Conferma l’autorizzazione richiesta da Windows. Poi bastano pochi secondi.	请确认 Windows 的权限请求，之后只需几秒钟。
+Isso leva alguns segundos.	This takes a few seconds.	Tarda unos segundos.	Cela prend quelques secondes.	Das dauert einige Sekunden.	Ci vogliono pochi secondi.	需要几秒钟。
+Não foi possível concluir	Couldn’t finish	No se pudo completar	Impossible de terminer	Konnte nicht abgeschlossen werden	Impossibile completare	无法完成
+Não foi possível abrir o Marevo portátil nesta pasta. {0}	Couldn’t open portable Marevo in this folder. {0}	No se pudo abrir Marevo portátil en esta carpeta. {0}	Impossible d’ouvrir Marevo portable dans ce dossier. {0}	Portables Marevo ließ sich in diesem Ordner nicht öffnen. {0}	Impossibile aprire Marevo portatile in questa cartella. {0}	无法在此文件夹打开便携版 Marevo。{0}
+Escolha uma pasta deste computador, fora da pasta do Windows.	Choose a folder on this computer, outside the Windows folder.	Elige una carpeta de este equipo, fuera de la de Windows.	Choisissez un dossier de cet ordinateur, hors du dossier Windows.	Wähle einen Ordner auf diesem Computer außerhalb des Windows-Ordners.	Scegli una cartella di questo computer, fuori da quella di Windows.	请选择此电脑上 Windows 文件夹以外的文件夹。
+A pasta “{0}” já tem outros arquivos. Escolha outra.	The folder “{0}” already has other files. Choose another.	La carpeta “{0}” ya tiene otros archivos. Elige otra.	Le dossier « {0} » contient déjà d’autres fichiers. Choisissez-en un autre.	Der Ordner „{0}“ enthält bereits andere Dateien. Wähle einen anderen.	La cartella “{0}” contiene già altri file. Scegline un’altra.	文件夹“{0}”中已有其他文件，请选择其他文件夹。
+O navegador foi instalado, mas o Windows recusou o leitor de sensores (código {0}).	The browser was installed, but Windows refused the sensor reader (code {0}).	El navegador se instaló, pero Windows rechazó el lector de sensores (código {0}).	Le navigateur est installé, mais Windows a refusé le lecteur de capteurs (code {0}).	Der Browser wurde installiert, aber Windows hat den Sensorleser abgelehnt (Code {0}).	Il browser è installato, ma Windows ha rifiutato il lettore dei sensori (codice {0}).	浏览器已安装，但 Windows 拒绝了传感器读取程序（代码 {0}）。
+O Marevo continua aberto. Feche-o e tente de novo.	Marevo is still open. Close it and try again.	Marevo sigue abierto. Ciérralo y vuelve a intentarlo.	Marevo est toujours ouvert. Fermez-le et réessayez.	Marevo ist noch geöffnet. Schließe es und versuche es erneut.	Marevo è ancora aperto. Chiudilo e riprova.	Marevo 仍在运行。请关闭后重试。
+A instalação como administrador não terminou. Nada dos seus dados foi alterado.	The administrator install didn’t finish. None of your data was changed.	La instalación como administrador no terminó. No se cambió ningún dato.	L’installation administrateur n’a pas abouti. Vos données n’ont pas été modifiées.	Die Installation als Administrator wurde nicht abgeschlossen. Deine Daten sind unverändert.	L’installazione come amministratore non è terminata. I tuoi dati non sono cambiati.	管理员安装未完成。你的数据没有改动。
+Sem a permissão de administrador nada foi alterado. Você pode tentar de novo ou escolher “Só para mim”.	Without administrator permission nothing was changed. Try again or choose “Only for me”.	Sin el permiso de administrador no se cambió nada. Reintenta o elige “Solo para mí”.	Sans autorisation administrateur, rien n’a été modifié. Réessayez ou choisissez « Pour moi seulement ».	Ohne Administratorrechte wurde nichts geändert. Erneut versuchen oder „Nur für mich“ wählen.	Senza il permesso di amministratore non è cambiato nulla. Riprova o scegli “Solo per me”.	未获管理员权限，未做任何更改。可重试或选择“仅为我安装”。
+Já existe outro arquivo chamado “{0}” nessa pasta.	There is already another file named “{0}” in that folder.	Ya existe otro archivo llamado “{0}” en esa carpeta.	Un autre fichier nommé « {0} » existe déjà dans ce dossier.	In diesem Ordner gibt es schon eine andere Datei „{0}“.	In quella cartella esiste già un altro file “{0}”.	该文件夹中已有另一个名为“{0}”的文件。
+Não encontrei uma instalação do Marevo nesta pasta.	No Marevo installation was found in this folder.	No encontré una instalación de Marevo en esta carpeta.	Aucune installation de Marevo dans ce dossier.	In diesem Ordner wurde keine Marevo-Installation gefunden.	Nessuna installazione di Marevo in questa cartella.	在此文件夹中未找到 Marevo 安装。
+Navegar na internet	Browse the web	Navegar por internet	Naviguer sur Internet	Im Internet surfen	Naviga in Internet	浏览网页
+Navegador leve com bloqueador de anúncios.	Light browser with an ad blocker.	Navegador ligero con bloqueador de anuncios.	Navigateur léger avec bloqueur de publicités.	Leichter Browser mit Werbeblocker.	Browser leggero con blocco annunci.	内置广告拦截的轻量浏览器。
+Mostrar Leitor (Ctrl+Shift+R)	Show Reader (Ctrl+Shift+R)	Mostrar Lector (Ctrl+Shift+R)	Afficher le mode Lecteur (Ctrl+Maj+R)	Reader anzeigen (Strg+Umschalt+R)	Mostra Lettura (Ctrl+Maiusc+R)	显示阅读器 (Ctrl+Shift+R)
+Selecionar Tudo	Select All	Seleccionar todo	Tout sélectionner	Alles auswählen	Seleziona tutto	全选
+Recarregar Aba	Reload Tab	Recargar pestaña	Actualiser l’onglet	Tab neu laden	Ricarica scheda	重新加载标签页
+Duplicar Aba	Duplicate Tab	Duplicar pestaña	Dupliquer l’onglet	Tab duplizieren	Duplica scheda	复制标签页
+Modo Privacidade Nesta Aba	Privacy Mode in This Tab	Modo privacidad en esta pestaña	Mode confidentialité dans cet onglet	Privatmodus in diesem Tab	Modalità privacy in questa scheda	此标签页启用隐私模式
+Desafixar Aba	Unpin Tab	Desfijar pestaña	Désépingler l’onglet	Tab lösen	Sblocca scheda	取消固定标签页
+Fixar Aba	Pin Tab	Fijar pestaña	Épingler l’onglet	Tab anheften	Fissa scheda	固定标签页
+Ativar Som	Unmute Tab	Activar sonido	Activer le son	Ton einschalten	Attiva audio	取消静音
+Silenciar Aba	Mute Tab	Silenciar pestaña	Couper le son de l’onglet	Tab stummschalten	Disattiva audio scheda	将标签页静音
+Fechar Aba	Close Tab	Cerrar pestaña	Fermer l’onglet	Tab schließen	Chiudi scheda	关闭标签页
+Nova Janela Privada	New Private Window	Nueva ventana privada	Nouvelle fenêtre privée	Neues privates Fenster	Nuova finestra privata	新建隐私窗口
+Apagar Grupo	Delete Group	Eliminar grupo	Supprimer le groupe	Gruppe löschen	Elimina gruppo	删除分组
+Copiar Link	Copy Link	Copiar enlace	Copier le lien	Link kopieren	Copia link	复制链接
+Nova Aba	New Tab	Nueva pestaña	Nouvel onglet	Neuer Tab	Nuova scheda	新建标签页
+Nova Janela	New Window	Nueva ventana	Nouvelle fenêtre	Neues Fenster	Nuova finestra	新建窗口
+Reabrir Aba Fechada	Reopen Closed Tab	Reabrir pestaña cerrada	Rouvrir l’onglet fermé	Geschlossenen Tab öffnen	Riapri scheda chiusa	重新打开已关闭的标签页
+Tela Cheia	Full Screen	Pantalla completa	Plein écran	Vollbild	Schermo intero	全屏
+Modo Privacidade	Privacy Mode	Modo privacidad	Mode confidentialité	Privatmodus	Modalità privacy	隐私模式
+Inspecionar Elemento	Inspect Element	Inspeccionar elemento	Inspecter l’élément	Element untersuchen	Ispeziona elemento	检查元素
+Barra Lateral	Sidebar	Barra lateral	Barre latérale	Seitenleiste	Barra laterale	边栏
+Janela Privada	Private Window	Ventana privada	Fenêtre privée	Privates Fenster	Finestra privata	隐私窗口
+Visão geral das abas (Ctrl+\)	Tab overview (Ctrl+\)	Vista general de pestañas (Ctrl+\)	Aperçu des onglets (Ctrl+\)	Tab-Übersicht (Strg+\)	Panoramica schede (Ctrl+\)	标签页概览 (Ctrl+\)
+Idioma	Language	Idioma	Langue	Sprache	Lingua	语言
+Automático (do Windows)	Automatic (from Windows)	Automático (de Windows)	Automatique (Windows)	Automatisch (Windows)	Automatica (da Windows)	自动（跟随 Windows）
+A troca de idioma vale depois de fechar e abrir o Marevo.	The language change applies after you close and reopen Marevo.	El cambio de idioma se aplica tras cerrar y abrir Marevo.	Le changement de langue s’applique après redémarrage de Marevo.	Die Sprache gilt nach dem Neustart von Marevo.	La lingua cambia dopo aver riavviato Marevo.	重启 Marevo 后语言更改生效。
+Ativar JavaScript	Enable JavaScript	Activar JavaScript	Activer JavaScript	JavaScript aktivieren	Attiva JavaScript	启用 JavaScript
+Atualizar Agora	Update Now	Actualizar ahora	Mettre à jour	Jetzt aktualisieren	Aggiorna ora	立即更新
+Remover Ajustes	Remove Settings	Quitar ajustes	Supprimer les réglages	Einstellungen entfernen	Rimuovi impostazioni	删除设置
+À direita	Right	A la derecha	À droite	Rechts	A destra	右侧
+À esquerda	Left	A la izquierda	À gauche	Links	A sinistra	左侧
+Este PC	This PC	Este PC	Ce PC	Dieser PC	Questo PC	此电脑
+{0}: mín. {1}  máx. {2}	{0}: min {1}  max {2}	{0}: mín. {1}  máx. {2}	{0} : min. {1}  max. {2}	{0}: min. {1}  max. {2}	{0}: min {1}  max {2}	{0}：最低 {1}  最高 {2}
+. A frequência é a que está configurada; ela não muda com o uso.	. The frequency shown is the configured one; it doesn’t change with use.	. La frecuencia es la configurada; no cambia con el uso.	. La fréquence est celle configurée ; elle ne varie pas.	. Die Frequenz ist die eingestellte; sie ändert sich nicht.	. La frequenza è quella configurata; non cambia con l’uso.	。显示的是设定频率，不随使用变化。
+{0} TB já gravados	{0} TB written	{0} TB ya escritos	{0} To déjà écrits	{0} TB geschrieben	{0} TB già scritti	已写入 {0} TB
+Mostrar Menos	Show Less	Mostrar menos	Afficher moins	Weniger anzeigen	Mostra meno	收起
+Mostrar Todos ({0})	Show All ({0})	Mostrar todos ({0})	Tout afficher ({0})	Alle anzeigen ({0})	Mostra tutti ({0})	显示全部 ({0})
+{0} está sem internet.	{0} has no internet access.	{0} está sin internet.	{0} n’a plus Internet.	{0} hat kein Internet.	{0} è senza internet.	{0} 已断网。
+Procurar Novos	Check for New	Buscar nuevos	Rechercher	Neu suchen	Cerca nuovi	查找更新
+{0}, versão {1}	{0}, version {1}	{0}, versión {1}	{0}, version {1}	{0}, Version {1}	{0}, versione {1}	{0}，版本 {1}
+{0} não foi atualizado.	{0} was not updated.	{0} no se actualizó.	{0} n’a pas été mis à jour.	{0} wurde nicht aktualisiert.	{0} non è stato aggiornato.	{0} 未更新。
+{0} núcleos, {1} threads	{0} cores, {1} threads	{0} núcleos, {1} hilos	{0} cœurs, {1} threads	{0} Kerne, {1} Threads	{0} core, {1} thread	{0} 核，{1} 线程
+{0}× {1} {2} a {3} MT/s {4}	{0}× {1} {2} at {3} MT/s {4}	{0}× {1} {2} a {3} MT/s {4}	{0}× {1} {2} à {3} MT/s {4}	{0}× {1} {2} mit {3} MT/s {4}	{0}× {1} {2} a {3} MT/s {4}	{0}× {1} {2}，{3} MT/s {4}
+{0} está muito quente: {1} °C.	{0} is very hot: {1} °C.	{0} está muy caliente: {1} °C.	{0} est très chaud : {1} °C.	{0} ist sehr heiß: {1} °C.	{0} è molto caldo: {1} °C.	{0} 温度很高：{1} °C。
+Horário;Processador %;Placa de vídeo %;Memória %;Processador W;Computador W;Baixado MB;Enviado MB	Time;Processor %;Graphics %;Memory %;Processor W;Computer W;Downloaded MB;Uploaded MB	Hora;Procesador %;Gráfica %;Memoria %;Procesador W;Equipo W;Descargado MB;Enviado MB	Heure;Processeur %;Carte graphique %;Mémoire %;Processeur W;Ordinateur W;Reçu Mo;Envoyé Mo	Zeit;Prozessor %;Grafik %;Speicher %;Prozessor W;Computer W;Empfangen MB;Gesendet MB	Ora;Processore %;Scheda video %;Memoria %;Processore W;Computer W;Scaricati MB;Inviati MB	时间;处理器 %;显卡 %;内存 %;处理器 W;整机 W;下载 MB;上传 MB
+Marevo {0}, bloqueador {1}	Marevo {0}, blocker {1}	Marevo {0}, bloqueador {1}	Marevo {0}, bloqueur {1}	Marevo {0}, Blocker {1}	Marevo {0}, blocco {1}	Marevo {0}，拦截器{1}
+ativado	on	activado	activé	an	attivo	已开启
+desativado	off	desactivado	désactivé	aus	disattivato	已关闭
+Mostrar {0} no gráfico	Show {0} on the chart	Mostrar {0} en el gráfico	Afficher {0} sur le graphique	{0} im Diagramm anzeigen	Mostra {0} nel grafico	在图表中显示{0}
+Navegador  ⇄	Browser  ⇄	Navegador  ⇄	Navigateur  ⇄	Browser  ⇄	Browser  ⇄	浏览器  ⇄
+navegador {0}%	browser {0}%	navegador {0}%	navigateur {0} %	Browser {0} %	browser {0}%	浏览器 {0}%
+de {0} GB	of {0} GB	de {0} GB	sur {0} Go	von {0} GB	di {0} GB	共 {0} GB
+{0}, últimos 2 minutos	{0}, last 2 minutes	{0}, últimos 2 minutos	{0}, 2 dernières minutes	{0}, letzte 2 Minuten	{0}, ultimi 2 minuti	{0}，最近 2 分钟

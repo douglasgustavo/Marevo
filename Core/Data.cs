@@ -31,6 +31,8 @@ public class Settings
     public bool HelloAutofill { get; set; } = true;
     // Busca
     public string SearchEngine { get; set; } = "Google";
+    /// <summary>"auto" segue o idioma do Windows.</summary>
+    public string Language { get; set; } = "auto";
     /// <summary>Endereço da busca personalizada, com %s no lugar do que se procura.</summary>
     public string CustomSearch { get; set; } = "";
     public bool SearchSuggestions { get; set; } = true;

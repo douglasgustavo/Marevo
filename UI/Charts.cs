@@ -160,7 +160,7 @@ sealed class Box : Grid
         var left = Label(new StackPanel
         {
             Orientation = Orientation.Horizontal,
-            Children = { new System.Windows.Shapes.Ellipse { Width = 7, Height = 7, Fill = color, Margin = new Thickness(0, 1, 6, 0) }, new TextBlock { Text = title.ToUpper(), FontSize = 11, FontWeight = FontWeights.SemiBold, Foreground = Hue.Text } },
+            Children = { new System.Windows.Shapes.Ellipse { Width = 7, Height = 7, Fill = color, Margin = new Thickness(0, 1, 6, 0) }, new TextBlock { Text = Marevo.Core.Loc.T(title).ToUpper(), FontSize = 11, FontWeight = FontWeights.SemiBold, Foreground = Hue.Text } },
         }, HorizontalAlignment.Left);
         var right = Label(reading, HorizontalAlignment.Right);
         Children.Add(left);

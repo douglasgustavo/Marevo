@@ -3,6 +3,7 @@ using System.Windows;
 using Microsoft.Web.WebView2.Core;
 using Marevo.Core;
 using Marevo.UI;
+using System.IO;
 
 namespace Marevo;
 
@@ -17,6 +18,7 @@ public partial class App : Application
         if (!SingleInstance.Acquire(e.Args)) { Shutdown(); return; }
 
         Data.Load();
+        Loc.Start(Data.Settings.Language, Loc.Table(Path.Combine(Engine.AssetsFolder, "idiomas.tsv")));
         Theme.Start();
         Shield.Apply();
         AdBlocker.Start();

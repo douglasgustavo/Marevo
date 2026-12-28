@@ -18,9 +18,12 @@ if (-not (Select-String -Path "$root\Core\Signature.cs" -SimpleMatch $public -Qu
     throw "A chave pública em Core\Signature.cs não é a desta chave privada. Chave pública: $public"
 }
 $version = ([xml](Get-Content "$root\Marevo.csproj")).Project.PropertyGroup.Version
-$installer = "$root\instalador\Instalar Marevo.exe"
+$installer = "$root\instalador\Marevo.exe"
 $hash = (Get-FileHash $installer -Algorithm SHA256).Hash.ToLowerInvariant()
 $signature = $key.SignData([Text.Encoding]::UTF8.GetBytes("Marevo $version`n$hash`n"), [Security.Cryptography.HashAlgorithmName]::SHA256)
-Copy-Item $installer "$root\instalador\Instalar-Marevo-$version.exe" -Force
-[IO.File]::WriteAllText("$root\instalador\Instalar-Marevo-$version.exe.sig", [Convert]::ToBase64String($signature))
-Write-Host "Assinado: Instalar-Marevo-$version.exe"
+# O Marevo 1.22 ainda procura o nome com a versão: a Release leva também esta cópia, até todos passarem dele.
+$old = New-Item -ItemType Directory -Force "$root\instalador\transicao"
+Copy-Item $installer "$old\Instalar-Marevo-$version.exe" -Force
+[IO.File]::WriteAllText("$installer.sig", [Convert]::ToBase64String($signature))
+[IO.File]::WriteAllText("$old\Instalar-Marevo-$version.exe.sig", [Convert]::ToBase64String($signature))
+Write-Host "Assinado: Marevo.exe (versão $version)"

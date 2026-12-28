@@ -27,7 +27,7 @@ sealed class Gauge : StackPanel
             // Com nome: o medidor em cima e o nome embaixo, tudo centrado.
             Orientation = Orientation.Vertical;
             Children.Add(new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Center, Children = { Dial, value, unit } });
-            Children.Add(new TextBlock { Text = label.ToUpper(), FontSize = 10, FontWeight = FontWeights.SemiBold, Foreground = Soft, HorizontalAlignment = HorizontalAlignment.Center, Margin = new Thickness(0, 3, 0, 0) });
+            Children.Add(new TextBlock { Text = Marevo.Core.Loc.T(label).ToUpper(), FontSize = 10, FontWeight = FontWeights.SemiBold, Foreground = Soft, HorizontalAlignment = HorizontalAlignment.Center, Margin = new Thickness(0, 3, 0, 0) });
         }
         ToolTip = tip;
     }
@@ -346,7 +346,7 @@ sealed class Board : ScrollViewer
     {
         var m = measures[chosen];
         trace.Set(Monitor.History.GetValueOrDefault(chosen)?.TakeLast(Monitor.Span), m.Color, chosen == "fps" ? hertz : m.Max, chosen);
-        traceTitle.Text = (m.Name + ", últimos 2 minutos").ToUpper();
+        traceTitle.Text = Marevo.Core.Loc.T(m.Name + ", últimos 2 minutos").ToUpper();
         Value();
     }
 

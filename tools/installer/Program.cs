@@ -16,6 +16,7 @@ using System.Windows.Media.Effects;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
 using Microsoft.Win32;
+using Marevo.Core;
 using IOPath = System.IO.Path;
 
 namespace Marevo.Setup;
@@ -30,6 +31,10 @@ class Program
         string After(string name) { var i = Array.IndexOf(args, name); return i >= 0 && i + 1 < args.Length ? args[i + 1] : null; }
         var folder = After("--remove");
 
+        using (var table = Assembly.GetExecutingAssembly().GetManifestResourceStream("idiomas.tsv"))
+        using (var reader = new StreamReader(table))
+            Loc.Start(Environment.GetEnvironmentVariable("MAREVO_LANG") ?? "auto", reader.ReadToEnd()); // o idioma do Windows; a variável é para testes
+
         if (Setup.IsPortable)
         {
             try
@@ -38,7 +43,7 @@ class Program
                 Setup.StartPortable(args);
                 return 0;
             }
-            catch (Exception ex) { MessageBox.Show("Não foi possível abrir o Marevo portátil nesta pasta. " + ex.Message, "Marevo"); return 1; }
+            catch (Exception ex) { MessageBox.Show(Loc.T($"Não foi possível abrir o Marevo portátil nesta pasta. {ex.Message}"), "Marevo"); return 1; }
         }
         if (args.Contains("--remove-all")) return RemoveElevated(self);
 
@@ -346,7 +351,7 @@ static class Picker
         var d = (IFileDialog)new FileOpenDialog();
         d.GetOptions(out var o);
         d.SetOptions(o | 0x20 | 0x40); // só pastas do sistema de arquivos
-        d.SetTitle("Escolha a pasta");
+        d.SetTitle(Loc.T("Escolha a pasta"));
         while (start != null && !Directory.Exists(start)) start = IOPath.GetDirectoryName(start);
         var id = typeof(IShellItem).GUID;
         if (start != null && SHCreateItemFromParsingName(start, IntPtr.Zero, ref id, out var at) == 0) d.SetFolder(at);

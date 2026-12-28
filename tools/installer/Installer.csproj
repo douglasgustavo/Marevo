@@ -16,6 +16,8 @@
     <Reference Include="System.IO.Compression" />
     <Reference Include="System.IO.Compression.FileSystem" />
     <Reference Include="Microsoft.CSharp" />
+    <Compile Include="..\..\Core\Loc.cs" Link="Loc.cs" />
+    <EmbeddedResource Include="..\..\Assets\idiomas.tsv" LogicalName="idiomas.tsv" />
     <Resource Include="..\..\Assets\marevo.png" Link="marevo.png" />
     <EmbeddedResource Include="$(Payload)" LogicalName="payload.zip" Condition="'$(Payload)' != ''" />
   </ItemGroup>

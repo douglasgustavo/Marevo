@@ -423,9 +423,9 @@ public partial class BrowserWindow
         storeBar.Visibility = !IsPrivate && ChromeStore.IsStorePage(t.Url) ? Visibility.Visible : Visibility.Collapsed;
         if (!address.IsKeyboardFocused)
         {
-            var text = t.IsNative ? t.Title : t.IsStart || t.Url == "about:blank" ? "" : t.Url;
+            var text = t.IsNative ? Marevo.Core.Loc.T(t.Title) : t.IsStart || t.Url == "about:blank" ? "" : t.Url;
             if (text.StartsWith("http") && !Data.Settings.FullAddress)
-                text = (text.StartsWith("http://") ? "Não seguro — " : "") + Engine.Host(text).Replace("www.", "");
+                text = (text.StartsWith("http://") ? Marevo.Core.Loc.T("Não seguro — ") : "") + Engine.Host(text).Replace("www.", "");
             address.Text = text;
             var icon = !t.IsInternal && !t.IsStart && !t.Loading && text.Length > 0 ? t.Icon : null;
             siteIcon.Source = icon;
