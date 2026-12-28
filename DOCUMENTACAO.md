@@ -110,3 +110,9 @@ A lista completa, com licenças, está em **Ajustes › Sobre** (`About()` em `S
 
 O dono pediu o efeito e depois pediu para tirar. O WebView2 não tem o inset de conteúdo do Safari: para a página passar sob a barra é preciso `WebView2CompositionControl` (mais placa de vídeo, até parada) e mexer no CSS do site, o que sobrepôs cabeçalho e categorias no YouTube. Não refazer sem pedido dele. Da 1.14 ficou `PaperAsync` (fundo branco em página sem cor própria).
 
+
+## 1.17: o nome passou a ser Marevo
+
+Repositório: https://github.com/douglasgustavo/Marevo (público, MIT). O aviso de versão nova (`Core/NewVersion.cs`) lê a última *Release*; a marca da versão precisa ser `vN.NN`.
+
+Continuam de propósito com o nome antigo, para a atualização não perder nada: a pasta `%LOCALAPPDATA%\XBrowser` de quem já usava, as chaves de desinstalação e de navegador no Registro (`XBrowser`, `XBrowserHTML`), o serviço e a pasta dos sensores (`XBrowserSensores`), o grupo de regras do firewall, os endereços internos `xbrowser://` e `xbrowser.start` e a marca do portátil.
