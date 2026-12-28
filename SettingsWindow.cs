@@ -207,8 +207,6 @@ public class SettingsView : UserControl, IHeaded
         Credit("HaGeZi DNS Blocklists", "Lista de endereços de anúncios · HaGeZi · GPL 3");
         Credit("Open-Meteo", "Previsão do tempo · open-meteo.com · CC BY 4.0");
         Credit("GeoNames", "Busca da cidade, pela Open-Meteo · geonames.org · CC BY 4.0");
-        Credit("Lastro", "Ideia das várias telas do monitor · github.com/murilaiooo/lastro · Apache 2.0 (o código daqui foi escrito do zero)");
-        Credit("Drivers do Linux", "Referência para ler os sensores: nct6775, asus-wmi, acer-wmi, hp-wmi, dell-wmi-ddv, alienware-wmi, msi-wmi-platform e gigabyte-wmi · GPL");
         Credit("G-Helper, OmenHwCtl e Lenovo Legion Toolkit", "Referência para sensores de notebooks, pelos autores de cada projeto");
         Note("Os filtros e o tempo são baixados desses serviços; os nomes e marcas pertencem aos seus donos.");
     }

@@ -20,7 +20,7 @@ public sealed record DiskInfo(int Number, string Name, long Size, bool Ssd, bool
     public string Grade => Asleep ? "Descansando" : Healthy == false || Life < 5 ? "Pode falhar" : Life < 20 || Bad > 50 ? "Atenção" : Healthy == true ? Life >= 90 && !(Bad > 0) ? "Ótimo" : "Saudável" : "Sem informação";
 }
 
-/// <summary>Temperaturas que o Windows entrega sem administrador nem driver próprio. A ideia de ler o disco sem permissão vem do Lastro (Apache 2.0).</summary>
+/// <summary>Temperaturas que o Windows entrega sem administrador nem driver próprio.</summary>
 static class Sensors
 {
     public static double GpuFan { get; private set; } = double.NaN;

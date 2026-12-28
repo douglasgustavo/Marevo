@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/imagens/banner.png" alt="Marevo: navegador simples, rápido e seguro" width="100%"></p>
 
 <p align="center">
-<img alt="Versão 1.17" src="https://img.shields.io/badge/vers%C3%A3o-1.17-0B5F66">
+<img alt="Versão 1.18" src="https://img.shields.io/badge/vers%C3%A3o-1.18-0B5F66">
 <img alt="Licença MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-34E0C8">
 <img alt="Feito em C#" src="https://img.shields.io/badge/feito%20em-C%23%20%2F%20.NET%2010-512BD4">
 <img alt="Sem conta" src="https://img.shields.io/badge/conta-n%C3%A3o%20precisa-EE4C74">
@@ -33,7 +33,7 @@ Para quem gosta de saber o que acontece por dentro, há um monitor do computador
 
 Precisa de Windows 10 (2004 ou mais novo) ou Windows 11, 64 bits.
 
-1. Baixe **Instalar Marevo.exe** na [página de versões](https://github.com/douglasgustavo/Marevo/releases/latest).
+1. Baixe **Instalar-Marevo-1.18.exe** na [página de versões](https://github.com/douglasgustavo/Marevo/releases/latest).
 2. Abra o arquivo e escolha o tipo de instalação.
 
 | Tipo | Onde fica | Monitor |
@@ -185,7 +185,7 @@ Os dados de cada pessoa ficam sempre na pasta dela. Linha de comando: `--silent`
 
 ## Créditos
 
-A ideia de várias telas do monitor vem do [Lastro](https://github.com/murilaiooo/lastro) (Apache 2.0); o código daqui foi escrito do zero. Os números de sensores vêm dos drivers do Linux (nct6775, asus-wmi, acer-wmi, hp-wmi, dell-wmi-ddv, alienware-wmi, msi-wmi-platform, gigabyte-wmi) e dos projetos G-Helper, OmenHwCtl e Lenovo Legion Toolkit.
+A leitura de sensores de notebooks teve como referência os projetos G-Helper, OmenHwCtl e Lenovo Legion Toolkit.
 
 ## Licença
 

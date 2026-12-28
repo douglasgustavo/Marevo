@@ -10,7 +10,7 @@
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <TieredCompilation>true</TieredCompilation>
     <SatelliteResourceLanguages>pt-BR</SatelliteResourceLanguages>
-    <Version>1.17</Version>
+    <Version>1.18</Version>
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.*" />

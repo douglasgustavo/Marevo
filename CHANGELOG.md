@@ -2,6 +2,10 @@
 
 A versão tem duas partes (`1.01`, `1.02`, …) e sobe 0.01 a cada lançamento com `tools\release.ps1`. Escreva a entrada nova aqui **antes** de lançar.
 
+## 1.18 — 28/12/2026
+
+- Créditos revistos na tela Sobre.
+
 ## 1.17 — 28/12/2026
 
 - O XBrowser agora se chama Marevo, com ícone novo: um veleiro, sem moldura.

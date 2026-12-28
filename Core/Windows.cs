@@ -232,7 +232,7 @@ static class WindowsInfo
             .OrderByDescending(t => t.Connections).ThenBy(t => t.Name).ToList();
     }
 
-    // ---------- Bloqueio pelo Firewall do Windows (como no Lastro: grupo próprio, sempre visível no Windows) ----------
+    // ---------- Bloqueio pelo Firewall do Windows: grupo próprio, sempre visível no Windows ----------
 
     const string RuleGroup = "XBrowser";
 
